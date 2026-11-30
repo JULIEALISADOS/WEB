@@ -539,6 +539,22 @@ html body .julie-consent-banner a.julie-consent-link,html body a.julie-consent-l
 <link rel="stylesheet" href="v3-ajustes.css?v=20261130sinbarra">
 <style id="pc-k18">/* 26-nov borrador: tarjetas de producto estilo K18 (beneficio en 1 frase + Comprar con precio) */.pc__card .pc__lnk{color:inherit;text-decoration:none;display:block}.pc__card h3 .pc__lnk:hover{text-decoration:underline}.pc__card p.pc__ben{font-size:14px;line-height:20px;color:#222;margin:4px 6px 4px;text-align:center}.pc__card p.pc__meta{font-size:12px;line-height:18px;color:#6b6b6b;margin:0 0 12px;text-align:center}.pc__card .pc__buy{margin-top:auto}</style>
 <style>.vc__btn--mute{display:none!important}html body .dividida video{aspect-ratio:9/16!important;width:100%!important;max-width:440px;height:auto!important;max-height:none!important;object-fit:contain!important;justify-self:center;align-self:center;margin-left:auto;margin-right:auto}</style>
+<style id="vc-k18">
+/* Carrusel K18: video activo grande, vecinas mas pequenas y pegadas, ficha con miniatura y boton + */
+html body #promociones .vc{--card-w:min(300px,68vw);max-width:none}
+html body #promociones .vc__card{opacity:1;transform:scale(.82);transform-origin:right center;transition:transform .7s cubic-bezier(.22,1,.36,1)}
+html body #promociones .vc__card.activa ~ .vc__card{transform-origin:left center}
+html body #promociones .vc__card.activa{transform:none}
+html body #promociones .vc__track.sin-anim .vc__card{transition:none}
+html body #promociones .vc__prod{justify-content:flex-start;gap:12px;padding:8px;min-height:80px;border:1px solid #e6e6e6}
+html body #promociones .vc__mini{flex:none;width:64px;height:64px;object-fit:cover;display:block}
+html body #promociones .vc__info{flex:1;min-width:0}
+html body #promociones .vc__prod-t{font:500 15px/19px 'Playfair Display',serif}
+html body #promociones .vc__prod-s{margin-top:4px;font:700 15px/18px Lato,Arial,sans-serif}
+html body #promociones a.vc__mas{align-self:flex-end;justify-content:center;width:42px;height:42px;min-height:42px;padding:0;background:#FF3D9A;color:#111;font:400 28px/1 Lato,Arial,sans-serif;letter-spacing:0}
+html body #promociones .vc__card:not(.activa) a.vc__mas{pointer-events:none}
+@media (max-width:767px){html body #promociones .vc__nav{display:none}}
+</style>
 </head>
 <body>
 <header class="cab">
@@ -864,9 +880,11 @@ function build(){
           '<button type="button" class="vc__btn vc__btn--pausa" aria-label="Pausar video">'+ICON_PAUSA+'</button>'+
         '</div>'+
         '<div class="vc__prod">'+
-          '<div><div class="vc__prod-t"></div><div class="vc__prod-s"></div></div>'+
-          '<a class="vc__mas" target="_blank" rel="noopener">Agendar</a>'+
+          '<img class="vc__mini" alt="" width="64" height="64" loading="lazy" decoding="async">'+
+      '<div class="vc__info"><div class="vc__prod-t"></div><div class="vc__prod-s"></div></div>'+
+          '<a class="vc__mas" target="_blank" rel="noopener">+</a>'+
         '</div>';
+      c.querySelector('.vc__mini').src=d.src.replace('.mp4','-mini.webp');
       c.querySelector('.vc__prod-t').textContent=d.t;
       c.querySelector('.vc__prod-s').textContent=d.s;
       var a=c.querySelector('.vc__mas');
