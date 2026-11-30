@@ -280,3 +280,14 @@ html body .jt-cita p.jt-nom{font:700 21px/1.3 'Playfair Display',Georgia,serif;c
 /* 26-nov (Director, aprobado): esquinas rectas estilo K18 en tarjetas, cajas, botones y fotos.
    Quedan redondos solo: flechas y puntos de carruseles, botón flotante de WhatsApp, etiquetas de color, logos y casillas. */
 html body *:not(input):not(textarea):not(select):not(svg):not(svg *):not(.bn__nav):not(.bn__dot):not(.pc__flecha):not(.vc__fl):not(.vc__btn):not(.opin__fl):not(.lch-nav):not(.lch-dots button):not(.wa-flot3):not(.wa-flot3 *):not(.wa-float):not(.wa-float *):not(.cat-chips i):not(.nx__ch i):not(.nx__p i):not(.co__l li):not(.cart-bar-close):not(.vbrand img):not(.bk):not([class*="logo"]):not([class*="logo"] *):not([class*="switch"]):not([class*="switch"] *):not([class*="toggle"]):not([class*="toggle"] *):not([class*="dot"]):not([class*="chip"]):not([class*="avatar"]){border-radius:0!important}
+
+/* Director 30-nov-2026: sin barra inferior "Promociones / Agenda por WhatsApp" en celular y tableta; solo el boton redondo de WhatsApp abajo a la derecha (estilo K18), en todo el sitio */
+@media (max-width:1199px){
+.mbar{display:none!important}
+body{padding-bottom:0!important}
+.wa-float{display:flex!important;bottom:18px!important;right:16px!important}
+.wa-float>span{display:none!important}
+.cart-mini-pill{left:16px!important;right:auto!important;transform:none!important}
+}
+@media (max-width:768px){.cart-floating-bar.active{bottom:16px!important}}
+body:has(.cart-floating-bar.active:not(.minimized)) .wa-float,body:has(.cart-floating-bar.active:not(.minimized)) .wa-flot3{display:none!important}

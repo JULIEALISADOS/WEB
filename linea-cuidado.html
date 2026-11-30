@@ -689,8 +689,9 @@ html body .product-card-large .qty-btn{border-radius:0!important;background:#111
 /* 25-nov: en celular el contenido de la tarjeta se salía y quedaba recortado (informe Antigravity n.º 1) */
 @media(max-width:767px){html body .product-card-large .product-info>*{min-width:0;max-width:100%}html body .product-card-large .ext-facts,html body .product-card-large .ext-grid{grid-template-columns:minmax(0,1fr)!important}html body .product-card-large .ext-fact,html body .product-card-large .ext-fact.wide,html body .product-card-large .ext-cell{grid-column:auto!important;min-width:0!important;width:auto!important;padding-left:8px!important;padding-right:8px!important;overflow-wrap:anywhere}html body .product-card-large .ext-fact *,html body .product-card-large .ext-cell *{min-width:0;overflow-wrap:anywhere}html body .product-card-large .ext-head{flex-wrap:wrap!important}html body .product-card-large .ext-head>*{min-width:0}html body .product-card-large .card-tabs-nav{flex-wrap:wrap!important;gap:4px!important}html body .product-card-large .card-tab-btn{flex:1 1 auto!important;min-width:0!important;font-size:11px!important;padding:6px 4px!important;white-space:normal!important}html body .product-card-large .qty-selector-container{flex-wrap:wrap!important;gap:6px!important}html body .product-card-large .qty-btns-wrap{min-width:0!important;max-width:100%}html body .product-card-large .qty-btn{width:30px!important;min-width:30px!important;height:30px!important}}
 </style>
-<link rel="stylesheet" href="v3-ajustes.css?v=20261127cel">
+<link rel="stylesheet" href="v3-ajustes.css?v=20261130sinbarra">
 <link rel="stylesheet" href="v3-producto.css?v=20261126c">
+<link rel="stylesheet" href="v3-galeria.css?v=20261130m">
 </head>
 <body>
 <div class="v3-cab">
@@ -746,21 +747,14 @@ html body .product-card-large .qty-btn{border-radius:0!important;background:#111
 </div>
 
 <main>
-  <section class="lc-heros" id="lc-heros" aria-roledescription="carrusel" aria-label="Productos destacados"><div class="lch-track" id="lch-track"><a class="lch-slide" href="shampoo-extractos.html" aria-label="Ver Shampoo Extractos Naturales JA"><picture><source media="(max-width:900px)" srcset="hero-home-shampoo-extractos-ref-v7-9x16.webp" width="1080" height="1920"><img class="bimg" src="hero-home-shampoo-extractos-ref-v7-3x1.webp" width="2880" height="960" alt="Shampoo Extractos Naturales JA: ¿Tu raíz se engrasa rapidísimo? Raíz fresca y cabello liviano, con Botanic Fresh⁸." decoding="async"></picture></a><a class="lch-slide" href="mascarilla-oro.html" aria-label="Ver Mascarilla Capilar Oro Líquido 3 en 1 JA"><picture><source media="(max-width:900px)" srcset="hero-home-mascarilla-oro-ref-v7-9x16.webp" width="1080" height="1920"><img class="bimg" src="hero-home-mascarilla-oro-ref-v7-3x1.webp" width="2880" height="960" alt="Mascarilla Capilar Oro Líquido 3 en 1 JA: ¿Cabello opaco y con puntas abiertas? Nutre, protege y da brillo, con Triphasic System." loading="lazy" decoding="async"></picture></a><a class="lch-slide" href="tratamiento-multiactivo.html" aria-label="Ver Tratamiento Multiactivo 12-en-1 JA"><picture><source media="(max-width:900px)" srcset="hero-home-tratamiento-capilar-multiactivo-ref-v8-9x16.webp" width="1080" height="1920"><img class="bimg" src="hero-home-tratamiento-capilar-multiactivo-ref-v8-3x1.webp" width="2880" height="960" alt="Tratamiento Multiactivo 12-en-1 JA: ¿Se quiebra y se esponja? Restaura, nutre e hidrata, con Tri-Care Balance¹²." loading="lazy" decoding="async"></picture></a><a class="lch-slide" href="termoprotector.html" aria-label="Ver Termoprotector y Perfume Capilar JA"><picture><source media="(max-width:900px)" srcset="hero-home-termoprotector-ref-v8-9x16.webp" width="1080" height="1920"><img class="bimg" src="hero-home-termoprotector-ref-v8-3x1.webp" width="2880" height="960" alt="Termoprotector y Perfume Capilar JA: ¿Plancha o secador a diario? Protégelo del calor, con brillo y perfume. Thermo Scent." loading="lazy" decoding="async"></picture></a><a class="lch-slide" href="aceite-argan.html" aria-label="Ver Aceite de Argán y Macadamia JA"><picture><source media="(max-width:900px)" srcset="hero-home-aceite-argan-macadamia-ref-v8-9x16.webp" width="1080" height="1920"><img class="bimg" src="hero-home-aceite-argan-macadamia-ref-v8-3x1.webp" width="2880" height="960" alt="Aceite de Argán y Macadamia JA: ¿Frizz y puntas opacas? Menos frizz, más brillo, con Nutra Glow²." loading="lazy" decoding="async"></picture></a></div><button type="button" class="lch-nav lch-prev" aria-label="Anterior">&larr;</button><button type="button" class="lch-nav lch-next" aria-label="Siguiente">&rarr;</button><div class="lch-dots" id="lch-dots"></div></section>
   <section class="lc-hero luz" data-bk="1">
     <div class="wrap lc-hero-grid lc-hero-uno fade in">
       <div>
-        <a href="linea-cuidado.html" class="lc-back">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
-          Volver al Inicio
-        </a>
-        <p class="spark">&#10022; &nbsp;MANTENIMIENTO EN CASA · ENVÍOS A TODA COLOMBIA</p>
+        <nav class="lc-migas" aria-label="Ruta"><a href="index.html">Inicio</a><span aria-hidden="true"> / </span><span aria-current="page">Línea de Cuidado</span></nav>
         <h1>Línea de Cuidado Capilar JA By Julie Valencia</h1>
-        <p class="lc-intro">El secreto de un cabello bonito no está en fórmulas mágicas: está en darle a tu cuero cabelludo y a tu cabello lo que de verdad necesitan. En <strong>JA By Julie Valencia</strong> creamos una línea propia, hecha en Colombia y con Registro Sanitario INVIMA vigente, para que lleves a casa el cuidado del salón: extractos de plantas, argán y macadamia que limpian, acondicionan y dejan tu cabello suave, brillante y fácil de peinar, tengas alisado, tintura o cabello natural.</p>
-        <div class="lc-hero-ctas">
-          <a href="#catalogo-cuidado" class="btn">Ver los 11 productos</a>
-          <a href="diagnostico-productos.html" class="btn ghost">Hacer el test de productos</a>
-        </div>
+        <p class="spark">&#10022; &nbsp;MANTENIMIENTO EN CASA · ENVÍOS A TODA COLOMBIA</p>
+        
+        
       </div>
     </div>
   </section>
@@ -805,9 +799,9 @@ html body .product-card-large .qty-btn{border-radius:0!important;background:#111
 
       <div class="product-grid">
                 <!-- COMBO 1. EXTRACTOS NATURALES -->
-                <div class="product-card-large" data-need="raiz" id="shampoo-extractos" data-name="Shampoo Extractos Naturales JA By Julie Valencia (1000 ml)" data-weight="1000" data-price="38000" data-img="tienda-shampoo-extractos-v1-1x1.webp">
-                    <div class="product-image-container foto-tienda" style="--foto:url('tienda-shampoo-extractos-v1-1x1.webp')" onclick="openProductModal(this.closest('.product-card-large'))" style="cursor: pointer;">
-                        <img loading="lazy" decoding="async" src="tienda-shampoo-extractos-v1-1x1.webp" width="1600" height="1600" alt="Shampoo Extractos Naturales JA By Julie Valencia, frasco real de 1000 ml">
+                <div class="product-card-large" data-need="raiz" id="shampoo-extractos" data-name="Shampoo Extractos Naturales JA By Julie Valencia (1000 ml)" data-weight="1000" data-price="38000" data-img="img-gal-shampoo-extractos-estudio-v1-3x4.webp">
+                    <div class="product-image-container foto-tienda foto-3x4" style="--foto:url('img-gal-shampoo-extractos-estudio-v1-3x4.webp')" onclick="openProductModal(this.closest('.product-card-large'))" style="cursor: pointer;">
+                        <img loading="lazy" decoding="async" src="img-gal-shampoo-extractos-estudio-v1-3x4.webp" width="1086" height="1448" alt="Shampoo Extractos Naturales JA By Julie Valencia, frasco real de 1000 ml">
                     </div>
                     <div class="product-info">
                         <span class="ext-tag v3-etq">Shampoo de 8 plantas</span><h3><a class="lc-ver-n" href="shampoo-extractos.html">Shampoo Extractos Naturales JA</a><br><img class="by-julie" src="firma-by-julie-valencia.png?v=2" alt="By Julie Valencia" width="120" height="30" > <span class="lc-size">(1000 ml)</span></h3>
@@ -895,9 +889,9 @@ html body .product-card-large .qty-btn{border-radius:0!important;background:#111
                 </div>
 
                 <!-- 2. ACONDICIONADOR EXTRACTOS -->
-                <div class="product-card-large" data-need="raiz" id="acondicionador-extractos" data-name="Acondicionador Extractos Naturales JA By Julie Valencia (1000 ml)" data-weight="1000" data-price="39000" data-img="tienda-acondicionador-extractos-v1-1x1.webp">
-                    <div class="product-image-container foto-tienda" style="--foto:url('tienda-acondicionador-extractos-v1-1x1.webp')" onclick="openProductModal(this.closest('.product-card-large'))" style="cursor: pointer;">
-                        <img loading="lazy" decoding="async" src="tienda-acondicionador-extractos-v1-1x1.webp" width="1600" height="1600" alt="Acondicionador Extractos Naturales JA By Julie Valencia, frasco real de 1000 ml">
+                <div class="product-card-large" data-need="raiz" id="acondicionador-extractos" data-name="Acondicionador Extractos Naturales JA By Julie Valencia (1000 ml)" data-weight="1000" data-price="39000" data-img="img-gal-acondicionador-extractos-estudio-v1-3x4.webp">
+                    <div class="product-image-container foto-tienda foto-3x4" style="--foto:url('img-gal-acondicionador-extractos-estudio-v1-3x4.webp')" onclick="openProductModal(this.closest('.product-card-large'))" style="cursor: pointer;">
+                        <img loading="lazy" decoding="async" src="img-gal-acondicionador-extractos-estudio-v1-3x4.webp" width="1086" height="1448" alt="Acondicionador Extractos Naturales JA By Julie Valencia, frasco real de 1000 ml">
                     </div>
                     <div class="product-info">
                         <span class="ext-tag v3-etq">Acondicionador con 5 activos</span><h3><a class="lc-ver-n" href="acondicionador-extractos.html">Acondicionador Extractos Naturales JA</a><br><img class="by-julie" src="firma-by-julie-valencia.png?v=2" alt="By Julie Valencia" width="120" height="30" > <span class="lc-size">(1000 ml)</span></h3>
@@ -981,9 +975,9 @@ html body .product-card-large .qty-btn{border-radius:0!important;background:#111
                 </div>
 
                 <!-- 3. SHAMPOO ARGÁN -->
-                <div class="product-card-large" data-need="raiz" id="combo-extractos" data-name="Combo Extractos Naturales JA By Julie Valencia (1000 ml c/u)" data-weight="2000" data-price="74000" data-img="tienda-combo-natural-system-11-v1-1x1.webp">
-                    <div class="product-image-container foto-tienda" style="--foto:url('tienda-combo-natural-system-11-v1-1x1.webp')" onclick="openProductModal(this.closest('.product-card-large'))" style="cursor: pointer;">
-                        <img loading="lazy" decoding="async" src="tienda-combo-natural-system-11-v1-1x1.webp" width="1600" height="1600" alt="Combo Extractos Naturales JA By Julie Valencia: Shampoo y Acondicionador Extractos Naturales, frascos reales de 1000 ml">
+                <div class="product-card-large" data-need="raiz" id="combo-extractos" data-name="Combo Extractos Naturales JA By Julie Valencia (1000 ml c/u)" data-weight="2000" data-price="74000" data-img="img-gal-combo-extractos-estudio-v1-3x4.webp">
+                    <div class="product-image-container foto-tienda foto-3x4" style="--foto:url('img-gal-combo-extractos-estudio-v1-3x4.webp')" onclick="openProductModal(this.closest('.product-card-large'))" style="cursor: pointer;">
+                        <img loading="lazy" decoding="async" src="img-gal-combo-extractos-estudio-v1-3x4.webp" width="1086" height="1448" alt="Combo Extractos Naturales JA By Julie Valencia: Shampoo y Acondicionador Extractos Naturales, frascos reales de 1000 ml">
                     </div>
                     <div class="product-info">
                         <span class="ext-tag v3-etq">Shampoo + Acondicionador</span><h3><a class="lc-ver-n" href="combo-extractos.html">Combo Extractos Naturales JA</a><br><img class="by-julie" src="firma-by-julie-valencia.png?v=2" alt="By Julie Valencia" width="120" height="30" > <span class="lc-size">(1000 ml c/u)</span></h3>
@@ -1062,9 +1056,9 @@ html body .product-card-large .qty-btn{border-radius:0!important;background:#111
                 </div>
 
                 <!-- COMBO 2. ACEITE DE ARGÃ N -->
-                <div class="product-card-large" data-need="seco" id="shampoo-argan" data-name="Shampoo L&iacute;nea Arg&aacute;n JA By Julie Valencia (500 ml)" data-weight="500" data-price="36000" data-img="tienda-shampoo-argan-v1-1x1.webp">
-                    <div class="product-image-container foto-tienda" style="--foto:url('tienda-shampoo-argan-v1-1x1.webp')" onclick="openProductModal(this.closest('.product-card-large'))" style="cursor: pointer;">
-                        <img loading="lazy" decoding="async" src="tienda-shampoo-argan-v1-1x1.webp" width="1600" height="1600" alt="Shampoo Línea Argán JA By Julie Valencia, frasco real de 500 ml">
+                <div class="product-card-large" data-need="seco" id="shampoo-argan" data-name="Shampoo L&iacute;nea Arg&aacute;n JA By Julie Valencia (500 ml)" data-weight="500" data-price="36000" data-img="img-gal-shampoo-argan-estudio-v1-3x4.webp">
+                    <div class="product-image-container foto-tienda foto-3x4" style="--foto:url('img-gal-shampoo-argan-estudio-v1-3x4.webp')" onclick="openProductModal(this.closest('.product-card-large'))" style="cursor: pointer;">
+                        <img loading="lazy" decoding="async" src="img-gal-shampoo-argan-estudio-v1-3x4.webp" width="1087" height="1447" alt="Shampoo Línea Argán JA By Julie Valencia, frasco real de 500 ml">
                     </div>
                     <div class="product-info">
                         <span class="ext-tag v3-etq">Shampoo con 3 activos</span><h3><a class="lc-ver-n" href="shampoo-argan.html">Shampoo L&iacute;nea Arg&aacute;n JA</a><br><img class="by-julie" src="firma-by-julie-valencia.png?v=2" alt="By Julie Valencia" width="120" height="30" > <span class="lc-size">(500 ml)</span></h3>
@@ -1149,9 +1143,9 @@ html body .product-card-large .qty-btn{border-radius:0!important;background:#111
                 </div>
 
                 <!-- 4. ACONDICIONADOR ARGÁN -->
-                <div class="product-card-large" data-need="seco" id="acondicionador-argan" data-name="Acondicionador L&iacute;nea Arg&aacute;n JA By Julie Valencia (500 ml)" data-weight="500" data-price="37000" data-img="tienda-acondicionador-argan-v1-1x1.webp">
-                    <div class="product-image-container foto-tienda" style="--foto:url('tienda-acondicionador-argan-v1-1x1.webp')" onclick="openProductModal(this.closest('.product-card-large'))" style="cursor: pointer;">
-                        <img loading="lazy" decoding="async" src="tienda-acondicionador-argan-v1-1x1.webp" width="1600" height="1600" alt="Acondicionador Línea Argán JA By Julie Valencia, frasco real de 500 ml">
+                <div class="product-card-large" data-need="seco" id="acondicionador-argan" data-name="Acondicionador L&iacute;nea Arg&aacute;n JA By Julie Valencia (500 ml)" data-weight="500" data-price="37000" data-img="img-gal-acondicionador-argan-estudio-v1-3x4.webp">
+                    <div class="product-image-container foto-tienda foto-3x4" style="--foto:url('img-gal-acondicionador-argan-estudio-v1-3x4.webp')" onclick="openProductModal(this.closest('.product-card-large'))" style="cursor: pointer;">
+                        <img loading="lazy" decoding="async" src="img-gal-acondicionador-argan-estudio-v1-3x4.webp" width="1086" height="1448" alt="Acondicionador Línea Argán JA By Julie Valencia, frasco real de 500 ml">
                     </div>
                     <div class="product-info">
                         <span class="ext-tag v3-etq">Acondicionador con 6 activos</span><h3><a class="lc-ver-n" href="acondicionador-argan.html">Acondicionador L&iacute;nea Arg&aacute;n JA</a><br><img class="by-julie" src="firma-by-julie-valencia.png?v=2" alt="By Julie Valencia" width="120" height="30" > <span class="lc-size">(500 ml)</span></h3>
@@ -1238,9 +1232,9 @@ html body .product-card-large .qty-btn{border-radius:0!important;background:#111
                 </div>
 
                 <!-- 5. MASCARILLA ORO LÍQUIDO -->
-                <div class="product-card-large" data-need="seco" id="combo-argan" data-name="Combo L&iacute;nea Arg&aacute;n JA By Julie Valencia (500 ml c/u)" data-weight="1000" data-price="70000" data-img="tienda-combo-linea-argan-v1-1x1.webp">
-                    <div class="product-image-container foto-tienda" style="--foto:url('tienda-combo-linea-argan-v1-1x1.webp')" onclick="openProductModal(this.closest('.product-card-large'))" style="cursor: pointer;">
-                        <img loading="lazy" decoding="async" src="tienda-combo-linea-argan-v1-1x1.webp" width="1600" height="1600" alt="Combo Línea Argán JA By Julie Valencia, shampoo y acondicionador de 500 ml">
+                <div class="product-card-large" data-need="seco" id="combo-argan" data-name="Combo L&iacute;nea Arg&aacute;n JA By Julie Valencia (500 ml c/u)" data-weight="1000" data-price="70000" data-img="img-gal-combo-argan-estudio-v1-3x4.webp">
+                    <div class="product-image-container foto-tienda foto-3x4" style="--foto:url('img-gal-combo-argan-estudio-v1-3x4.webp')" onclick="openProductModal(this.closest('.product-card-large'))" style="cursor: pointer;">
+                        <img loading="lazy" decoding="async" src="img-gal-combo-argan-estudio-v1-3x4.webp" width="1086" height="1448" alt="Combo Línea Argán JA By Julie Valencia, shampoo y acondicionador de 500 ml">
                     </div>
                     <div class="product-info">
                         <span class="ext-tag v3-etq">Shampoo + Acondicionador</span><h3><a class="lc-ver-n" href="combo-argan.html">Combo L&iacute;nea Arg&aacute;n JA</a><br><img class="by-julie" src="firma-by-julie-valencia.png?v=2" alt="By Julie Valencia" width="120" height="30" > <span class="lc-size">(500 ml c/u)</span></h3>
@@ -1322,9 +1316,9 @@ html body .product-card-large .qty-btn{border-radius:0!important;background:#111
                 </div>
 
                 <!-- 1. SHAMPOO EXTRACTOS -->
-                <div class="product-card-large" data-need="intensivo" id="mascarilla-oro" data-name="Mascarilla Capilar Oro L&iacute;quido 3 en 1 JA By Julie Valencia (250 ml)" data-weight="250" data-price="35000" data-img="tienda-mascarilla-oro-liquido-v1-1x1.webp">
-                    <div class="product-image-container foto-tienda" style="--foto:url('tienda-mascarilla-oro-liquido-v1-1x1.webp')" onclick="openProductModal(this.closest('.product-card-large'))" style="cursor: pointer;">
-                        <img loading="lazy" decoding="async" src="tienda-mascarilla-oro-liquido-v1-1x1.webp" width="1600" height="1600" alt="Mascarilla Capilar Oro Líquido 3 en 1 JA By Julie Valencia, 250 ml">
+                <div class="product-card-large" data-need="intensivo" id="mascarilla-oro" data-name="Mascarilla Capilar Oro L&iacute;quido 3 en 1 JA By Julie Valencia (250 ml)" data-weight="250" data-price="35000" data-img="img-gal-mascarilla-oro-estudio-v1-3x4.webp">
+                    <div class="product-image-container foto-tienda foto-3x4" style="--foto:url('img-gal-mascarilla-oro-estudio-v1-3x4.webp')" onclick="openProductModal(this.closest('.product-card-large'))" style="cursor: pointer;">
+                        <img loading="lazy" decoding="async" src="img-gal-mascarilla-oro-estudio-v1-3x4.webp" width="1086" height="1448" alt="Mascarilla Capilar Oro Líquido 3 en 1 JA By Julie Valencia, 250 ml">
                     </div>
                     <div class="product-info">
                         <span class="ext-tag v3-etq">3 usos en 1 tubo</span><h3><a class="lc-ver-n" href="mascarilla-oro.html">Mascarilla Capilar Oro L&iacute;quido 3 en 1 JA</a><br><img class="by-julie" src="firma-by-julie-valencia.png?v=2" alt="By Julie Valencia" width="120" height="30" > <span class="lc-size">(250 ml)</span></h3>
@@ -1410,9 +1404,9 @@ html body .product-card-large .qty-btn{border-radius:0!important;background:#111
                 </div>
 
                 <!-- 6. TRATAMIENTO MULTIACTIVO -->
-                <div class="product-card-large" data-need="intensivo" id="tratamiento-multiactivo" data-name="Tratamiento Multiactivo 12-en-1 JA By Julie Valencia (300 ml)" data-weight="300" data-price="36000" data-img="tienda-tratamiento-multiactivo-v1-1x1.webp">
-                    <div class="product-image-container foto-tienda" style="--foto:url('tienda-tratamiento-multiactivo-v1-1x1.webp')" onclick="openProductModal(this.closest('.product-card-large'))" style="cursor: pointer;">
-                        <img loading="lazy" decoding="async" src="tienda-tratamiento-multiactivo-v1-1x1.webp" width="1600" height="1600" alt="Tratamiento Multiactivo 12-en-1 JA By Julie Valencia, frasco real de 300 ml">
+                <div class="product-card-large" data-need="intensivo" id="tratamiento-multiactivo" data-name="Tratamiento Multiactivo 12-en-1 JA By Julie Valencia (300 ml)" data-weight="300" data-price="36000" data-img="img-gal-tratamiento-multiactivo-estudio-v1-3x4.webp">
+                    <div class="product-image-container foto-tienda foto-3x4" style="--foto:url('img-gal-tratamiento-multiactivo-estudio-v1-3x4.webp')" onclick="openProductModal(this.closest('.product-card-large'))" style="cursor: pointer;">
+                        <img loading="lazy" decoding="async" src="img-gal-tratamiento-multiactivo-estudio-v1-3x4.webp" width="1086" height="1448" alt="Tratamiento Multiactivo 12-en-1 JA By Julie Valencia, frasco real de 300 ml">
                     </div>
                     <div class="product-info">
                         <span class="ext-tag v3-etq">Restaura, nutre e hidrata</span><h3><a class="lc-ver-n" href="tratamiento-multiactivo.html">Tratamiento Multiactivo 12-en-1 JA</a><br><img class="by-julie" src="firma-by-julie-valencia.png?v=2" alt="By Julie Valencia" width="120" height="30" > <span class="lc-size">(300 ml)</span></h3>
@@ -1507,9 +1501,9 @@ html body .product-card-large .qty-btn{border-radius:0!important;background:#111
                 </div>
 
                 <!-- 7. AMPOLLA REPARACIÓN S.O.S. -->
-                <div class="product-card-large" data-need="intensivo" id="ampolla-sos" data-name="Ampolla S.O.S. JA By Julie Valencia (20 ml)" data-weight="20" data-price="16000" data-img="tienda-ampolla-reparacion-sos-v1-1x1.webp">
-                    <div class="product-image-container foto-tienda" style="--foto:url('tienda-ampolla-reparacion-sos-v1-1x1.webp')" onclick="openProductModal(this.closest('.product-card-large'))" style="cursor: pointer;">
-                        <img loading="lazy" decoding="async" src="tienda-ampolla-reparacion-sos-v1-1x1.webp" width="1600" height="1600" alt="Ampolla S.O.S. JA By Julie Valencia, 20 ml">
+                <div class="product-card-large" data-need="intensivo" id="ampolla-sos" data-name="Ampolla S.O.S. JA By Julie Valencia (20 ml)" data-weight="20" data-price="16000" data-img="img-gal-ampolla-sos-estudio-v1-3x4.webp">
+                    <div class="product-image-container foto-tienda foto-3x4" style="--foto:url('img-gal-ampolla-sos-estudio-v1-3x4.webp')" onclick="openProductModal(this.closest('.product-card-large'))" style="cursor: pointer;">
+                        <img loading="lazy" decoding="async" src="img-gal-ampolla-sos-estudio-v1-3x4.webp" width="1086" height="1448" alt="Ampolla S.O.S. JA By Julie Valencia, 20 ml">
                     </div>
                     <div class="product-info">
                         <span class="ext-tag v3-etq">Shot de nutrici&oacute;n en aceites</span><h3><a class="lc-ver-n" href="ampolla-sos.html">Ampolla S.O.S. JA</a><br><img class="by-julie" src="firma-by-julie-valencia.png?v=2" alt="By Julie Valencia" width="120" height="30" > <span class="lc-size">(20 ml)</span></h3>
@@ -1599,9 +1593,9 @@ html body .product-card-large .qty-btn{border-radius:0!important;background:#111
                 </div>
 
                 <!-- 8. TERMOPROTECTOR Y PERFUME -->
-                <div class="product-card-large" data-need="frizz" id="termoprotector" data-name="Termoprotector y Perfume Capilar JA By Julie Valencia (250 ml)" data-weight="250" data-price="35000" data-img="tienda-termoprotector-perfume-capilar-v1-1x1.webp">
-                    <div class="product-image-container foto-tienda" style="--foto:url('tienda-termoprotector-perfume-capilar-v1-1x1.webp')" onclick="openProductModal(this.closest('.product-card-large'))" style="cursor: pointer;">
-                        <img loading="lazy" decoding="async" src="tienda-termoprotector-perfume-capilar-v1-1x1.webp" width="1600" height="1600" alt="Termoprotector y Perfume Capilar JA By Julie Valencia, 250 ml">
+                <div class="product-card-large" data-need="frizz" id="termoprotector" data-name="Termoprotector y Perfume Capilar JA By Julie Valencia (250 ml)" data-weight="250" data-price="35000" data-img="img-gal-termoprotector-estudio-v1-3x4.webp">
+                    <div class="product-image-container foto-tienda foto-3x4" style="--foto:url('img-gal-termoprotector-estudio-v1-3x4.webp')" onclick="openProductModal(this.closest('.product-card-large'))" style="cursor: pointer;">
+                        <img loading="lazy" decoding="async" src="img-gal-termoprotector-estudio-v1-3x4.webp" width="1087" height="1447" alt="Termoprotector y Perfume Capilar JA By Julie Valencia, 250 ml">
                     </div>
                     <div class="product-info">
                         <span class="ext-tag v3-etq">Protege, perfuma y ayuda con el frizz</span><h3><a class="lc-ver-n" href="termoprotector.html">Termoprotector y Perfume Capilar JA</a><br><img class="by-julie" src="firma-by-julie-valencia.png?v=2" alt="By Julie Valencia" width="120" height="30" > <span class="lc-size">(250 ml)</span></h3>
@@ -1682,9 +1676,9 @@ html body .product-card-large .qty-btn{border-radius:0!important;background:#111
                 </div>
 
                 <!-- 9. ACEITE REPARADOR -->
-                <div class="product-card-large" data-need="frizz" id="aceite-argan" data-name="Aceite de Arg&aacute;n y Macadamia JA By Julie Valencia (60 ml)" data-weight="60" data-price="28000" data-img="tienda-aceite-argan-macadamia-v1-1x1.webp">
-                    <div class="product-image-container foto-tienda" style="--foto:url('tienda-aceite-argan-macadamia-v1-1x1.webp')" onclick="openProductModal(this.closest('.product-card-large'))" style="cursor: pointer;">
-                        <img loading="lazy" decoding="async" src="tienda-aceite-argan-macadamia-v1-1x1.webp" width="1600" height="1600" alt="Aceite de Arg&aacute;n y Macadamia JA By Julie Valencia, frasco real de 60 ml">
+                <div class="product-card-large" data-need="frizz" id="aceite-argan" data-name="Aceite de Arg&aacute;n y Macadamia JA By Julie Valencia (60 ml)" data-weight="60" data-price="28000" data-img="img-gal-aceite-argan-estudio-v1-3x4.webp">
+                    <div class="product-image-container foto-tienda foto-3x4" style="--foto:url('img-gal-aceite-argan-estudio-v1-3x4.webp')" onclick="openProductModal(this.closest('.product-card-large'))" style="cursor: pointer;">
+                        <img loading="lazy" decoding="async" src="img-gal-aceite-argan-estudio-v1-3x4.webp" width="1086" height="1448" alt="Aceite de Arg&aacute;n y Macadamia JA By Julie Valencia, frasco real de 60 ml">
                     </div>
                     <div class="product-info">
                         <span class="ext-tag v3-etq">Nutrici&oacute;n y acabado en spray</span><h3><a class="lc-ver-n" href="aceite-argan.html">Aceite de Arg&aacute;n y Macadamia JA</a><br><img class="by-julie" src="firma-by-julie-valencia.png?v=2" alt="By Julie Valencia" width="120" height="30" > <span class="lc-size">(60 ml)</span></h3>
@@ -1764,7 +1758,7 @@ html body .product-card-large .qty-btn{border-radius:0!important;background:#111
                         </div>
                     </div>
                 </div>
-            </div><p class="lc-nota-ref" style="margin:14px 0 0;font-size:12px;line-height:1.4;color:#6b6b6b;text-align:center">*Imagen de referencia.</p>
+            </div><p class="lc-nota-ref" style="margin:14px 0 0;font-size:12px;line-height:1.4;color:#6b6b6b;text-align:center">*Imagen de referencia.</p><div class="lc-sobre"><h2>Sobre la Línea de Cuidado</h2><p class="lc-intro">El secreto de un cabello bonito no está en fórmulas mágicas: está en darle a tu cuero cabelludo y a tu cabello lo que de verdad necesitan. En <strong>JA By Julie Valencia</strong> creamos una línea propia, hecha en Colombia y con Registro Sanitario INVIMA vigente, para que lleves a casa el cuidado del salón: extractos de plantas, argán y macadamia que limpian, acondicionan y dejan tu cabello suave, brillante y fácil de peinar, tengas alisado, tintura o cabello natural.</p><div class="lc-sobre-ctas"><a href="diagnostico-productos.html" class="btn">Hacer el test de productos</a></div></div>
     </div>
   </section>
 
@@ -2273,6 +2267,7 @@ document.querySelectorAll('.fade').forEach(function(el){io.observe(el)});
 <script src="js/linea-agregar.js?v=202611251415" defer></script>
 <script src="js/cabecera-compacta.js?v=202611260130" defer></script>
 <script src="/js/sitio-compacto.js?v=202611260804" defer></script>
+<script src="js/galeria.js?v=20261130m" defer></script>
 </body></html>
 
 <script>(function(){var h=document.getElementById("minibar");function f(){if(h)h.classList.toggle("on",window.scrollY>280)}window.addEventListener("scroll",f,{passive:true});f()})();</script>

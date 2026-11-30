@@ -213,7 +213,14 @@ function initArticlePage(articles) {
     const sourcesList = document.getElementById('art-sources-list');
     if (sourcesBox && sourcesList) {
         if (article.sources && article.sources.length > 0) {
-            sourcesList.innerHTML = article.sources.map(src => `<li>${src}</li>`).join('');
+            // cada fuente puede venir como texto o como {title, url}
+            sourcesList.innerHTML = article.sources.map(src => {
+                if (typeof src === 'string') return `<li>${src}</li>`;
+                const texto = src.title || src.url || '';
+                return src.url
+                    ? `<li><a href="${src.url}" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;overflow-wrap:anywhere">${texto}</a></li>`
+                    : `<li>${texto}</li>`;
+            }).join('');
             sourcesBox.style.display = 'block';
         } else {
             sourcesBox.style.display = 'none';
