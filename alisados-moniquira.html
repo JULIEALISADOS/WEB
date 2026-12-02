@@ -890,7 +890,7 @@ function playCard(c,from){
   if(from!=null){try{v.currentTime=from}catch(e){}}
   var p=v.play();
   if(p&&p.catch){p.catch(function(err){LOG('play() bloqueado: '+err.name+' -> se reintenta tras la primera interaccion');pendientePlay=true})}
-  c.querySelector('.vc__btn--pausa').innerHTML=ICON_PAUSA;
+  var bp=c.querySelector('.vc__btn--pausa');if(bp)bp.innerHTML=ICON_PAUSA;  // las tarjetas de imagen (rutinas) no tienen boton
 }
 function stopCard(c){c._v.pause()}
 var pendientePlay=false;
@@ -929,6 +929,12 @@ track.addEventListener('transitionend',function(e){
 function mover(pasos){centrar();go(active+pasos)}
 function restartTimer(){clearInterval(timer);if(enMarcha)timer=setInterval(function(){if(!dragging)mover(1)},AUTO_MS)}
 
+/* imagen de rutina: si se arrastro, no abre el enlace; si es una vecina, primero la centra */
+track.addEventListener('click',function(e){
+  var l=e.target.closest('a.vc__imglink');if(!l)return;
+  var c=l.closest('.vc__card');
+  if(dragMoved||(c&&c._i!==active)){e.preventDefault();e.stopPropagation();if(!dragMoved&&c)go(c._i)}
+},true);
 /* clic en una vecina = pasa a ser la activa; botones de sonido y pausa */
 track.addEventListener('click',function(e){
   var c=e.target.closest('.vc__card');if(!c||dragMoved||e.target.closest('a'))return;
@@ -946,7 +952,7 @@ Array.prototype.forEach.call(document.querySelectorAll('.vc__fl'),function(b){
 var sx=0,dragMoved=false,agarrado=false;
 stage.addEventListener('dragstart',function(e){e.preventDefault()});
 stage.addEventListener('pointerdown',function(e){
-  if(e.button>0||e.target.closest('button,a'))return;
+  if(e.button>0||e.target.closest('button,a:not(.vc__imglink)'))return;
   centrar();agarrado=true;dragging=true;dragMoved=false;sx=e.clientX;
 });
 window.addEventListener('pointermove',function(e){
