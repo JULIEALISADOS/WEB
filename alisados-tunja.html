@@ -244,7 +244,7 @@ footer.pie{background:#000;color:#fff;padding:60px var(--gut) 0}
 .vc__card{flex:0 0 var(--card-w);width:var(--card-w);margin-left:var(--gap);display:flex;flex-direction:column;position:relative;cursor:pointer;opacity:.45;transition:opacity .4s}
 .vc__card.activa{opacity:1}
 .vc__media{position:relative;width:100%;aspect-ratio:9/16;overflow:hidden;border-radius:12px;background:#f4f4f4}
-.vc__media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.vc__media img,.vc__imglink{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}.vc__media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
 .vc__btn{position:absolute;right:8px;width:40px;height:40px;border-radius:20px;border:0;background:rgba(0,0,0,.45);color:#fff;display:none;align-items:center;justify-content:center;cursor:pointer;padding:0}
 .vc__card.activa .vc__btn{display:flex}
 .vc__btn--mute{top:8px}.vc__btn--pausa{top:56px}
@@ -805,11 +805,21 @@ document.querySelectorAll('#drawer a').forEach(function(a){a.onclick=function(){
 /* ===== Datos: los 6 videos promo (servicios sin precio; los precios se toman de la web en vivo) ===== */
 var SLIDES=[
 {src:'promo-alisado-saludable-diciembre.mp4',t:'Alisado Saludable',s:'desde $200.000',wa:'Hola, quiero agendar el Alisado Saludable'},
+{img:'promo-completo-extractos-diciembre-9x16.webp',mini:'promo-completo-extractos-diciembre-mini.webp',href:'combo-extractos.html',alt:'Completo Extractos JA: 7 productos para frizz, brillo y puntas secas, el día de tu servicio',t:'Completo Extractos',s:'$205.000 · el día de tu servicio',wa:'Hola, quiero agendar mi servicio y llevar el Completo Extractos'},
+{img:'promo-completo-argan-diciembre-9x16.webp',mini:'promo-completo-argan-diciembre-mini.webp',href:'combo-argan.html',alt:'Completo Argán JA: 7 productos Argán para cabello maltratado, el día de tu servicio',t:'Completo Argán',s:'$200.000 · el día de tu servicio',wa:'Hola, quiero agendar mi servicio y llevar el Completo Argán'},
 {src:'promo-alisado-classic-diciembre.mp4',t:'Alisado Classic',s:'desde $160.000',wa:'Hola, quiero agendar el Alisado Classic'},
+{img:'promo-duo-extractos-diciembre-9x16.webp',mini:'promo-duo-extractos-diciembre-mini.webp',href:'combo-extractos.html',alt:'Dúo Extractos JA: shampoo y acondicionador Extractos, el día de tu servicio',t:'Dúo Extractos',s:'$74.000',wa:'Hola, quiero el Dúo Extractos'},
+{img:'promo-duo-argan-diciembre-9x16.webp',mini:'promo-duo-argan-diciembre-mini.webp',href:'combo-argan.html',alt:'Dúo Argán JA: shampoo y acondicionador Argán, el día de tu servicio',t:'Dúo Argán',s:'$70.000',wa:'Hola, quiero el Dúo Argán'},
 {src:'promo-emulsion-zero-diciembre.mp4',t:'Emulsión Zero',s:'$170.000',wa:'Hola, quiero agendar la Emulsión Zero'},
+{img:'promo-kit-acabado-diciembre-9x16.webp',mini:'promo-kit-acabado-diciembre-mini.webp',href:'promociones-condiciones.html#rutinas',alt:'Kit Acabado JA: kit de acabado para tu rutina, el día de tu servicio',t:'Kit Acabado',s:'$60.000 · el día de tu servicio',wa:'Hola, quiero agendar mi servicio y llevar el Kit Acabado'},
 {src:'promo-reposicion-aminoacidos-diciembre.mp4',t:'Reposición de Aminoácidos',s:'$160.000',wa:'Hola, quiero agendar la Reposición de Aminoácidos'},
+{img:'promo-kit-restauracion-diciembre-9x16.webp',mini:'promo-kit-restauracion-diciembre-mini.webp',href:'promociones-condiciones.html#rutinas',alt:'Kit Restauración JA: kit de restauración para tu rutina, el día de tu servicio',t:'Kit Restauración',s:'$83.000 · el día de tu servicio',wa:'Hola, quiero agendar mi servicio y llevar el Kit Restauración'},
 {src:'promo-re-code-diciembre.mp4',t:'Re-Code',s:'$150.000',wa:'Hola, quiero agendar el Re-Code'},
-{src:'promo-hidracomplex-diciembre.mp4',t:'Hidra-Complex 2x1',s:'$120.000 las dos',wa:'Hola, quiero agendar el Hidra-Complex 2x1'}
+{img:'promo-duo-acabado-extractos-diciembre-9x16.webp',mini:'promo-duo-acabado-extractos-diciembre-mini.webp',href:'promociones-condiciones.html#rutinas',alt:'Dúo + Acabado Extractos JA: dúo Extractos más Kit Acabado, el día de tu servicio',t:'Dúo + Acabado Extractos',s:'$130.000 · el día de tu servicio',wa:'Hola, quiero agendar mi servicio y llevar el Dúo + Acabado Extractos'},
+{img:'promo-duo-acabado-argan-diciembre-9x16.webp',mini:'promo-duo-acabado-argan-diciembre-mini.webp',href:'promociones-condiciones.html#rutinas',alt:'Dúo + Acabado Argán JA: dúo Argán más Kit Acabado, el día de tu servicio',t:'Dúo + Acabado Argán',s:'$126.000 · el día de tu servicio',wa:'Hola, quiero agendar mi servicio y llevar el Dúo + Acabado Argán'},
+{src:'promo-hidracomplex-diciembre.mp4',t:'Hidra-Complex 2x1',s:'$120.000 las dos',wa:'Hola, quiero agendar el Hidra-Complex 2x1'},
+{img:'promo-duo-restauracion-extractos-diciembre-9x16.webp',mini:'promo-duo-restauracion-extractos-diciembre-mini.webp',href:'promociones-condiciones.html#rutinas',alt:'Dúo + Restauración Extractos JA: dúo Extractos más Kit Restauración, el día de tu servicio',t:'Dúo + Restauración Extractos',s:'$150.000 · el día de tu servicio',wa:'Hola, quiero agendar mi servicio y llevar el Dúo + Restauración Extractos'},
+{img:'promo-duo-restauracion-argan-diciembre-9x16.webp',mini:'promo-duo-restauracion-argan-diciembre-mini.webp',href:'promociones-condiciones.html#rutinas',alt:'Dúo + Restauración Argán JA: dúo Argán más Kit Restauración, el día de tu servicio',t:'Dúo + Restauración Argán',s:'$146.000 · el día de tu servicio',wa:'Hola, quiero agendar mi servicio y llevar el Dúo + Restauración Argán'}
 ];
 var params=new URLSearchParams(location.search);
 var AUTO_MS=+(params.get('ms')||7000);       // cada video dura 7 s: pasa solo cuando termina
@@ -832,16 +842,16 @@ function build(){
       c.setAttribute('aria-label','Video '+(i+1)+' de '+N+': '+d.t);
       c.innerHTML=
         '<div class="vc__media">'+
-          '<video muted playsinline webkit-playsinline loop preload="metadata" disablepictureinpicture></video>'+
+          (d.img?'<a class="vc__imglink" href="'+d.href+'"><img src="'+d.img+'" alt="'+d.alt+'" loading="lazy" decoding="async"></a>':'<video muted playsinline webkit-playsinline loop preload="metadata" disablepictureinpicture></video>'+
           '<button type="button" class="vc__btn vc__btn--mute" aria-label="Activar sonido">'+ICON_MUTE+'</button>'+
-          '<button type="button" class="vc__btn vc__btn--pausa" aria-label="Pausar video">'+ICON_PAUSA+'</button>'+
+          '<button type="button" class="vc__btn vc__btn--pausa" aria-label="Pausar video">'+ICON_PAUSA+'</button>')+
         '</div>'+
         '<div class="vc__prod">'+
           '<img class="vc__mini" alt="" width="64" height="64" loading="lazy" decoding="async">'+
       '<div class="vc__info"><div class="vc__prod-t"></div><div class="vc__prod-s"></div></div>'+
           '<a class="vc__mas" target="_blank" rel="noopener">+</a>'+
         '</div>';
-      c.querySelector('.vc__mini').src=d.src.replace('.mp4','-mini.webp');
+      c.querySelector('.vc__mini').src=d.img?d.mini:d.src.replace('.mp4','-mini.webp');
       c.querySelector('.vc__prod-t').textContent=d.t;
       c.querySelector('.vc__prod-s').textContent=d.s;
       var a=c.querySelector('.vc__mas');
@@ -849,6 +859,7 @@ function build(){
       a.href='https://wa.me/573043588180?text='+encodeURIComponent(d.wa);
       a.setAttribute('aria-label','Agendar '+d.t+' por WhatsApp');
       var v=c.querySelector('video');
+      if(!v){v={paused:true,muted:true,currentTime:0,dataset:{},pause:function(){},play:function(){},getAttribute:function(){return 'x'}};}
       v.muted=true;v.defaultMuted=true;            // el atributo muted debe existir ANTES de play() para que el autoplay sea permitido
       v.dataset.src=d.src;
       // 25-nov (velocidad en celular): el video se carga solo cuando le toca (activa y vecinas), no los 15 al abrir la pagina
