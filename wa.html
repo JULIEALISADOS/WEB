@@ -84,10 +84,10 @@
     </script>
 
     <style>
-        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Lato', system-ui, -apple-system, sans-serif; }
         body {
-            background: linear-gradient(135deg, #121212 0%, #1a1a1a 100%);
-            color: #ffffff;
+            background: #FFFFFF;
+            color: #141414;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -96,25 +96,24 @@
             text-align: center;
         }
         .card {
-            background: rgba(30, 30, 30, 0.9);
-            border: 1px solid rgba(212, 175, 55, 0.4);
-            border-radius: 20px;
+            background: #FFFFFF;
+            border: 1px solid #E5E8E8;
+            border-radius: 0;
             padding: 40px 30px;
             max-width: 440px;
             width: 100%;
-            box-shadow: 0 15px 40px rgba(0,0,0,0.6), 0 0 25px rgba(212,175,55,0.15);
+            box-shadow: none;
         }
         .logo {
             max-width: 160px;
             height: auto;
             margin-bottom: 25px;
-            filter: drop-shadow(0 4px 10px rgba(0,0,0,0.5));
         }
         .spinner {
             width: 48px;
             height: 48px;
-            border: 4px solid rgba(212, 175, 55, 0.2);
-            border-top-color: #D4AF37;
+            border: 4px solid rgba(255, 61, 154, 0.18);
+            border-top-color: #FF3D9A;
             border-radius: 50%;
             animation: spin 0.8s linear infinite;
             margin: 0 auto 20px auto;
@@ -123,37 +122,39 @@
             to { transform: rotate(360deg); }
         }
         h1 {
-            font-size: 20px;
-            color: #f3e5ab;
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 24px;
+            color: #141414;
             margin-bottom: 10px;
-            font-weight: 600;
+            font-weight: 700;
         }
         p {
-            font-size: 14px;
-            color: #cccccc;
+            font-size: 15px;
+            color: #555555;
             line-height: 1.6;
             margin-bottom: 25px;
         }
         .btn-wa {
             display: inline-block;
-            background: #25D366;
+            background: #FF3D9A;
             color: #ffffff;
             font-weight: 700;
             text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: .08em;
             padding: 14px 28px;
-            border-radius: 30px;
-            font-size: 15px;
-            box-shadow: 0 4px 15px rgba(37,211,102,0.4);
-            transition: transform 0.2s, background 0.2s;
+            border-radius: 0;
+            font-size: 14px;
+            box-shadow: none;
+            transition: background 0.2s;
         }
         .btn-wa:hover {
-            transform: scale(1.03);
-            background: #20ba59;
+            background: #141414;
         }
         .security-badge {
             margin-top: 25px;
             font-size: 11px;
-            color: #888888;
+            color: #666666;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -162,11 +163,11 @@
         .sic-badge {
             margin-top: 15px;
             font-size: 0.75rem;
-            color: #888;
+            color: #666;
             text-align: center;
         }
         .sic-badge a {
-            color: #aaa;
+            color: #666;
             text-decoration: none;
             display: inline-flex;
             align-items: center;
@@ -175,9 +176,10 @@
             transition: color 0.2s;
         }
         .sic-badge a:hover {
-            color: #D4AF37;
+            color: #FF3D9A;
         }
     </style>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
 </head>
 <body>
     <div class="card">
@@ -187,7 +189,7 @@
         <p>Estamos transfiriéndote de forma segura con una de nuestras asesoras expertas para atender tu solicitud.</p>
         <a id="btnFallback" href="#" class="btn-wa">Abrir WhatsApp Directamente</a>
         <div class="security-badge">
-            <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#FF3D9A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
             <span>Conexi&oacute;n Oficial y Verificada &bull; Julie Alisados S.A.S.</span>
         </div>
         <div class="sic-badge">

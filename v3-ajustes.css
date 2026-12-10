@@ -291,3 +291,14 @@ body{padding-bottom:0!important}
 }
 @media (max-width:768px){.cart-floating-bar.active{bottom:16px!important}}
 body:has(.cart-floating-bar.active:not(.minimized)) .wa-float,body:has(.cart-floating-bar.active:not(.minimized)) .wa-flot3{display:none!important}
+
+/* Director 10-dic-2026 (manual 3 §4.21): el fucsia #FF3D9A tambien en paginas legales, promociones, preguntas y terapias; un solo rosado y sin verde en "EN STOCK".
+   El texto legal sigue en #141414 para que se lea bien: el fucsia va en la etiqueta, la raya de los subtitulos y el subrayado de los enlaces. */
+main.doc>h1:first-of-type::before,.doc-hero h1::before{content:"\2726  cuentas claras";display:block;font:700 11px/1.4 Lato,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#FF3D9A;margin:0 0 10px}
+main.doc h2{border-left:3px solid #FF3D9A;padding-left:12px}
+main.doc p a,main.doc li a,main.doc td a{color:#141414;text-decoration:underline;text-decoration-color:#FF3D9A;text-decoration-thickness:2px;text-underline-offset:3px}
+main.doc hr{border:0;border-top:1px solid #E5E8E8}
+.sv-hero .spark{color:#FF3D9A!important}
+.services-list .feature-box h3{border-left:3px solid #FF3D9A;padding-left:10px}
+.product-card-large:not(.pp-card) p.lc-dol{color:#141414!important}
+.stock-badge{background:#FFFFFF!important;color:#141414!important;border-color:#141414!important}
