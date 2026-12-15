@@ -1,3 +1,5 @@
+/* 15-dic-2026: las imagenes con width/height (evita saltos de pagina) no deben fijar la altura; la altura la dan el ancho y la proporcion */
+:where(img){height:auto}
 /* Ajustes V3 comunes a las 26 páginas: tableta, celular y toques con el dedo. */
 /* Pie de página: columnas flexibles (antes 320px+498px fijas = desborde de 229px en tableta) */
 @media (min-width:768px) and (max-width:1100px){
