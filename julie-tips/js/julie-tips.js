@@ -333,6 +333,8 @@ function initReadingProgressBar() {
 
 // Inyección de Schemas JSON-LD
 function injectSchemas(article) {
+    // Si la página ya trae los datos estructurados en el HTML (pre-renderizados), no duplicarlos
+    if (document.getElementById('ld-articulo')) return;
     // 1. Schema BlogPosting
     const blogSchema = {
         "@context": "https://schema.org",
