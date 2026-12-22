@@ -143,9 +143,11 @@
         if (window.ttq) {
             try {
                 if (choice.ads && typeof window.ttq.grantConsent === 'function') {
+                    if (typeof window.ttq.enableCookie === 'function') window.ttq.enableCookie();
                     window.ttq.grantConsent();
                 } else if (!choice.ads && typeof window.ttq.revokeConsent === 'function') {
                     window.ttq.revokeConsent();
+                    if (typeof window.ttq.disableCookie === 'function') window.ttq.disableCookie();
                 }
             } catch (e) {}
         }
