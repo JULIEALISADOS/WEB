@@ -244,9 +244,144 @@ function openCheckoutModal() {
     if (mpAmountEl) mpAmountEl.textContent = formattedTotal;
 
     calculateEnviaShipping();
+    renderCartSuggestions(listEl);
 
     overlay.classList.add('active');
     document.body.style.overflow = 'hidden';
+}
+
+// 4b. "Completa tu rutina": venta sugerida DENTRO del carrito (21-dic-2026).
+// Solo sugiere productos que ya estan en esta misma pagina, con su precio y textos en vivo
+// (data-price, .ext-tag). Sin regalos, descuentos ni envio gratis.
+const CART_SUG_KEYS = [
+    ['Shampoo L\u00ednea Arg\u00e1n', 'sa'], ['Acondicionador L\u00ednea Arg\u00e1n', 'aa'], ['Combo L\u00ednea Arg\u00e1n', 'ca'],
+    ['Shampoo Extractos', 'se'], ['Acondicionador Extractos', 'ae'], ['Combo Extractos', 'ce'],
+    ['Mascarilla Capilar Oro', 'mo'], ['Termoprotector', 'te'], ['Aceite de Arg\u00e1n', 'ac'],
+    ['Ampolla S.O.S', 'am'], ['Tratamiento Multiactivo', 'tm']
+];
+const CART_SUG_MAP = {
+    sa: ['aa', 'ac', 'tm'], aa: ['sa', 'tm', 'ac'], ca: ['tm', 'ac', 'mo'],
+    se: ['ae', 'te', 'mo'], ae: ['se', 'mo', 'te'], ce: ['mo', 'te'],
+    mo: ['am', 'te', 'ac'], te: ['ac', 'mo'], ac: ['te', 'am', 'mo'],
+    am: ['tm', 'ac'], tm: ['am', 'sa', 'ac']
+};
+// Lo que ya cubre un producto del carrito (el combo trae shampoo y acondicionador)
+const CART_SUG_CUBRE = { ca: ['sa', 'aa'], ce: ['se', 'ae'], sa: ['ca'], aa: ['ca'], se: ['ce'], ae: ['ce'] };
+
+function cartSugKey(name) {
+    const n = (name || '').trim();
+    const hit = CART_SUG_KEYS.find(k => n.indexOf(k[0]) === 0);
+    return hit ? hit[1] : null;
+}
+
+function renderCartSuggestions(listEl) {
+    const old = document.getElementById('cartSugBox');
+    if (old) old.remove();
+    if (!listEl) return;
+
+    const cards = {};
+    document.querySelectorAll('.product-card-large[data-name][data-price]').forEach(c => {
+        const k = cartSugKey(c.getAttribute('data-name'));
+        if (k && (!cards[k] || c.id)) cards[k] = c; // prefiere la tarjeta con id (la de "Combina bien con")
+    });
+
+    const enCarrito = new Set();
+    Object.keys(cart).forEach(name => { const k = cartSugKey(name); if (k) enCarrito.add(k); });
+    if (!enCarrito.size) return;
+    const bloqueado = new Set(enCarrito);
+    enCarrito.forEach(k => (CART_SUG_CUBRE[k] || []).forEach(x => bloqueado.add(x)));
+
+    // Si ya lleva shampoo y acondicionador de la misma linea y el combo esta en la pagina y sale mas barato, se le ofrece el cambio
+    const pares = [['sa', 'aa', 'ca'], ['se', 'ae', 'ce']];
+    let cambio = null;
+    pares.forEach(([s, a, co]) => {
+        if (cambio || !enCarrito.has(s) || !enCarrito.has(a) || !cards[co] || !cards[s] || !cards[a]) return;
+        const pr = el => parseInt(el.getAttribute('data-price') || '0', 10);
+        if (pr(cards[co]) < pr(cards[s]) + pr(cards[a])) cambio = { s: s, a: a, co: co, ahorro: pr(cards[s]) + pr(cards[a]) - pr(cards[co]) };
+    });
+
+    const elegidos = [];
+    enCarrito.forEach(k => (CART_SUG_MAP[k] || []).forEach(s => {
+        if (!bloqueado.has(s) && cards[s] && elegidos.indexOf(s) < 0) elegidos.push(s);
+    }));
+    if (!elegidos.length && !cambio) return;
+
+    if (!document.getElementById('cartSugCss')) {
+        const st = document.createElement('style');
+        st.id = 'cartSugCss';
+        st.textContent = '.csug{margin-top:12px;padding:12px;border:1px dashed var(--gold-dark,#b8975a);background:#fffaf2}' +
+            '.csug h5{margin:0 0 8px;font-size:.92rem}' +
+            '.csug-row{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--line,#eee)}' +
+            '.csug-row:first-of-type{border-top:0}' +
+            '.csug-row img{width:44px;height:56px;object-fit:cover;flex:0 0 44px}' +
+            '.csug-t{flex:1;min-width:0;font-size:.85rem;line-height:1.3}' +
+            '.csug-t b{display:block}.csug-t span{color:#666;font-size:.78rem}' +
+            '.csug-t .csug-p{display:block;color:var(--ink,#111);font-weight:700;font-size:.85rem;margin-top:2px}' +
+            '.csug-add{border:1px solid var(--ink,#111);background:var(--ink,#111);color:#fff;font-weight:700;font-size:.8rem;padding:8px 10px;cursor:pointer;white-space:nowrap;min-height:36px}';
+        document.head.appendChild(st);
+    }
+
+    const box = document.createElement('div');
+    box.id = 'cartSugBox';
+    box.className = 'csug';
+    box.innerHTML = '<h5>Completa tu rutina</h5>';
+    const fmt = v => new Intl.NumberFormat('es-CO', { style: 'currency', currency: 'COP', maximumFractionDigits: 0 }).format(v);
+
+    if (cambio) {
+        const nomDe = k => cards[k].getAttribute('data-name');
+        const comboCorto = nomDe(cambio.co).replace(/\s*By Julie Valencia/i, '');
+        const fila = document.createElement('div');
+        fila.className = 'csug-row';
+        const tx = document.createElement('div');
+        tx.className = 'csug-t';
+        const tb = document.createElement('b'); tb.textContent = 'Ll\u00e9valos en ' + comboCorto; tx.appendChild(tb);
+        const ts = document.createElement('span'); ts.textContent = 'Los mismos dos productos, ' + fmt(cambio.ahorro) + ' menos por cada par.'; tx.appendChild(ts);
+        fila.appendChild(tx);
+        const cb = document.createElement('button');
+        cb.type = 'button'; cb.className = 'csug-add'; cb.textContent = 'Cambiar';
+        cb.setAttribute('aria-label', 'Cambiar shampoo y acondicionador por el ' + comboCorto);
+        cb.addEventListener('click', () => {
+            const n = Math.min(cart[nomDe(cambio.s)].qty, cart[nomDe(cambio.a)].qty);
+            for (let i = 0; i < n; i++) { changeQty(cards[cambio.s], -1); changeQty(cards[cambio.a], -1); changeQty(cards[cambio.co], 1); }
+            if (typeof gtag === 'function') gtag('event', 'carrito_cambio_a_combo', { item_name: comboCorto });
+            openCheckoutModal();
+        });
+        fila.appendChild(cb);
+        box.appendChild(fila);
+    }
+
+    elegidos.slice(0, cambio ? 1 : 2).forEach(k => {
+        const c = cards[k];
+        const full = c.getAttribute('data-name');
+        const corto = full.replace(/\s*By Julie Valencia/i, '');
+        const tag = c.querySelector('.ext-tag');
+        const row = document.createElement('div');
+        row.className = 'csug-row';
+        const img = c.getAttribute('data-img');
+        if (img) { const im = document.createElement('img'); im.src = img; im.alt = ''; im.loading = 'lazy'; row.appendChild(im); }
+        const t = document.createElement('div');
+        t.className = 'csug-t';
+        const b = document.createElement('b'); b.textContent = corto; t.appendChild(b);
+        if (tag && tag.textContent.trim()) { const s = document.createElement('span'); s.textContent = tag.textContent.trim(); t.appendChild(s); }
+        row.appendChild(t);
+        const p = document.createElement('span'); p.className = 'csug-p';
+        p.textContent = fmt(parseInt(c.getAttribute('data-price') || '0', 10)); t.appendChild(p);
+        const btn = document.createElement('button');
+        btn.type = 'button'; btn.className = 'csug-add'; btn.textContent = '+ Agregar';
+        btn.setAttribute('aria-label', 'Agregar ' + corto + ' al pedido');
+        btn.addEventListener('click', () => {
+            changeQty(c, 1);
+            if (typeof gtag === 'function') {
+                gtag('event', 'carrito_sugerido_agregar', { item_name: corto, value: parseInt(c.getAttribute('data-price') || '0', 10), currency: 'COP' });
+            }
+            openCheckoutModal();
+        });
+        row.appendChild(btn);
+        box.appendChild(row);
+    });
+
+    const ref = listEl.parentNode.querySelector('.order-weight-summary');
+    listEl.parentNode.insertBefore(box, ref ? ref.nextSibling : null);
 }
 
 function closeCheckoutModal(event) {
