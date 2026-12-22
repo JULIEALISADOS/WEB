@@ -274,6 +274,22 @@ function cartSugKey(name) {
     return hit ? hit[1] : null;
 }
 
+// Aviso corto de que el producto si entro al pedido (se va solo)
+function cartSugAviso(listEl, texto) {
+    const prev = document.getElementById('cartSugOk');
+    if (prev) prev.remove();
+    if (!listEl || !listEl.parentNode) return;
+    const a = document.createElement('div');
+    a.id = 'cartSugOk';
+    a.setAttribute('role', 'status');
+    a.textContent = texto;
+    a.style.cssText = 'margin-top:10px;padding:9px 12px;background:#e9f7ee;border:1px solid #2e8b57;color:#1d5e3a;font-weight:700;font-size:.85rem;transition:opacity .4s';
+    const ref = listEl.parentNode.querySelector('.order-weight-summary');
+    listEl.parentNode.insertBefore(a, ref ? ref.nextSibling : null);
+    setTimeout(() => { a.style.opacity = '0'; }, 2200);
+    setTimeout(() => { a.remove(); }, 2700);
+}
+
 function renderCartSuggestions(listEl) {
     const old = document.getElementById('cartSugBox');
     if (old) old.remove();
@@ -332,6 +348,8 @@ function renderCartSuggestions(listEl) {
         const comboCorto = nomDe(cambio.co).replace(/\s*By Julie Valencia/i, '');
         const fila = document.createElement('div');
         fila.className = 'csug-row';
+        const cimg = cards[cambio.co].getAttribute('data-img');
+        if (cimg) { const im = document.createElement('img'); im.src = cimg; im.alt = ''; im.loading = 'lazy'; fila.appendChild(im); }
         const tx = document.createElement('div');
         tx.className = 'csug-t';
         const tb = document.createElement('b'); tb.textContent = 'Ll\u00e9valos en ' + comboCorto; tx.appendChild(tb);
@@ -345,6 +363,7 @@ function renderCartSuggestions(listEl) {
             for (let i = 0; i < n; i++) { changeQty(cards[cambio.s], -1); changeQty(cards[cambio.a], -1); changeQty(cards[cambio.co], 1); }
             if (typeof gtag === 'function') gtag('event', 'carrito_cambio_a_combo', { item_name: comboCorto });
             openCheckoutModal();
+            cartSugAviso(listEl, 'Listo: cambiado a ' + comboCorto);
         });
         fila.appendChild(cb);
         box.appendChild(fila);
@@ -375,6 +394,7 @@ function renderCartSuggestions(listEl) {
                 gtag('event', 'carrito_sugerido_agregar', { item_name: corto, value: parseInt(c.getAttribute('data-price') || '0', 10), currency: 'COP' });
             }
             openCheckoutModal();
+            cartSugAviso(listEl, 'Agregado \u2713 ' + corto);
         });
         row.appendChild(btn);
         box.appendChild(row);
