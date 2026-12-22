@@ -7,7 +7,7 @@
 .bn__s picture,.bn__s img{display:block;width:100%}
 .bn__s img{aspect-ratio:3/1;object-fit:cover;-webkit-user-drag:none;user-select:none}
 @media (max-width:767px){.bn__s img{aspect-ratio:9/16;max-height:78svh}}
-@media (min-width:768px) and (max-width:1024px){.bn__s img{aspect-ratio:2/1}}
+@media (min-width:768px) and (max-width:1024px){.bn__s img{aspect-ratio:3/1}} /* 22-dic: antes 2/1 recortaba el titular */
 .bn__dots{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:8px;pointer-events:none}
 .bn__dot{pointer-events:auto;width:10px;height:10px;padding:0;border:1px solid #111;border-radius:50%;background:rgba(255,255,255,.85);cursor:pointer;transition:width .25s,background .25s}
 .bn__dot[aria-current="true"]{width:26px;border-radius:6px;background:#111}
@@ -18,3 +18,5 @@
 @media (prefers-reduced-motion:reduce){.bn__track{scroll-behavior:auto}}
 /* 25-nov: laminas del banner clicables hacia su producto */
 .bn__l{display:block;-webkit-user-drag:none}
+/* 22-dic: los puntos van debajo de la foto para no tapar la letra pequena */
+.bn__dots{position:static;padding:10px 0 2px}
