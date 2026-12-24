@@ -43,3 +43,9 @@ html body .jh .jh__btn{gap:24px;margin-top:12px;padding:0 24px;min-height:46px}
 /* Primera visita: con el aviso de cookies abierto la foto cede altura y el boton queda libre */
 html:has(#julie-consent-banner.is-visible:not(.is-adjusting)) .jh .jh__foto img{height:clamp(110px,calc(100svh - 420px),68vw)}
 }
+/* Terapias: aviso del abono debajo del boton */
+html body section.jh--ter{padding:0;margin:0;min-height:0}
+@media (min-width:768px){html body .jh--ter .jh__tit{font-size:4.3vw}}
+html body .jh .jh__abono{display:block;max-width:34vw;margin:1vw 0 0;color:#333;font:400 clamp(12px,.9vw,15px)/1.45 Lato,Arial,sans-serif}
+html body .jh .jh__abono a{color:#111;text-decoration:underline}
+@media (max-width:767px){html body .jh .jh__abono{max-width:none;margin:10px 0 0;font-size:13px}}
