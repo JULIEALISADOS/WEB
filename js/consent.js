@@ -122,7 +122,23 @@
                 .julie-consent-text { font-size: 0.82rem; }
                 .julie-consent-actions, .julie-consent-panel-actions { display: grid; grid-template-columns: 1fr 1fr; }
                 .julie-consent-btn { width: 100%; padding: 12px 10px; }
+                /* Celular: barra compacta pegada abajo, para no tapar el titulo ni el boton de la portada */
+                html body #julie-consent-banner.julie-consent-banner {
+                    left: 0; bottom: 0; width: 100%; max-width: none;
+                    padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px)) !important;
+                    border-width: 1px 0 0 !important;
+                    transform: translateY(110%);
+                }
+                html body #julie-consent-banner.julie-consent-banner.is-visible { transform: none; }
+                html body #julie-consent-banner .julie-consent-container { gap: 8px; }
+                html body #julie-consent-banner .julie-consent-text { font-size: 12.5px !important; line-height: 1.4 !important; }
+                html body #julie-consent-banner .julie-consent-btn { padding: 0 10px !important; min-height: 40px; }
+                .julie-consent-largo { display: none; }
             }
+            @media (min-width: 641px) { .julie-consent-corto { display: none; } }
+            .bn__cap { translate: 0 calc(-1 * var(--ja-consent-sube, 0px)); transition: translate 0.4s ease; }
+            @media (max-width: 340px) { html[style*="--ja-consent-sube"] .bn__cap small { display: none; } html[style*="--ja-consent-sube"] .bn__cap strong { font-size: 1.3rem !important; } }
+            @media (prefers-reduced-motion: reduce) { .bn__cap { transition: none; } }
         `;
         document.head.appendChild(style);
     }
@@ -167,9 +183,30 @@
         };
     }
 
+    // En celular, sube el titulo y el boton de la portada solo lo que el aviso alcanza a tapar. Al cerrar el aviso vuelven a su lugar.
+    function acomodarPortada() {
+        const raiz = document.documentElement;
+        const banner = document.getElementById('julie-consent-banner');
+        const caps = document.querySelectorAll('.bn__cap');
+        let sube = 0;
+        if (banner && caps.length && window.innerWidth <= 640 && !banner.classList.contains('is-adjusting')) {
+            const techo = window.innerHeight - banner.offsetHeight;
+            caps.forEach(function (cap) {
+                const portada = cap.offsetParent || cap.parentElement;
+                const base = portada.getBoundingClientRect().top + window.scrollY + cap.offsetTop + cap.offsetHeight;
+                sube = Math.max(sube, base + 10 - techo);
+            });
+            sube = Math.min(Math.ceil(sube), 90);
+        }
+        if (sube > 0) raiz.style.setProperty('--ja-consent-sube', sube + 'px');
+        else raiz.style.removeProperty('--ja-consent-sube');
+    }
+
     function removeBanner(banner) {
         if (!banner) return;
         banner.classList.remove('is-visible');
+        window.removeEventListener('resize', acomodarPortada);
+        document.documentElement.style.removeProperty('--ja-consent-sube');
         setTimeout(() => { banner.remove(); }, 400);
     }
 
@@ -254,11 +291,12 @@
         banner.innerHTML = `
             <div class="julie-consent-container">
                 <div class="julie-consent-text">
-                    \u{1F338} En <strong>Julie Alisados</strong> cuidamos tu cabello y también tu privacidad.
+                    <span class="julie-consent-largo">\u{1F338} En <strong>Julie Alisados</strong> cuidamos tu cabello y también tu privacidad.
                     Usamos cookies para que la web funcione bien, saber qué te gusta y mostrarte promociones que de verdad te interesen.
                     Puedes aceptarlas o ajustar cuáles permites. Tus datos se tratan con respeto y conforme a la Ley 1581 de 2012.
                     Lee nuestra <a href="/politica-cookies.html" target="_blank" rel="noopener noreferrer" class="julie-consent-link">Política de Cookies</a>
-                    y nuestra <a href="/politica-datos.html" target="_blank" rel="noopener noreferrer" class="julie-consent-link">Política de Datos</a>.
+                    y nuestra <a href="/politica-datos.html" target="_blank" rel="noopener noreferrer" class="julie-consent-link">Política de Datos</a>.</span>
+                    <span class="julie-consent-corto">Usamos cookies para que la web funcione, medir visitas y mostrarte publicidad. Políticas de <a href="/politica-cookies.html" target="_blank" rel="noopener noreferrer" class="julie-consent-link">Cookies</a> y <a href="/politica-datos.html" target="_blank" rel="noopener noreferrer" class="julie-consent-link">Datos</a>.</span>
                 </div>
                 <div class="julie-consent-actions">
                     <button type="button" id="btn-consent-adjust" class="julie-consent-btn julie-consent-btn-adjust" aria-expanded="false" aria-controls="julie-consent-panel">Ajustar</button>
@@ -301,6 +339,8 @@
         btnAdjust.addEventListener('click', openPanel);
         if (openAdjust) openPanel();
 
+        window.addEventListener('resize', acomodarPortada);
+
         const all = { analytics: true, ads: true };
         document.getElementById('btn-consent-accept').addEventListener('click', () => saveChoice(all, banner));
         document.getElementById('btn-consent-accept-all').addEventListener('click', () => saveChoice(all, banner));
@@ -309,7 +349,7 @@
         });
 
         requestAnimationFrame(() => {
-            setTimeout(() => { banner.classList.add('is-visible'); }, 50);
+            setTimeout(() => { banner.classList.add('is-visible'); acomodarPortada(); }, 50);
         });
     }
 
