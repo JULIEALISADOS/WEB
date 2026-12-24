@@ -136,9 +136,8 @@
                 .julie-consent-largo { display: none; }
             }
             @media (min-width: 641px) { .julie-consent-corto { display: none; } }
-            .bn__cap { translate: 0 calc(-1 * var(--ja-consent-sube, 0px)); transition: translate 0.4s ease; }
+            .bn__cap { translate: 0 calc(-1 * var(--ja-consent-sube, 0px)); }
             @media (max-width: 340px) { html[style*="--ja-consent-sube"] .bn__cap small { display: none; } html[style*="--ja-consent-sube"] .bn__cap strong { font-size: 1.3rem !important; } }
-            @media (prefers-reduced-motion: reduce) { .bn__cap { transition: none; } }
         `;
         document.head.appendChild(style);
     }
@@ -349,7 +348,8 @@
         });
 
         requestAnimationFrame(() => {
-            setTimeout(() => { banner.classList.add('is-visible'); acomodarPortada(); }, 50);
+            acomodarPortada();
+            setTimeout(() => { banner.classList.add('is-visible'); }, 50);
         });
     }
 
