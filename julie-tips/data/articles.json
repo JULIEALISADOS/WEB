@@ -53,8 +53,12 @@
         "answer": "Sí, pero el orden depende del proceso. Si es tinte normal (sin decoloración), primero se hace el Alisado Saludable y a los 20 días la tintura (de preferencia libre de amoníaco). Si es decoloración (balayage, mechas o aclaramiento), primero la decoloración y a los 30 días (un mes) el alisado, siempre que el cabello tenga la resistencia adecuada tras el diagnóstico capilar, incluido con tu servicio."
       },
       {
-        "question": "¿Puedo hacerme el alisado si estoy embarazada o lactando?",
-        "answer": "Durante el embarazo, lo más prudente es dejar el alisado para después del primer trimestre y consultarlo antes con tu médico. En la lactancia, pregúntale también: es una etapa en la que el cabello suele caerse más por los cambios hormonales, y vale la pena escoger un buen momento para que lo disfrutes. Si tienes alergias o tomas algún medicamento, lo hablamos en persona, en tu diagnóstico."
+        "question": "¿Puedo hacerme el alisado si estoy embarazada?",
+        "answer": "Lo más prudente es dejarlo para después del primer trimestre y consultarlo antes con tu médico. Con su visto bueno, revisamos tu cabello en el diagnóstico y te contamos qué le conviene."
+      },
+        {
+        "question": "¿Puedo hacerme el alisado si estoy lactando?",
+        "answer": "Consúltalo primero con tu médico. Después de tener un bebé, el cabello suele caerse más por los cambios hormonales, y cada mamá lo vive diferente; por eso vale la pena escoger un momento en que de verdad lo disfrutes."
       },
       {
         "question": "¿Cuánto tiempo dura el resultado y qué cuidados debo tener?",
