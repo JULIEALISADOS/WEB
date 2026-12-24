@@ -46,11 +46,11 @@
     "faqs": [
       {
         "question": "¿Sus productos contienen formol?",
-        "answer": "No. Nuestro alisado es libre de formol y nuestros productos cuentan con Registro Sanitario INVIMA vigente."
+        "answer": "No. Nuestro alisado es libre de formol y nuestros productos tienen Registro Sanitario INVIMA vigente. Si tienes alguna alergia, cuéntanos en tu diagnóstico y lo revisamos antes de empezar."
       },
       {
         "question": "¿Puedo realizarme el alisado si tengo tinte, decoloración o mechas?",
-        "answer": "Sí, pero el orden depende del proceso. Si es tinte normal (sin decoloración), primero se hace el Alisado Saludable y a los 20 días la tintura (de preferencia libre de amoníaco). Si es decoloración (balayage, mechas o aclaramiento), primero la decoloración y a los 30 días (un mes) el alisado, siempre que el cabello tenga la resistencia adecuada tras el diagnóstico capilar, incluido con tu servicio."
+        "answer": "Sí, y el orden hace la diferencia. Con tinte normal (sin decoloración), primero va el Alisado Saludable y a los 20 días el tinte, sin amoníaco. Con decoloración (balayage, mechas o aclarado), primero va la decoloración y a los 30 días el alisado, si tu diagnóstico muestra que tu cabello está listo."
       },
       {
         "question": "¿Puedo hacerme el alisado si estoy embarazada?",
@@ -62,23 +62,23 @@
       },
       {
         "question": "¿Cuánto tiempo dura el resultado y qué cuidados debo tener?",
-        "answer": "La duración aproximada es de 4 a 6 meses, según el estado de tu cabello y tus cuidados. Lava tu cabello como mínimo cada 2 días (ideal a diario) con shampoo sin sal y sécalo con secador después de cada lavado."
+        "answer": "De 4 a 6 meses en promedio, según el estado de tu cabello y tus cuidados. Tres hábitos ayudan mucho: lavarlo mínimo cada 2 días (ideal a diario), usar shampoo sin sal y secarlo con secador después de cada lavado."
       },
       {
         "question": "¿Qué pasa si tengo canas durante el procedimiento?",
-        "answer": "Como nuestra fórmula es libre de formol, el calor de la plancha durante el procedimiento puede generar una oxidación temporal en las canas. Te lo explicamos en el diagnóstico antes de empezar."
+        "answer": "El calor de la plancha puede cambiarles un poco el tono, de forma temporal. A los 5 días puedes hacerte un matizado para recuperarlo. Te lo contamos en el diagnóstico, antes de empezar, para que decidas con calma."
       },
       {
         "question": "¿Tienen promociones especiales o facilidades de pago?",
-        "answer": "Sí. Cada mes publicamos promociones en servicios y productos. También puedes pagar a cuotas con Addi en nuestras sedes de Tunja y Moniquirá; con Addi pagas la tarifa regular de salón e incluimos todos los obsequios de la promoción."
+        "answer": "Sí. Cada mes tenemos promociones en servicios y productos, y también puedes pagar a cuotas con Addi en Tunja y Moniquirá. Con Addi pagas la tarifa regular de salón e incluimos todos los obsequios de la promoción."
       },
       {
         "question": "¿Por qué mi alisado anterior no duró nada?",
-        "answer": "Las causas más comunes son usar champús con sal o sulfatos fuertes, lavar con agua muy caliente, no secar con secador después del lavado o no proteger el cabello del calor."
+        "answer": "Suelen ser detalles del día a día: champús con sal o sulfatos fuertes, agua muy caliente, no usar el secador después de lavarlo o no protegerlo del calor. Lo bueno es que todos se pueden cambiar, y te ayudamos a hacerlo."
       },
       {
         "question": "¿Cuándo debo hacerme el retoque de raíz?",
-        "answer": "El Retoque de Raíz es para clientas de Alisado Saludable: se aplica solo en el crecimiento nuevo y se puede hacer hasta el mes 4 exacto después de tu último alisado."
+        "answer": "Cuando tu raíz nueva ya se note, y hasta el mes 4 después de tu último alisado. El Retoque de Raíz es para clientas de Alisado Saludable y se aplica solo en el crecimiento nuevo."
       }
     ],
     "categories": [
@@ -206,11 +206,11 @@
     "faqs": [
       {
         "question": "¿Por qué mi alisado anterior no duró nada?",
-        "answer": "Las causas más comunes son usar champús con sal o sulfatos fuertes, lavar con agua muy caliente, no secar con secador después del lavado o no proteger el cabello del calor."
+        "answer": "Suelen ser detalles del día a día: champús con sal o sulfatos fuertes, agua muy caliente, no usar el secador después de lavarlo o no protegerlo del calor. Lo bueno es que todos se pueden cambiar, y te ayudamos a hacerlo."
       },
       {
         "question": "¿Cuánto dura el Alisado Saludable?",
-        "answer": "Entre 4 y 6 meses, según el estado de tu cabello y tus cuidados en casa."
+        "answer": "De 4 a 6 meses, según el estado de tu cabello y tus cuidados en casa."
       },
       {
         "question": "Mi raíz ya no está lisa, ¿se cayó el alisado?",
@@ -222,7 +222,7 @@
       },
       {
         "question": "¿Cuándo me puedo pintar después del alisado?",
-        "answer": "Si es tinte normal (sin decoloración), a partir de los 20 días, de preferencia libre de amoníaco. Si es decoloración, primero la decoloración y a los 30 días el alisado, según tu diagnóstico."
+        "answer": "Con tinte normal, sin amoníaco, a partir de los 20 días. Si quieres balayage, mechas o aclararte, es mejor hacer primero la decoloración y dejar el alisado para 30 días después, según tu diagnóstico. Escríbenos antes y lo planeamos contigo."
       }
     ],
     "sources": [],
