@@ -294,3 +294,6 @@ html body .doc2 .doc-t,.doc-t tbody,.doc-t tr,.doc-t td{display:block;width:100%
 html body .doc2 .doc-t tr{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;background:#FAF7F3;padding:14px 16px;margin:0 0 10px}html body .doc2 .doc-t td{border:0;padding:4px 0}
 .doc-t td::before{content:attr(data-t);display:block;font:700 11px/1.4 Lato,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}
 }
+/* profesionales: foto vertical que llena la tarjeta */
+html body .pro-media:has(img[src*="-clara-"]){aspect-ratio:3/4!important;padding:0!important;min-height:0!important;background:#F3F1EE!important;border:0!important}
+html body .pro-media img[src*="-clara-"]{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:cover!important;filter:none!important;margin:0!important}
