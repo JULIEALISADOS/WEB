@@ -12,6 +12,104 @@
 
 let cart = {};
 
+// 00. El carrito se conserva entre paginas (25-dic-2026). Vive solo en el navegador de la clienta, 7 dias desde el ultimo cambio
+//     (2 horas despues de enviar el pedido). No guarda datos personales.
+//     El precio NUNCA sale de lo guardado: se toma de la tarjeta de esta pagina y, si no esta aqui, de linea-cuidado.html.
+const JA_CARRITO = 'ja_carrito_v1';
+const JA_CARRITO_DIAS = 7 * 24 * 3600 * 1000;
+let jaCarritoListo = false;
+let jaCarritoEnviado = false;
+let jaSinLeer = {}; // guardados que no se pudieron leer por falta de conexion: se conservan para la proxima pagina
+
+function jaTarjetas(raiz, nombre) {
+    return Array.from(raiz.querySelectorAll('.product-card-large[data-name][data-price]')).filter(function (c) { return c.getAttribute('data-name') === nombre; });
+}
+function jaDatosTarjeta(c, cantidad) {
+    return {
+        qty: cantidad,
+        price: parseInt(c.getAttribute('data-price') || '0', 10),
+        weight: parseInt(c.getAttribute('data-weight') || '500', 10),
+        img: c.getAttribute('data-img') || '',
+        payLink: c.getAttribute('data-pay-link') || ''
+    };
+}
+function jaPintarCantidad(nombre, cantidad) {
+    jaTarjetas(document, nombre).forEach(function (c) {
+        c.classList.toggle('selected', cantidad > 0);
+        const d = c.querySelector('.qty-display');
+        if (d) d.textContent = cantidad;
+    });
+}
+function jaGuardarCarrito() {
+    if (!jaCarritoListo) return;
+    try {
+        const q = Object.assign({}, jaSinLeer);
+        Object.keys(cart).forEach(function (n) { q[n] = cart[n].qty; });
+        if (!Object.keys(q).length) { localStorage.removeItem(JA_CARRITO); return; }
+        localStorage.setItem(JA_CARRITO, JSON.stringify({ hasta: Date.now() + (jaCarritoEnviado ? 2 * 3600 * 1000 : JA_CARRITO_DIAS), enviado: jaCarritoEnviado, q: q }));
+    } catch (e) { /* navegador sin almacenamiento: el carrito funciona como antes, dentro de la pagina */ }
+}
+function jaLeerCarrito() {
+    try {
+        const o = JSON.parse(localStorage.getItem(JA_CARRITO) || 'null');
+        if (!o || !o.q || !(o.hasta > Date.now())) { localStorage.removeItem(JA_CARRITO); return { q: {} }; }
+        return o;
+    } catch (e) { return { q: {} }; }
+}
+let jaRestauracion = 0;
+async function jaRestaurarCarrito() {
+    const turno = ++jaRestauracion;
+    const o = jaLeerCarrito();
+    const pedido = {};
+    Object.keys(o.q).forEach(function (n) {
+        const c = Math.min(20, Math.floor(Number(o.q[n])));
+        if (c > 0) pedido[n] = c;
+    });
+    const nuevo = {};
+    let faltan = Object.keys(pedido).filter(function (n) {
+        const t = jaTarjetas(document, n)[0];
+        if (t) nuevo[n] = jaDatosTarjeta(t, pedido[n]);
+        return !t;
+    });
+    let tienda = null;
+    if (faltan.length) {
+        try {
+            const r = await fetch('linea-cuidado.html');
+            if (r.ok) tienda = new DOMParser().parseFromString(await r.text(), 'text/html');
+        } catch (e) { /* sin conexion */ }
+        if (turno !== jaRestauracion) return;
+        if (tienda) faltan.forEach(function (n) {
+            const t = jaTarjetas(tienda, n)[0];
+            if (t) nuevo[n] = jaDatosTarjeta(t, pedido[n]);
+        });
+    }
+    // Lo que la clienta haya tocado mientras se leia la tienda se suma, no se pierde
+    Object.keys(cart).forEach(function (n) {
+        if (!jaCarritoListo) nuevo[n] = Object.assign({}, cart[n], { qty: Math.min(20, cart[n].qty + (nuevo[n] ? nuevo[n].qty : 0)) });
+    });
+    const antes = Object.keys(cart);
+    cart = {};
+    Object.keys(nuevo).forEach(function (n) { cart[n] = nuevo[n]; });
+    antes.concat(Object.keys(cart)).forEach(function (n) { jaPintarCantidad(n, cart[n] ? cart[n].qty : 0); });
+    jaCarritoEnviado = !!o.enviado;
+    jaSinLeer = {};
+    if (!tienda) faltan.forEach(function (n) { jaSinLeer[n] = pedido[n]; });
+    jaCarritoListo = true;
+    updateFloatingBar();
+}
+function jaPedidoEnviado() { jaCarritoEnviado = true; jaGuardarCarrito(); }
+document.addEventListener('DOMContentLoaded', jaRestaurarCarrito);
+// Volver con el boton "atras" o cambiar el carrito en otra pestana: se vuelve a leer
+window.addEventListener('pageshow', function (e) { if (e.persisted) jaRestaurarCarrito(); });
+window.addEventListener('storage', function (e) {
+    if (e.key !== JA_CARRITO) return;
+    const m = document.getElementById('checkoutModalOverlay');
+    jaRestaurarCarrito().then(function () {
+        if (!m || !m.classList.contains('active')) return;
+        if (Object.keys(cart).length) openCheckoutModal(); else closeCheckoutModal();
+    });
+});
+
 // 0. Medicion de los pasos del carrito en Google Analytics (25-dic-2026). Solo GA4: no toca la conversion de Google Ads, Meta ni TikTok.
 //    view_item -> add_to_cart -> begin_checkout -> pedido_enviado (se envia a WhatsApp; NO es una venta pagada).
 function jaMedir(evento, items, extra) {
@@ -67,7 +165,9 @@ function changeQty(button, change) {
         displayElement.textContent = newQty;
     }
     
+    jaPintarCantidad(productName, newQty);
     if (newQty !== currentQty) {
+        jaCarritoEnviado = false;
         jaMedir(newQty > currentQty ? 'add_to_cart' : 'remove_from_cart', [jaItem(productName, productPrice, Math.abs(newQty - currentQty))]);
     }
     updateFloatingBar();
@@ -75,6 +175,7 @@ function changeQty(button, change) {
 
 // 2. Actualizar barra flotante inferior
 function updateFloatingBar() {
+    jaGuardarCarrito();
     const floatingBar = document.getElementById('cartFloatingBar');
     const totalDisplay = document.getElementById('cartBarTotal');
     const qtyDisplay = document.getElementById('cartBarQty');
@@ -146,15 +247,14 @@ function cartAdjust(name, change) {
     let q = p.qty + change;
     if (q > 20) q = 20;
     const dif = Math.max(q, 0) - p.qty;
+    if (dif) jaCarritoEnviado = false;
     if (dif) jaMedir(dif > 0 ? 'add_to_cart' : 'remove_from_cart', [jaItem(name, p.price, Math.abs(dif))]);
-    const card = Array.from(document.querySelectorAll('.product-card-large'))
-        .find(c => c.getAttribute('data-name') === name);
     if (q <= 0) {
         delete cart[name];
-        if (card) { card.classList.remove('selected'); const d = card.querySelector('.qty-display'); if (d) d.textContent = 0; }
+        jaPintarCantidad(name, 0);
     } else {
         p.qty = q;
-        if (card) { const d = card.querySelector('.qty-display'); if (d) d.textContent = q; }
+        jaPintarCantidad(name, q);
     }
     updateFloatingBar();
     if (Object.keys(cart).length === 0) {
@@ -526,6 +626,7 @@ function confirmBrebOrder() {
     const waUrl = `https://wa.me/573043588180?text=${encoded}`;
     
     jaMedir('pedido_enviado', jaItemsCarrito(), { forma_pago: 'breb' });
+    jaPedidoEnviado();
     if (typeof gtag_report_conversion === 'function') {
         gtag_report_conversion(undefined, totalPrice, 'COP');
     }
@@ -571,6 +672,7 @@ function proceedMercadoPagoCheckout() {
     const waUrl = `https://wa.me/573043588180?text=${encoded}`;
 
     jaMedir('pedido_enviado', jaItemsCarrito(), { forma_pago: 'asesora' });
+    jaPedidoEnviado();
     if (typeof gtag_report_conversion === 'function') {
         gtag_report_conversion(undefined, totalPrice, 'COP');
     }
