@@ -9,7 +9,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     const isHubPage = document.body.classList.contains('julie-tips-hub');
 
     try {
-        const response = await fetch('./data/articles.json?v=20261224h');
+        const response = await fetch('./data/articles.json?v=20261225a');
         if (!response.ok) {
             throw new Error('Error al cargar articles.json');
         }
@@ -71,11 +71,14 @@ function initHubPage(articles) {
                 article.category.toLowerCase().includes(q) ||
                 (article.content && article.content.toLowerCase().includes(q));
 
+            // en la vista completa, el destacado ya sale arriba: no se repite
+            if (activeCategory === 'Todos' && !q && article === featured) return false;
+
             return matchesCategory && matchesSearch;
         });
 
         if (currentCategoryTitle) {
-            currentCategoryTitle.textContent = activeCategory === 'Todos' ? 'Todos los Artículos' : activeCategory;
+            currentCategoryTitle.textContent = activeCategory !== 'Todos' ? activeCategory : (searchQuery.trim() ? 'Resultados de tu búsqueda' : 'Más consejos');
         }
 
         if (filtered.length === 0) {
@@ -100,8 +103,12 @@ function initHubPage(articles) {
         });
     }
 
-    // Eventos de Categoría
+    // Eventos de Categoría (las categorías sin artículos no se muestran)
     if (categoryTagsContainer) {
+        categoryTagsContainer.querySelectorAll('.cat-chip').forEach(c => {
+            const k = c.dataset.category;
+            c.hidden = k !== 'Todos' && !articles.some(a => a.category === k || (a.categories || []).includes(k));
+        });
         categoryTagsContainer.addEventListener('click', (e) => {
             const btn = e.target.closest('.cat-chip');
             if (!btn) return;
@@ -270,7 +277,7 @@ function initArticlePage(articles) {
                 <img src="${s.image}" alt="${s.name}" loading="lazy">
                 <h4>${s.name}</h4>
                 <p>${s.desc}</p>
-                <a href="${s.link}" class="btn-gold-fill" onclick="return gtag_report_conversion(this.href);">Agendar servicio</a>
+                <a href="${s.link}" class="btn-gold-fill">Ver servicio</a>
             </div>
         `).join('');
     }
@@ -544,13 +551,5 @@ function setupAnalyticsTracking(article) {
         }
     });
 
-    // Tracking de conversión WhatsApp desde el artículo
-    const ctaWa = document.getElementById('cta-article-wa');
-    if (ctaWa) {
-        ctaWa.addEventListener('click', () => {
-            if (typeof gtag_report_conversion === 'function') {
-                gtag_report_conversion(undefined, 10000, 'COP');
-            }
-        });
-    }
+    // La conversión de WhatsApp la reporta solo wa.html (js/wa-enlaces.js): aquí se contaba doble
 }
