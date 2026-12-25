@@ -3,9 +3,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Valoración capilar para tu alisado - Julie Alisados</title>
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="description" content="Envíanos tu foto y cuéntanos qué quieres lograr: una asesora te orienta antes de tu cita en Tunja o Moniquirá.">
+<meta name="description" content="Dinos qué quieres lograr en tu cabello y te mostramos el servicio para ti en Tunja o Moniquirá. Diagnóstico previo incluido con tu servicio.">
 <meta property="og:title" content="Valoración capilar para tu alisado - Julie Alisados">
-<meta property="og:description" content="Envíanos tu foto y cuéntanos qué quieres lograr: una asesora te orienta antes de tu cita en Tunja o Moniquirá.">
+<meta property="og:description" content="Dinos qué quieres lograr en tu cabello y te mostramos el servicio para ti en Tunja o Moniquirá. Diagnóstico previo incluido con tu servicio.">
 <meta property="og:image" content="https://juliealisados.com/logo%201.png">
 <meta property="og:url" content="https://juliealisados.com/diagnostico-servicios.html">
 <meta property="og:type" content="website">
@@ -556,7 +556,7 @@ html body .product-card-large .qty-btn{border-radius:0!important;background:#111
       </div>
       <p class="qz-k">VALORACIÓN PARA SALÓN · Asesoría Personalizada Online</p>
       <h1>Tu Valoración Capilar Personalizada</h1>
-      <p class="qz-lead">Envíanos tu foto y dinos qué deseas lograr. Una de nuestras asesoras expertas te indicará <strong class="rs">lo mejor para ti</strong> antes de tu cita en sede Tunja o Moniquirá.</p>
+      <p class="qz-lead">Responde 2 preguntas y descubre el servicio para lo que quieres lograr. En tu cita, el diagnóstico capilar confirma <strong class="rs">lo mejor para ti</strong>, en Tunja o Moniquirá.</p>
     </div>
   </section>
 
@@ -614,49 +614,18 @@ html body .product-card-large .qty-btn{border-radius:0!important;background:#111
         <div class="quiz-step" id="serviceResultStep">
           <div class="quiz-result-box">
             <div class="quiz-result-header">
-              <span class="quiz-result-mark">JA</span>
               <div>
-                <span class="quiz-result-badge">Envíanos tu Foto</span>
-                <h3 id="serviceResultTitle">Envíanos tu foto y cuéntanos qué deseas lograr</h3>
+                <span class="quiz-result-badge">Tu servicio recomendado</span>
+                <h2 id="serviceResultTitle"></h2>
                 <span id="serviceResultLocation"></span>
               </div>
             </div>
-            <p style="font-size:15px;color:#444444;line-height:1.65;margin:0;">
-              Una de nuestras asesoras expertas evaluará la foto de tu cabello y te indicará la mejor opción para ti, <strong class="rs">100% personalizada</strong> y <mark class="rev">libre de formol</mark> antes de tu cita en salón.
-            </p>
-
-            <div class="lead-capture-box">
-              <div class="lead-capture-head">
-                <span class="micro">Diagnóstico incluido con tu servicio</span>
-                <h4>¿A nombre de quién registramos tu valoración?</h4>
-                <p>Ingresa tus datos para recibir tu asesoría personalizada:</p>
-              </div>
-              <div class="lead-grid">
-                <div>
-                  <label for="leadName">Tu Nombre Completo *</label>
-                  <input type="text" id="leadName" placeholder="Ej: Marcela Gómez" required>
-                </div>
-                <div>
-                  <label for="leadPhone">Tu WhatsApp / Celular *</label>
-                  <input type="tel" id="leadPhone" placeholder="Ej: 310 123 4567" required>
-                </div>
-                <div>
-                  <label for="leadEmail">Tu Correo Electrónico *</label>
-                  <input type="email" id="leadEmail" placeholder="Ej: marcela@correo.com" required>
-                </div>
-              </div>
-              <div class="lead-consent-row">
-                <input type="checkbox" id="leadConsent" required>
-                <label for="leadConsent">Autorizo el tratamiento de mis datos personales para mi valoración y beneficios, según la <a href="politica-datos.html" target="_blank" rel="noopener noreferrer">Política de Privacidad y Tratamiento de Datos Personales (Ley 1581 de 2012)</a>. Conozco la <a href="politica-servicio.html" target="_blank" rel="noopener noreferrer">Política de Servicio</a>.</label>
-              </div>
-              <div id="leadErrorMsg"></div>
-            </div>
-
+            <p id="serviceResultDesc"></p>
+            <ul class="qz-inc"><li>Diagnóstico capilar previo, incluido sin costo con tu servicio</li><li>100% personalizado y libre de formol</li><li>Apartas tu cupo con un abono de $30.000, que se descuenta del valor de tu servicio</li></ul>
             <div class="quiz-result-actions">
-              <button type="button" onclick="submitServiceBooking()" id="serviceWaBtn" class="btn-quiz-wa">
-                Enviar Valoración y Agendar Cita por WhatsApp
-              </button>
+              <button type="button" onclick="submitServiceBooking()" id="serviceWaBtn" class="btn-quiz-wa">Agendar mi cita por WhatsApp</button>
             </div>
+            <p class="qz-mas"><a id="serviceResultLink" href="alisados.html">Ver el servicio</a><a href="promociones-condiciones.html">Ver promociones y precios</a></p>
             <button type="button" onclick="restartServiceQuiz()" class="qz-restart">Cambiar selección</button>
           </div>
         </div>
@@ -725,7 +694,7 @@ html body .product-card-large .qty-btn{border-radius:0!important;background:#111
         <div><b>Sello Colombiano</b><span>Técnicas propias y personalizadas</span></div>
         <div><b>Libre de formol</b><span>Seguridad en cada paso</span></div>
         <div><b>Diagnóstico Capilar</b><span>Incluido en tu cita</span></div>
-        <div><b>Valoración por Foto</b><span>Asesoría Personalizada</span></div>
+        <div><b>Asesoría Personalizada</b><span>Por WhatsApp, antes de tu cita</span></div>
         <div><b>Brillo Espejo</b><span>Acabado de Alta Gama</span></div>
         <div><b>Abono Seguro</b><span>Lo confirmas con tu asesora por WhatsApp</span></div>
         <div><b>Asesoría Directa</b><span>Con Julie Valencia</span></div>
@@ -739,10 +708,17 @@ html body .product-card-large .qty-btn{border-radius:0!important;background:#111
 
         function qzSube() { var c = document.querySelector('.hair-quiz-card'); if (c && c.getBoundingClientRect().top < 0) window.scrollTo({ top: c.getBoundingClientRect().top + window.pageYOffset - 100, behavior: 'smooth' }); }
         function qzAtras(de, a, pct) { document.getElementById(de).classList.remove('active'); document.getElementById(a).classList.add('active'); var f = document.querySelector('.quiz-progress-fill'); if (f) f.style.width = pct + '%'; qzSube(); }
-        var serviceAnswers = { goal: 'Liso Total y Brillo Espejo', location: 'Tunja' };
+        var SERVICIOS = {
+            liso_espejo: { n: 'Alisado Saludable', u: 'alisado-saludable.html', d: 'El liso brillante y suave que siempre quisiste, con JA Silk Protein Complex. Hasta 100 % liso, según el estado de tu cabello, con una duración aproximada de 4 a 6 meses según tus cuidados.' },
+            control_frizz: { n: 'Terapias Disciplinantes', u: 'terapias-disciplinantes.html', d: 'Menos frizz, ondas más sueltas y un cabello suave y más fácil de peinar. Y si además lo quieres liso, tu opción es el Alisado Saludable.' },
+            reparacion: { n: 'Terapias Restauradoras', u: 'terapias-restauradoras.html', d: 'R.C.P. y Emulsión Zero le devuelven a tu cabello lípidos, proteína y aminoácidos, para mejorar su apariencia, su suavidad y su resistencia.' },
+            afro_crespo: { n: 'Alisado Saludable', u: 'alisado-saludable.html', d: 'Un liso brillante, suave y fácil de peinar, también para cabello afro o muy rizado. Tu valor se define en el diagnóstico, según la condición, el largo y la abundancia de tu cabello.' }
+        };
+        var serviceAnswers = { key: 'liso_espejo', goal: 'Liso Total y Brillo Espejo', location: 'Tunja' };
 
         function selectServiceGoal(goalKey, goalTitle) {
             serviceAnswers.goal = goalTitle;
+            serviceAnswers.key = goalKey;
             var fill = document.getElementById('serviceProgressFill');
             document.getElementById('serviceStep1').classList.remove('active');
             document.getElementById('serviceStep2').classList.add('active');
@@ -756,14 +732,17 @@ html body .product-card-large .qty-btn{border-radius:0!important;background:#111
             document.getElementById('serviceResultStep').classList.add('active');
             
             var titleEl = document.getElementById('serviceResultTitle');
-            if (titleEl) titleEl.textContent = "Envíanos tu foto para tu " + serviceAnswers.goal;
+            var srv = SERVICIOS[serviceAnswers.key];
+            if (titleEl) titleEl.textContent = srv.n;
+            document.getElementById('serviceResultDesc').textContent = srv.d;
+            var lk = document.getElementById('serviceResultLink'); lk.href = srv.u; lk.textContent = 'Conocer ' + srv.n;
             var locEl = document.getElementById('serviceResultLocation');
             if (locEl) locEl.textContent = "Sede seleccionada: Sede " + loc;
             qzSube();
         }
 
         function restartServiceQuiz() {
-            serviceAnswers = { goal: 'Liso Total y Brillo Espejo', location: 'Tunja' };
+            serviceAnswers = { key: 'liso_espejo', goal: 'Liso Total y Brillo Espejo', location: 'Tunja' };
             document.getElementById('serviceResultStep').classList.remove('active');
             document.getElementById('serviceStep2').classList.remove('active');
             document.getElementById('serviceStep1').classList.add('active');
@@ -772,27 +751,7 @@ html body .product-card-large .qty-btn{border-radius:0!important;background:#111
         }
 
         function submitServiceBooking() {
-            var name = (document.getElementById('leadName').value || '').trim();
-            var phone = (document.getElementById('leadPhone').value || '').trim();
-            var email = (document.getElementById('leadEmail').value || '').trim();
-            var consent = document.getElementById('leadConsent').checked;
-            var err = document.getElementById('leadErrorMsg');
-
-            if (!name || !phone || !email) {
-                err.textContent = "Por favor completa tu nombre, celular y correo para recibir tu valoración.";
-                err.style.display = "block";
-                return;
-            }
-
-            if (!consent) {
-                err.textContent = "Por favor autoriza el tratamiento de datos bajo la Ley 1581 para continuar.";
-                err.style.display = "block";
-                return;
-            }
-
-            err.style.display = "none";
-
-            // 1. Aviso del formulario enviado (la conversion de Google Ads la reporta solo wa.html)
+            // 1. Aviso de test terminado, sin datos personales (la conversion de Google Ads la reporta solo wa.html)
             if (typeof fbq === 'function') {
                 fbq('track', 'Lead', { content_name: serviceAnswers.goal, sede: serviceAnswers.location });
             }
@@ -804,15 +763,12 @@ html body .product-card-large .qty-btn{border-radius:0!important;background:#111
                 ttq.track('CompleteRegistration');
             }
 
-            // 2. Mensaje amigable, cálido y enfocado en foto + lo que desea lograr
+            // 2. Mensaje para WhatsApp: solo lo que quiere lograr, sin foto ni datos personales
             var waMsg = "¡Hola, Julie Alisados! 👋🌸\n" +
-                "Quiero más información. Te comparto mi foto y lo que deseo lograr:\n\n" +
-                "• *Nombre:* " + name + "\n" +
-                "• *Celular:* " + phone + "\n" +
-                "• *Correo:* " + email + "\n" +
+                "Quiero más información. Hice el test del salón en la web:\n\n" +
                 "• *Lo que deseo lograr:* " + serviceAnswers.goal + "\n" +
-                "• *Sede que deseo visitar:* Sede " + serviceAnswers.location + "\n\n" +
-                "¿Me confirman si recibieron mi foto? ✨";
+                "• *Servicio recomendado:* " + SERVICIOS[serviceAnswers.key].n + "\n" +
+                "• *Sede que deseo visitar:* Sede " + serviceAnswers.location;
 
             var rawWa = "https://wa.me/573043588180?text=" + encodeURIComponent(waMsg);
             var waUrl = (window.JulieAnalytics && typeof window.JulieAnalytics.buildWaUrlWithUtms === "function") ? window.JulieAnalytics.buildWaUrlWithUtms(rawWa) : ("wa.html?text=" + encodeURIComponent(waMsg));
