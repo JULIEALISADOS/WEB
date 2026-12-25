@@ -12,6 +12,25 @@
 
 let cart = {};
 
+// 0. Medicion de los pasos del carrito en Google Analytics (25-dic-2026). Solo GA4: no toca la conversion de Google Ads, Meta ni TikTok.
+//    view_item -> add_to_cart -> begin_checkout -> pedido_enviado (se envia a WhatsApp; NO es una venta pagada).
+function jaMedir(evento, items, extra) {
+    if (typeof gtag !== 'function' || !items.length) return;
+    let total = 0;
+    items.forEach(function (i) { total += i.price * i.quantity; });
+    gtag('event', evento, Object.assign({ send_to: 'G-2BPKBTDBG5', currency: 'COP', value: total, items: items }, extra || {}));
+}
+function jaItem(nombre, precio, cantidad) {
+    return { item_name: String(nombre).replace(' By Julie Valencia', ''), price: precio, quantity: cantidad };
+}
+function jaItemsCarrito() {
+    return Object.keys(cart).map(function (n) { return jaItem(n, cart[n].price, cart[n].qty); });
+}
+document.addEventListener('DOMContentLoaded', function () {
+    const ficha = document.querySelector('.pp-top .product-card-large.pp-card');
+    if (ficha) jaMedir('view_item', [jaItem(ficha.getAttribute('data-name'), parseInt(ficha.getAttribute('data-price') || '0', 10), 1)]);
+});
+
 // 1. Cambiar cantidad de producto en la tarjeta
 function changeQty(button, change) {
     const card = button.closest('.product-card-large');
@@ -48,6 +67,9 @@ function changeQty(button, change) {
         displayElement.textContent = newQty;
     }
     
+    if (newQty !== currentQty) {
+        jaMedir(newQty > currentQty ? 'add_to_cart' : 'remove_from_cart', [jaItem(productName, productPrice, Math.abs(newQty - currentQty))]);
+    }
     updateFloatingBar();
 }
 
@@ -123,6 +145,8 @@ function cartAdjust(name, change) {
     if (!p) return;
     let q = p.qty + change;
     if (q > 20) q = 20;
+    const dif = Math.max(q, 0) - p.qty;
+    if (dif) jaMedir(dif > 0 ? 'add_to_cart' : 'remove_from_cart', [jaItem(name, p.price, Math.abs(dif))]);
     const card = Array.from(document.querySelectorAll('.product-card-large'))
         .find(c => c.getAttribute('data-name') === name);
     if (q <= 0) {
@@ -246,6 +270,7 @@ function openCheckoutModal() {
     calculateEnviaShipping();
     renderCartSuggestions(listEl);
 
+    if (!overlay.classList.contains('active')) jaMedir('begin_checkout', jaItemsCarrito());
     overlay.classList.add('active');
     document.body.style.overflow = 'hidden';
 }
@@ -500,6 +525,7 @@ function confirmBrebOrder() {
     const encoded = encodeURIComponent(message);
     const waUrl = `https://wa.me/573043588180?text=${encoded}`;
     
+    jaMedir('pedido_enviado', jaItemsCarrito(), { forma_pago: 'breb' });
     if (typeof gtag_report_conversion === 'function') {
         gtag_report_conversion(undefined, totalPrice, 'COP');
     }
@@ -544,6 +570,7 @@ function proceedMercadoPagoCheckout() {
     const encoded = encodeURIComponent(message);
     const waUrl = `https://wa.me/573043588180?text=${encoded}`;
 
+    jaMedir('pedido_enviado', jaItemsCarrito(), { forma_pago: 'asesora' });
     if (typeof gtag_report_conversion === 'function') {
         gtag_report_conversion(undefined, totalPrice, 'COP');
     }
