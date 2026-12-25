@@ -1,0 +1,46 @@
+/* Distribucion de Inicio (BORRADOR 24-dic-2026): una pregunta de la clienta por bloque, sin repetir */
+.acc4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:1180px;margin:26px auto 0}
+html body .acc4 a{display:flex;flex-direction:column;gap:4px;padding:16px 18px;border:1px solid #111;background:#fff;color:#111;text-decoration:none;text-align:left}
+.acc4 b{font:700 20px/1.2 'Playfair Display',serif}
+.acc4 span{font:400 14px/1.4 Lato,Arial,sans-serif;color:#333}
+html body .acc4 a:hover,html body .acc4 a:focus-visible{background:#FAF7F3;outline:2px solid #FF3D9A;outline-offset:-2px}
+/* complex y sello colombiano: compactos y en marfil */
+html body #cuidado .cx{background:#FAF7F3;padding:32px 24px;margin:24px 0 0}
+html body #cuidado .cx .cx__l a{background:#fff;border:1px solid #111;border-radius:0}
+html body #cuidado .co{margin:16px 0 0;padding:26px 24px 22px}
+html body #cuidado .co h2{font-size:28px;margin-bottom:8px}
+html body #cuidado .co .co__p{margin-bottom:0;font-size:15px}
+html body #cuidado .co .co__flag{width:64px;height:auto;margin-bottom:8px}
+html body #cuidado>.masinfo{margin:14px auto 0}
+/* resultados y opiniones se leen como un solo bloque de confianza */
+html body #resultados{padding-bottom:0}
+@media (max-width:767px){
+.acc4{grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+html body .acc4 a{padding:12px}
+.acc4 b{font-size:17px}
+.acc4 span{font-size:13px}
+html body #cuidado .cx{padding:20px 16px 24px}
+html body #cuidado .cx .cx__img{width:62%}
+html body #cuidado .cx .cx__l{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scroll-snap-type:x proximity;margin:0 -16px 16px;padding:2px 16px;scrollbar-width:none}
+html body #cuidado .cx .cx__l::-webkit-scrollbar{display:none}
+html body #cuidado .cx .cx__l li{flex:none;scroll-snap-align:start}
+html body #cuidado .co h2{font-size:23px}
+}
+@media (max-width:900px){
+html body #cuidado .cx .cx__in{grid-template-columns:minmax(0,1fr)}
+html body #cuidado .cx .cx__t{min-width:0}
+}
+@media (min-width:1100px){
+html body #resultados .antes{justify-content:center}
+html body #porque .lista2{row-gap:20px}
+html body #porque .lista2 .paso{min-height:0;height:auto}
+}
+/* accesos con foto (las mismas fotos y textos que estaban mas abajo) y dos enlaces por terapia */
+html body .acc4 a{padding:0 0 14px;overflow:hidden}
+html body .acc4 a img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin:0 0 8px}
+.acc4 b,.acc4 span{padding:0 16px}
+html body .ter .ter__l{font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#111;text-decoration:none;padding:8px 0;display:block}
+html body .ter .ter__l:hover{color:#111;text-decoration:underline;text-decoration-color:#FF3D9A;text-underline-offset:4px}
+html body .ter{gap:8px}
+html body .ter .ter__w{font-weight:400}
+@media (max-width:767px){.acc4 b,.acc4 span{padding:0 12px}}
