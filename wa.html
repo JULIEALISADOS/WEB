@@ -64,7 +64,10 @@
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'AW-17986280702');
-      gtag('config', 'G-2BPKBTDBG5');
+      /* 25-dic-2026: los botones internos (utm_source=web) no son una visita nueva: se quita la etiqueta SOLO del dato que va a Analytics. El enlace y el codigo del chat no cambian. */
+      var jaPag = new URL(location.href);
+      if ((jaPag.searchParams.get('utm_source') || '').toLowerCase() === 'web') ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function (k) { jaPag.searchParams.delete(k); });
+      gtag('config', 'G-2BPKBTDBG5', { page_location: jaPag.href });
       gtag('event', 'conversion', { 'send_to': 'AW-17986280702/NpjPCLC27J0cEP65w4BD' });
       gtag('event', 'generate_lead', { 'event_category': 'WhatsApp', 'event_label': 'Click_WhatsApp_Redirect' });
 
