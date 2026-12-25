@@ -104,7 +104,7 @@
         reiniciar();
       }
     });
-    pista.addEventListener('click', function (e) { if (movio) { e.preventDefault(); movio = false; } }, true);
+    pista.addEventListener('click', function (e) { if (movio) { e.preventDefault(); e.stopPropagation(); movio = false; } }, true);
     pista.addEventListener('dragstart', function (e) { e.preventDefault(); });
 
     /* teclado */
