@@ -44,3 +44,29 @@ html body .ter .ter__l:hover{color:#111;text-decoration:underline;text-decoratio
 html body .ter{gap:8px}
 html body .ter .ter__w{font-weight:400}
 @media (max-width:767px){.acc4 b,.acc4 span{padding:0 12px}}
+/* Inicio como portal: cada bloque muestra lo principal y lleva a su pagina */
+html body .sec .h2c{font-size:clamp(24px,2.6vw,34px)}
+html body #opiniones{padding-top:28px}
+.ter4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:1180px;margin:22px auto 0}
+html body .ter4 a{display:flex;flex-direction:column;gap:8px;padding:20px 18px;background:#FAF7F3;color:#111;text-decoration:none}
+html body .ter4 h3{font:700 20px/1.2 'Playfair Display',serif;margin:0}
+html body .ter4 p{font-size:15px;line-height:1.45;margin:0;flex:1}
+.ter4 span,.dos2 span{font:700 13px/1.4 Lato,Arial,sans-serif;letter-spacing:.04em}
+html body .ter4 a:hover,html body .ter4 a:focus-visible,html body .dos2__c:hover,html body .dos2__c:focus-visible{outline:2px solid #FF3D9A;outline-offset:-2px}
+.nota1{font-size:15px;margin:14px 0 0}.nota1 a{text-decoration:underline;color:inherit}
+.dos2{display:grid;grid-template-columns:1.5fr 1fr;gap:12px;margin:24px 0 0}
+html body .dos2__c{display:flex;align-items:center;gap:20px;padding:20px 24px;background:#FAF7F3;color:#111;text-decoration:none;position:relative}
+.dos2__x img{width:42%;height:auto;flex:none}
+html body .dos2 h3{font:700 24px/1.2 'Playfair Display',serif;margin:0 0 8px}
+.dos2__co p{font:700 12px/1.2 Lato,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;margin:0 0 8px}
+.dos2__co::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,#FCD116 0 50%,#003893 50% 75%,#CE1126 75%)}
+.par2{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+@media (max-width:1000px){.ter4{grid-template-columns:1fr 1fr}.dos2{grid-template-columns:1fr}}
+@media (max-width:767px){
+.ter4{gap:10px}
+html body .ter4 a{padding:14px 12px}
+html body .ter4 h3{font-size:17px}
+html body .ter4 p{font-size:14px}
+html body .dos2__c{padding:18px 14px;gap:12px}
+html body .dos2 h3{font-size:19px}
+}
