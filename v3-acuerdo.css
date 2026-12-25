@@ -1,76 +1,187 @@
 /* Acuerdo visual unico (BORRADOR 24-dic-2026): blanco, negro y un solo punto fucsia; foto real sobre fondo neutro #F3F1EE */
+
 html body .v3-cab .v3-pildora,html body .cab .pildora{color:#111!important}
+
 /* categorias: blanco con borde y letra negros */
+
 html body .cat-chips>i,html body .product-card-large .cat-chips>i{background:#fff!important;color:#111!important;border:1px solid #111!important}
+
 html body .product-card-large:not(.pp-card) p.lc-dol{color:#111}
+
 /* fondo de foto igual al de la foto: sin marco visible */
+
 html body .pg-t,html body .pg-m,html body .pc__img,html body .product-card-large .product-image-container.foto-3x4{background:#F3F1EE!important}
+
 /* ficha: primero elegir y comprar, despues el detalle */
+
 .pp-top .pp-card>.product-info>*{order:20}
+
 .pp-top .pp-card>.product-info>.ext-tag{order:1}
+
 .pp-top .pp-card>.product-info>.pp-h1{order:2}
+
 .pp-top .pp-card>.product-info>.pp-precio{order:3}
+
 .pp-top .pp-card>.product-info>.stock-badge{order:4}
+
 .pp-top .pp-card>.product-info>.ext-motto{order:5!important}
+
 .pp-top .pp-card>.product-info>.cat-chips{order:6!important}
+
 .pp-top .pp-card>.product-info>.pp-opciones{order:7!important}
+
 .pp-top .pp-card>.product-info>.pp-prueba{order:8!important}
+
 .pp-top .pp-card>.product-info>.pp-claves{order:9!important}
+
 .pp-top .pp-card>.product-info>.co-mini{order:10!important}
+
 .pp-top .pp-card>.product-info>details{order:11!important}
+
 .pg-s img{cursor:zoom-in}
+
 /* precio en negro: el fucsia queda para la accion */
+
 html body .pp-top .pp-card>.product-info>.pp-precio{color:#111!important}
+
 html body .pp-top .pp-card>.product-info>.cat-chips{min-height:0!important;margin:4px 0!important}
+
 html body .pp-top .pp-card>.product-info>.ext-motto{min-height:0!important}
+
 /* el boton de WhatsApp no tapa las opciones de compra */
+
 html body:has(.pp-opciones) .wa-float>span{display:none!important}
+
 .pp-top .pp-card,.pp-seg{scroll-margin-top:110px}
+
 @media (max-width:899px){
+
 html body .pp-top .pp-card .pg-t{height:36svh;max-height:36svh;min-height:240px;aspect-ratio:auto;width:100%}
+
 html body .pp-top .pp-card .pg{position:relative}
+
 html body .pp-top .pp-card .pg-ms{position:absolute;right:8px;bottom:8px;margin:0;flex-direction:column;gap:6px}
+
 html body .pp-top .pp-card .pg-m{width:44px;background:#fff!important;border:1px solid #cfcac4!important}
+
 html body .pp-top .pp-card .pg-m[aria-current="true"]{border:2px solid #111!important}
+
 html body .pp-top .pp-card>.product-info>.pp-h1{font-size:25px!important;line-height:1.12!important;margin:2px 0 4px!important}
+
 html body .pp-top .pp-card>.product-info>.pp-h1 .by-julie{display:inline-block;height:20px;width:auto;margin:4px 8px 0 0;vertical-align:middle}
+
 html body .pp-top .pp-card>.product-info>.pp-h1 .lc-size{display:inline-block}
+
 html body .pp-top .pp-card>.product-info>.pp-precio{margin:0!important;line-height:32px!important}
+
 html body .pp-top .pp-card>.product-info>.stock-badge{align-self:flex-end;margin:-32px 0 0!important;height:32px}
+
 html body .pp-top .pp-opciones .pp-opc-tit{margin-top:8px}
+
 }
+
 /* banner de la ficha con texto en HTML */
+
 html body section.jh--ficha{padding:0;margin:44px 0;min-height:0}
+
 @media (min-width:768px){html body .jh--ficha .jh__tit{font-size:4.3vw}}
+
 html body .jh .jh__btn{text-decoration:none!important}
+
 /* ingredientes y precauciones a la vista */
+
 .pp-seg-in{display:grid;grid-template-columns:3fr 2fr;gap:32px;background:#FAF7F3;padding:28px}
+
 .pp-seg--una .pp-seg-in{grid-template-columns:1fr;max-width:760px;margin:0 auto}
+
 .pp-seg h3{font:700 16px/1.3 Lato,Arial,sans-serif;margin:0 0 8px;color:#111}
+
 .pp-seg p,.pp-seg li{font:400 15px/1.6 Lato,Arial,sans-serif;color:#111;margin:0;overflow-wrap:anywhere}
+
 .pp-seg ul{margin:0;padding-left:18px}
+
 .pp-seg li{margin:0 0 6px}
+
 @media (max-width:767px){.pp-seg-in{grid-template-columns:1fr;gap:22px;padding:20px 18px}}
+
 /* foto ampliada */
+
 .fz{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#F3F1EE;overflow:auto}
+
 .fz img{display:block;width:100%;height:100%;object-fit:contain;cursor:zoom-in}
+
 .fz.cerca img{width:auto;height:auto;max-width:none;margin:0 auto;cursor:zoom-out}
+
 .fz button{position:fixed;top:14px;right:14px;z-index:2;width:48px;height:48px;border:1px solid #111;background:#fff;color:#111;font:400 26px/1 Arial,sans-serif;cursor:pointer}
+
 /* flechas de opiniones dentro de la pantalla en tableta */
+
 @media (max-width:1230px){html body .ja-pprod .fl.der{right:0!important}html body .ja-pprod .fl.izq{left:0!important}}
+
 /* mientras un producto conserve su foto de color: sin franjas grises a los lados */
+
 html body .pg-t:has(img[src*="-estudio-"]){background:#fff!important}
-/* complex de cada ficha */
-.cx-f{margin-top:48px;margin-bottom:40px;scroll-margin-top:110px}
+
+/* producto: mismo orden y mismas medidas en las 18 paginas */
+.cx-f,.pp-bl,.pp-seg,.pp-dolor{margin-top:56px!important;margin-bottom:0!important;scroll-margin-top:110px}
+html body .cx-f h2,html body .pp-bl h2,html body .pp-seg h2,html body .pp-dolor h2{font:700 34px/1.15 'Playfair Display',Georgia,serif;color:#111;text-align:center;margin:0 0 20px}
 html body .cx-f .cx-k{font:700 12px/1.3 Lato,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#111;text-align:center;margin:0 0 8px}
-html body .cx-f h2{text-align:center;margin:0 0 10px}
-html body .cx-f .cx-e{font:400 18px/1.5 Lato,Arial,sans-serif;color:#111;text-align:center;max-width:640px;margin:0 auto 24px}
-.cx-as{display:grid;gap:16px}.cx-2{grid-template-columns:repeat(2,1fr);max-width:860px;margin:0 auto}.cx-3{grid-template-columns:repeat(3,1fr)}
-.cx-a{background:#FAF7F3;padding:24px}
-html body .cx-a h3{font:700 22px/1.2 'Playfair Display',Georgia,serif;color:#111;margin:0 0 8px;text-align:left}
-.cx-a b{display:block;font:700 15px/1.45 Lato,Arial,sans-serif;color:#111;margin:0 0 8px}
-html body .cx-a p{font:400 16px/1.5 Lato,Arial,sans-serif;color:#111;margin:0;text-align:left}
-html body .cx-f .cx-tip{font:400 16px/1.5 Lato,Arial,sans-serif;color:#111;border-left:3px solid #FF3D9A;padding:2px 0 2px 14px;max-width:760px;margin:22px auto 0;text-align:left}
-html body .cx-f .cx-n{font:400 14px/1.5 Lato,Arial,sans-serif;color:#444;text-align:center;margin:18px auto 0;max-width:760px}
-.cx-n a{color:#111;font-weight:700}
-@media (max-width:767px){.cx-2,.cx-3{grid-template-columns:1fr;gap:10px}.cx-a{padding:18px}}
+html body .cx-f h2{margin-bottom:10px}
+html body .cx-f .cx-e{font:400 17px/1.55 Lato,Arial,sans-serif;color:#111;text-align:center;max-width:760px;margin:0 auto 24px;text-wrap:pretty}
+.cx-g{display:grid;gap:12px;grid-template-columns:repeat(4,1fr)}
+.cx-n2{grid-template-columns:repeat(2,1fr)}.cx-n5{grid-template-columns:repeat(5,1fr)}.cx-n6{grid-template-columns:repeat(3,1fr)}
+.cx-c{background:#FAF7F3;padding:20px;min-width:0}
+.cx-c i{display:block;font:700 11px/1.3 Lato,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#111;margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid #111}
+html body .cx-c h3{font:700 19px/1.25 'Playfair Display',Georgia,serif;color:#111;margin:0 0 6px;text-align:left;overflow-wrap:break-word}
+html body .cx-c p{font:400 15px/1.5 Lato,Arial,sans-serif;color:#111;margin:0;text-align:left}
+.cx-h{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 26px;font:400 15px/1.5 Lato,Arial,sans-serif;color:#111;text-align:center}
+html body .cx-f .cx-l{text-align:center;margin:14px 0 0;font:700 15px/1.5 Lato,Arial,sans-serif}
+.cx-l a,.cx-t a{color:#111;font-weight:700;text-underline-offset:3px}
+html body .cx-t{margin:4px 0 12px;font:700 15px/1.4 Lato,Arial,sans-serif}
+.pp-li{list-style:none;margin:0;padding:0;columns:2;column-gap:40px}
+.pp-li li{break-inside:avoid;font:400 16px/1.55 Lato,Arial,sans-serif;color:#111;padding:12px 0;border-top:1px solid #E5E1DB;margin:0}
+.pp-dolor .pp-li{margin-top:20px}
+.pp-li li strong{font-weight:700;color:#111}
+.pp-pr{list-style:none!important;margin:0!important;padding:24px!important;background:#FAF7F3;display:grid;grid-template-columns:1fr 1fr;gap:4px 40px}
+html body .pp-seg .pp-pr li{font:400 15px/1.5 Lato,Arial,sans-serif;margin:0;padding:6px 0}
+html body .pp-dolor .pp-dol{background:#FAF7F3;border-left:0;border-top:2px solid #111}
+.pp-bl--pro p{font:400 16px/1.55 Lato,Arial,sans-serif;color:#111;text-align:center;margin:0 auto 14px;max-width:760px}
+html body .pp-bl--pro .pp-pro-nota{margin:16px auto 0;color:#444;font-size:14px}
+.pp-top .pp-card>.product-info>.op-mini{order:9!important}
+@media (max-width:1023px){.cx-n5{grid-template-columns:repeat(6,1fr)}.cx-n5 .cx-c{grid-column:span 2}.cx-n5 .cx-c:nth-child(n+4){grid-column:span 3}.cx-g:not(.cx-n2):not(.cx-n5):not(.cx-n6){grid-template-columns:repeat(2,1fr)}.cx-n12{grid-template-columns:repeat(3,1fr)!important}}
+@media (max-width:767px){
+.cx-f,.pp-bl,.pp-seg,.pp-dolor{margin-top:44px!important}
+html body .cx-f h2,html body .pp-bl h2,html body .pp-seg h2,html body .pp-dolor h2{font-size:28px}
+.cx-g,.cx-n12{grid-template-columns:1fr 1fr!important;gap:8px}.cx-n2{grid-template-columns:1fr!important}
+.cx-n5 .cx-c,.cx-n5 .cx-c:nth-child(n+4){grid-column:auto}.cx-n5 .cx-c:last-child{grid-column:1/-1}
+.cx-c{padding:14px}html body .cx-c h3{font-size:17px}
+.pp-li{columns:1}.pp-li li{padding:10px 0;font-size:15px}
+.pp-pr{grid-template-columns:1fr;padding:16px!important}
+.cx-h{flex-direction:column;align-items:center;gap:4px}
+}
+html body .pp-rel h2,html body .ja-pprod h2{font:700 34px/1.15 'Playfair Display',Georgia,serif!important;color:#111}
+.pp-d>summary{display:none}
+@media (min-width:900px){html body .pp-top .pp-card{align-items:start}html body .pp-top .pp-card .pg{position:sticky;top:110px}}
+@media (max-width:767px){html body .pp-rel h2,html body .ja-pprod h2{font-size:28px!important}
+.pp-d>summary{display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 14px;border:1px solid #111;font:700 14px/1.3 Lato,Arial,sans-serif;color:#111;cursor:pointer;list-style:none}
+.pp-d>summary::-webkit-details-marker{display:none}.pp-d>summary::after{content:"+";font-size:22px;font-weight:400}.pp-d[open]>summary::after{content:"\2212"}
+.pp-dolor .pp-d{margin-top:12px}}
+/* terapias y catalogo profesional: mismo patron */
+.ter{max-width:1220px;margin-left:auto!important;margin-right:auto!important;padding:0 20px;box-sizing:border-box}
+html body .ter .ter-b{margin:0 0 14px}
+.ter-g{align-items:stretch}.ter-2{grid-template-columns:repeat(2,1fr)!important}.ter-3,.ter-6{grid-template-columns:repeat(3,1fr)!important}
+.ter-g .cx-c{padding:26px}html body .ter-g .cx-c h3{font-size:22px;border-bottom:1px solid #111;padding-bottom:10px;margin-bottom:12px}
+html body .ter-g .cx-c p{font-size:16px;margin:0 0 10px}.ter-g .cx-c ul{margin:0;padding-left:18px;font:400 16px/1.5 Lato,Arial,sans-serif;color:#111}
+.ter-v{background:#111;min-height:380px;position:relative}.ter-v video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pp-li a{color:#111;font-weight:700}
+html body:has(.ter) .ja-prueba h2,html body:has(.ter) .cta-band h2,html body:has(.pro-catalog) .pro-catalog h2{font:700 34px/1.15 'Playfair Display',Georgia,serif!important;text-align:center!important}
+html body .pro-catalog .head{display:block;text-align:center}
+html body .pro-catalog .pro-card{display:flex;flex-direction:column}html body .pro-catalog .pro-body{display:flex;flex-direction:column;flex:1}
+html body .pro-catalog .pro-body>.lc-ver{margin-top:auto}
+@media (min-width:900px){html body .pro-catalog .pro-card.featured{display:grid;grid-template-columns:1fr 1fr;align-items:center}html body .pro-catalog .pro-card.featured .pro-body>.lc-ver{margin-top:12px}}
+@media (max-width:767px){.ter-2,.ter-3{grid-template-columns:1fr!important}.ter-6{grid-template-columns:1fr 1fr!important}.ter-g .cx-c{padding:18px}.ter-6 .cx-c{padding:14px}html body .ter-g .cx-c h3{font-size:19px}html body .ter-6 .cx-c h3{font-size:17px}html body .ter-g .cx-c p{font-size:15px}html body:has(.ter) .ja-prueba h2,html body:has(.ter) .cta-band h2,html body:has(.pro-catalog) .pro-catalog h2{font-size:28px!important}}
+/* paginas para estilistas: sin el aviso del test de clientas */
+html body:has(.pro-catalog) #bookingBottomBar,html body:has(.pro-card.pp-card) #bookingBottomBar{display:none!important}
+html body .ter h2{margin-bottom:22px}
+html body:has(.ter) .v3-pie,html body:has(.pro-catalog) .v3-pie{margin-top:0!important}
+@media (min-width:900px){html body .pro-catalog .pro-grid>.pro-card.featured{display:grid!important;grid-template-columns:1fr 1fr!important;align-items:center}html body .pro-catalog .pro-card.featured .pro-media{height:auto!important;margin:0!important}html body .pro-catalog .pro-card.featured .pro-media img{height:auto!important;max-height:460px;object-fit:contain}html body .pro-catalog .pro-card.featured .pro-body{max-width:none!important;width:auto!important;margin:0!important;padding:32px!important}}

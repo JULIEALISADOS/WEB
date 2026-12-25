@@ -17,3 +17,5 @@
     i.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();abrir(i)}});
   });
 })();
+/* celular: listas largas plegadas; en computador siempre abiertas */
+if(window.matchMedia('(max-width:767px)').matches)document.querySelectorAll('.pp-d').forEach(function(d){d.open=false;});
