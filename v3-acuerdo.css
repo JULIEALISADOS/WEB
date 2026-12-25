@@ -1,0 +1,60 @@
+/* Acuerdo visual unico (BORRADOR 24-dic-2026): blanco, negro y un solo punto fucsia; foto real sobre fondo neutro #F3F1EE */
+html body .v3-cab .v3-pildora,html body .cab .pildora{color:#111!important}
+/* categorias: blanco con borde y letra negros */
+html body .cat-chips>i,html body .product-card-large .cat-chips>i{background:#fff!important;color:#111!important;border:1px solid #111!important}
+html body .product-card-large:not(.pp-card) p.lc-dol{color:#111}
+/* fondo de foto igual al de la foto: sin marco visible */
+html body .pg-t,html body .pg-m,html body .pc__img,html body .product-card-large .product-image-container.foto-3x4{background:#F3F1EE!important}
+/* ficha: primero elegir y comprar, despues el detalle */
+.pp-top .pp-card>.product-info>*{order:20}
+.pp-top .pp-card>.product-info>.ext-tag{order:1}
+.pp-top .pp-card>.product-info>.pp-h1{order:2}
+.pp-top .pp-card>.product-info>.pp-precio{order:3}
+.pp-top .pp-card>.product-info>.stock-badge{order:4}
+.pp-top .pp-card>.product-info>.ext-motto{order:5!important}
+.pp-top .pp-card>.product-info>.cat-chips{order:6!important}
+.pp-top .pp-card>.product-info>.pp-opciones{order:7!important}
+.pp-top .pp-card>.product-info>.pp-prueba{order:8!important}
+.pp-top .pp-card>.product-info>.pp-claves{order:9!important}
+.pp-top .pp-card>.product-info>.co-mini{order:10!important}
+.pp-top .pp-card>.product-info>details{order:11!important}
+.pg-s img{cursor:zoom-in}
+/* precio en negro: el fucsia queda para la accion */
+html body .pp-top .pp-card>.product-info>.pp-precio{color:#111!important}
+html body .pp-top .pp-card>.product-info>.cat-chips{min-height:0!important;margin:4px 0!important}
+html body .pp-top .pp-card>.product-info>.ext-motto{min-height:0!important}
+/* el boton de WhatsApp no tapa las opciones de compra */
+html body:has(.pp-opciones) .wa-float>span{display:none!important}
+.pp-top .pp-card,.pp-seg{scroll-margin-top:110px}
+@media (max-width:899px){
+html body .pp-top .pp-card .pg-t{height:36svh;max-height:36svh;min-height:240px;aspect-ratio:auto;width:100%}
+html body .pp-top .pp-card .pg{position:relative}
+html body .pp-top .pp-card .pg-ms{position:absolute;right:8px;bottom:8px;margin:0;flex-direction:column;gap:6px}
+html body .pp-top .pp-card .pg-m{width:44px;background:#fff!important;border:1px solid #cfcac4!important}
+html body .pp-top .pp-card .pg-m[aria-current="true"]{border:2px solid #111!important}
+html body .pp-top .pp-card>.product-info>.pp-h1{font-size:25px!important;line-height:1.12!important;margin:2px 0 4px!important}
+html body .pp-top .pp-card>.product-info>.pp-h1 .by-julie{display:inline-block;height:20px;width:auto;margin:4px 8px 0 0;vertical-align:middle}
+html body .pp-top .pp-card>.product-info>.pp-h1 .lc-size{display:inline-block}
+html body .pp-top .pp-card>.product-info>.pp-precio{margin:0!important;line-height:32px!important}
+html body .pp-top .pp-card>.product-info>.stock-badge{align-self:flex-end;margin:-32px 0 0!important;height:32px}
+html body .pp-top .pp-opciones .pp-opc-tit{margin-top:8px}
+}
+/* banner de la ficha con texto en HTML */
+html body section.jh--ficha{padding:0;margin:44px 0;min-height:0}
+@media (min-width:768px){html body .jh--ficha .jh__tit{font-size:4.3vw}}
+html body .jh .jh__btn{text-decoration:none!important}
+/* ingredientes y precauciones a la vista */
+.pp-seg-in{display:grid;grid-template-columns:3fr 2fr;gap:32px;background:#FAF7F3;padding:28px}
+.pp-seg--una .pp-seg-in{grid-template-columns:1fr;max-width:760px;margin:0 auto}
+.pp-seg h3{font:700 16px/1.3 Lato,Arial,sans-serif;margin:0 0 8px;color:#111}
+.pp-seg p,.pp-seg li{font:400 15px/1.6 Lato,Arial,sans-serif;color:#111;margin:0;overflow-wrap:anywhere}
+.pp-seg ul{margin:0;padding-left:18px}
+.pp-seg li{margin:0 0 6px}
+@media (max-width:767px){.pp-seg-in{grid-template-columns:1fr;gap:22px;padding:20px 18px}}
+/* foto ampliada */
+.fz{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#F3F1EE;overflow:auto}
+.fz img{display:block;width:100%;height:100%;object-fit:contain;cursor:zoom-in}
+.fz.cerca img{width:auto;height:auto;max-width:none;margin:0 auto;cursor:zoom-out}
+.fz button{position:fixed;top:14px;right:14px;z-index:2;width:48px;height:48px;border:1px solid #111;background:#fff;color:#111;font:400 26px/1 Arial,sans-serif;cursor:pointer}
+/* flechas de opiniones dentro de la pantalla en tableta */
+@media (max-width:1230px){html body .ja-pprod .fl.der{right:0!important}html body .ja-pprod .fl.izq{left:0!important}}
