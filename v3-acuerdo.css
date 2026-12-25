@@ -238,3 +238,14 @@ html body .ja-ap .c>*{color:#111}html body .ja-ap [style*="color"]{color:#555!im
 @media (max-width:767px){html body .pasos.pz{align-items:stretch!important}html body .svc .fact-num{font-size:14.5px!important}html body .svc .fact{padding:12px 8px}}
 @media (max-width:767px){html body .hub .sec>.btn.grande{margin:0 0 10px;width:100%;box-sizing:border-box;justify-content:center}html body .svc .service-media-box video{max-height:72vh;object-fit:cover}}
 html body .svc .promo-box .rs{color:#FF3D9A}
+/* sedes: mismos bloques que Inicio, con la direccion primero */
+html body .ter5{grid-template-columns:repeat(5,1fr)}
+html body .ter5 a:first-child{background:#111;color:#fff}html body .ter5 a:first-child :is(h3,p,span,mark){color:#fff;background:none}
+html body:has(#otra-sede) .pasos.pz{max-width:1180px;margin:0 auto}
+html body:has(#otra-sede) .sec .rs,html body:has(#otra-sede) .cierre .rs{color:#111}
+html body:has(#otra-sede) .testgrid .paso{background:#FAF7F3}
+@media (max-width:1000px){html body .ter5{grid-template-columns:1fr 1fr}html body .ter5 a:first-child{grid-column:1/-1}}
+html body:has(#otra-sede) .testgrid .paso{display:flex;flex-direction:column;gap:14px}html body:has(#otra-sede) .testgrid .paso h3,html body:has(#otra-sede) .testgrid .paso p{margin:0}html body:has(#otra-sede) .testgrid .paso .btn{margin-top:auto!important;flex:none}
+html body:has(#otra-sede) .centro>.btn.grande{width:auto;max-width:100%;padding-left:32px;padding-right:32px}
+html body:has(#otra-sede) #ja-hair-system .centro:has(>.btn.grande){margin-top:22px!important}html body:has(#otra-sede) #ja-hair-system .pasos.pz{margin:18px auto 20px}
+html body:has(#otra-sede) .btn.grande{line-height:1.35}
