@@ -297,3 +297,18 @@ html body .doc2 .doc-t tr{display:grid;grid-template-columns:1fr 1fr;gap:4px 14p
 /* profesionales: foto vertical que llena la tarjeta */
 html body .pro-media:has(img[src*="-clara-"]){aspect-ratio:3/4!important;padding:0!important;min-height:0!important;background:#F3F1EE!important;border:0!important}
 html body .pro-media img[src*="-clara-"]{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:cover!important;filter:none!important;margin:0!important}
+/* terminos de la promo: precio visible, un boton por promocion */
+html body .doc2 .doc-h{background:none;border:0;padding:0;position:static}html body .doc2 .tc,html body .doc2 .doc-c .sedelocal,html body .doc2 .doc-b.sedelocal{padding:0}
+html body .doc2 .doc-i.tc-x{border:0;padding:0;margin:0}@media (min-width:1000px){html body .doc2 .tc-x>summary{padding:0;min-height:0}html body .doc2 .tc-x>summary::after{content:none}}
+html body .doc2 .doc-b.sedelocal .btn-f{background:#FF3D9A!important;border:1px solid #FF3D9A!important;color:#111!important;font:700 13px/1.2 Lato,Arial,sans-serif!important;letter-spacing:.06em!important;text-transform:uppercase!important}html body .doc2 .doc-b.sedelocal .btn-o{background:#fff!important;border:1px solid #111!important;color:#111!important}
+html body .doc2 .doc-h .tc-v{margin:12px 0 4px;font:700 12px/1.4 Lato,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+html body .doc2 .doc-h .tc-i{font-size:16px;max-width:620px;margin:0 auto}
+html body .doc2 .tc-x a{display:flex;justify-content:space-between;gap:12px;align-items:baseline}.tc-x a span{font-weight:700;white-space:nowrap}
+.tc{scroll-margin-top:100px}.tc+.tc{margin-top:52px}html body .doc2 .doc-c .tc h2,html body .doc2 .doc-c .tc-l h2{margin-top:0}
+.tc-p{background:#FAF7F3;padding:22px 24px 24px;margin:18px 0}
+html body .doc2 .tc-p p{margin:0}html body .doc2 .tc-p .tc-t{font:700 12px/1.4 Lato,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin:0 0 12px}
+.tc-f{display:flex;flex-wrap:wrap;gap:14px 36px}.tc-f p{display:flex;flex-direction:column-reverse;gap:2px}.tc-f b{font:700 28px/1.15 Lato,Arial,sans-serif;color:#111}.tc-f span{font:400 14px/1.4 Lato,Arial,sans-serif}
+html body .doc2 .tc-p .tc-b{margin-top:20px}html body .doc2 .doc-c .tc-b a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;box-sizing:border-box;background:#111;color:#fff;text-decoration:none;font:700 13px/1.2 Lato,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+html body .doc2 .doc-c .tc-b a:hover{background:#FF3D9A;color:#111}html body .doc2 .tc ul,html body .doc2 .tc-l ul{padding-left:20px;margin:12px 0}html body .doc2 .tc li,html body .doc2 .tc-l li{margin:0 0 8px}
+.tc-l{margin-top:52px}.tc-a>div{margin:0 0 12px}.tc-a{background:#FAF7F3;padding:4px 24px 14px;margin:24px 0;scroll-margin-top:100px}
+@media (max-width:640px){.tc-p{padding:18px 18px 20px}.tc-f{flex-direction:column;gap:0}html body .doc2 .tc-f p{flex-direction:row;justify-content:space-between;align-items:baseline;gap:14px;padding:9px 0;border-top:1px solid #E5E1DB}.tc-f b{font-size:22px;white-space:nowrap}html body .doc2 .doc-c .tc-b a{width:100%}}
