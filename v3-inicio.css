@@ -110,3 +110,6 @@ html body .nuestro{list-style:none;max-width:1180px;margin:34px auto 0;padding:0
 html body .nuestro li{margin:0;padding:14px 0 0;border-top:1px solid #111;font:400 15px/1.5 Lato,Arial,sans-serif;text-align:left}
 .nuestro b{display:block;font:700 19px/1.25 'Playfair Display',serif;margin-bottom:4px}.nuestro a{text-decoration:underline;white-space:nowrap}
 @media(max-width:900px){html body .nuestro{grid-template-columns:1fr 1fr;gap:20px 14px}}
+/* Tres accesos: lo profesional pasa al pie (26-dic-2026) */
+@media (min-width:768px){.acc4{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:767px){html body .acc4 a:last-child:nth-child(odd){grid-column:1/-1}}
