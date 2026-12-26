@@ -106,3 +106,7 @@ html body .antesde__g p{margin:0;padding-top:14px;border-top:1px solid #111;font
 @media(max-width:900px){.antesde__g{grid-template-columns:1fr 1fr;gap:18px 14px}}
 @media(min-width:768px) and (max-width:1024px){html body .bn .bn__v .jh__baj>span{display:inline}}
 html body .antesde__m{text-align:center;margin:0 0 20px;font:700 16px/1.5 Lato,Arial,sans-serif}.antesde__m a{text-decoration:underline}
+html body .nuestro{list-style:none;max-width:1180px;margin:34px auto 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+html body .nuestro li{margin:0;padding:14px 0 0;border-top:1px solid #111;font:400 15px/1.5 Lato,Arial,sans-serif;text-align:left}
+.nuestro b{display:block;font:700 19px/1.25 'Playfair Display',serif;margin-bottom:4px}.nuestro a{text-decoration:underline;white-space:nowrap}
+@media(max-width:900px){html body .nuestro{grid-template-columns:1fr 1fr;gap:20px 14px}}
