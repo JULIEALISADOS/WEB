@@ -1,44 +1,47 @@
-/* Banner editorial (26-dic-2026): el titulo pasa por detras del cabello. El texto es HTML. */
-html body section.jh--edi{height:43vw}
-html body .jh--edi .jh__foto{position:absolute;right:0;bottom:0;width:29.4vw;z-index:2;pointer-events:none}
-html body .jh--edi .jh__foto img{aspect-ratio:auto;width:100%;height:auto}
-html body .jh--edi .jh__txt{z-index:1;left:6vw;right:0}
-html body .jh--edi .jh__tit{margin:1.2vw 0 1.5vw;font-size:19.5vw;line-height:1;letter-spacing:-.045em;white-space:nowrap}
-html body .jh--edi .jh__tit em{line-height:.6;margin:-.02em 0 0 -.03em;padding-bottom:.1em;font-weight:700}
-html body .jh--edi .jh__man{display:block;color:#111;font:400 5.4vw/1.05 Yellowtail,'Playfair Display',serif;letter-spacing:0}
-html body .jh--edi .jh__baj>span{display:inline}
-html body .jh--edi .jh__abono{max-width:44vw}
-html body .jh--edi .jh__pie{position:absolute;right:31vw;bottom:1.6vw;margin:0;color:#555;font:400 clamp(11px,.8vw,14px)/1.4 Lato,Arial,sans-serif;text-align:right}
+/* Banner editorial (26-dic-2026): el cabello pasa por delante del titulo. El texto es HTML. */
+html body section.jh--edi{height:43vw;overflow:hidden;background:#fff}
+html body .jh--edi .jh__foto{position:absolute;left:auto;right:-3.6vw;top:.2vw;bottom:auto;width:78.6vw;height:auto;z-index:2;pointer-events:none}
+html body .jh--edi .jh__foto img{aspect-ratio:auto;width:100%;height:auto;max-width:none}
+html body .jh--edi .jh__txt{position:absolute;inset:0;width:auto;max-width:none;transform:none;z-index:auto;padding:0}
+html body .jh--edi .jh__eti{position:absolute;left:6vw;top:2.8vw;margin:0;z-index:3}
+html body .jh--edi .jh__tit{position:absolute;left:6vw;top:5vw;margin:0;z-index:1;font-size:15.2vw;line-height:1;letter-spacing:-.045em;white-space:nowrap}
+html body .jh--edi .jh__tit em{display:block;font-size:1em;line-height:.7;margin:-.03em 0 0 -.03em;font-weight:700}
+html body .jh--edi .jh__man{display:block;color:#111;font:400 5.3vw/1.15 Yellowtail,'Playfair Display',serif;letter-spacing:0}
+html body .jh--edi .jh__bajo{position:absolute;left:6vw;bottom:1.3vw;width:20.5vw;z-index:3}
+html body .jh--edi .jh__baj{margin:0;max-width:none}
+html body .jh--edi .jh__btn{margin-top:1vw}
+html body .jh--edi .jh__abono{margin:.7vw 0 0;max-width:none}
+html body .jh--edi .jh__pie{position:absolute;left:auto;right:51vw;bottom:1.3vw;margin:0;z-index:3;color:#767676;font:400 11px/1.4 Lato,Arial,sans-serif}
 @media (min-width:768px) and (max-width:1024px){
-html body section.jh--edi{height:54vw}
-html body .jh--edi .jh__foto{width:36vw}
-html body .jh--edi .jh__tit{font-size:18.2vw}
-html body .jh--edi .jh__pie{right:38vw;bottom:.4vw}
-html body .jh--edi .jh__txt{left:4vw}
+html body section.jh--edi{height:58vw}
+html body .jh--edi .jh__foto{width:88vw;right:-10vw;top:2vw}
+html body .jh--edi .jh__bajo{width:44vw;left:4vw}
+html body .jh--edi .jh__eti,html body .jh--edi .jh__tit{left:4vw}
+html body .jh--edi .jh__pie{right:3vw}
+html body .jh--edi .jh__tit em{margin-top:.05em}
 }
 /* Pantallas bajas: el boton se ve sin bajar */
 @media (min-width:1025px) and (max-height:640px){
-html body section.jh--edi{height:38.5vw}
-html body .jh--edi .jh__foto{width:27.4vw}
-html body .jh--edi .jh__txt{top:47%}
-html body .jh--edi .jh__tit{margin:.3vw 0 .6vw;font-size:20vw}
-html body .jh--edi .jh__man{font-size:4.2vw;line-height:1}
-html body .jh--edi .jh__btn{margin-top:1vw;min-height:44px}
-html body .jh--edi .jh__abono{margin-top:.7vw}
+html body section.jh--edi{height:37.5vw}
+html body .jh--edi .jh__foto{width:69vw;right:-3vw}
+html body .jh--edi .jh__eti{top:1.4vw}
+html body .jh--edi .jh__tit{top:2.8vw;font-size:14.4vw}
+html body .jh--edi .jh__man{font-size:4.4vw}
+html body .jh--edi .jh__bajo{bottom:.8vw;width:21.5vw}
+html body .jh--edi .jh__btn{min-height:44px;margin-top:.7vw}
 }
 @media (max-width:767px){
-html body section.jh--edi{height:auto;display:flex;flex-direction:column;padding:14px 0 10px}
-html body .jh--edi .jh__txt{display:contents}
-html body .jh--edi .jh__eti{order:1}
-html body .jh--edi .jh__tit{order:2;position:relative;z-index:1;margin:6px 0 0;padding-left:4vw;font-size:23.6vw;text-align:left}
+html body section.jh--edi{height:auto;display:flex;flex-direction:column;padding:14px 0 14px}
+html body .jh--edi .jh__txt,html body .jh--edi .jh__bajo{display:contents}
+html body .jh--edi .jh__eti{order:1;position:static}
+html body .jh--edi .jh__tit{order:2;position:relative;left:0;top:0;margin:6px 0 0;padding-left:4vw;font-size:23.6vw;text-align:left}
 html body .jh--edi .jh__man{font-size:11.5vw}
-html body .jh--edi .jh__man--f{font-size:10vw;margin-top:1.5vw}
-html body .jh--edi .jh__foto{order:3;position:relative;width:100%;height:84vw;margin-top:-15.5vw;overflow:hidden}
-html body .jh--edi .jh__foto img{height:auto;min-height:0;object-position:initial}
-html body .jh--edi .jh__pie{order:4;position:static;margin:8px 16px 0;text-align:center;font-size:12px}
+html body .jh--edi .jh__foto{order:3;position:relative;right:auto;top:auto;width:100%;height:78vw;margin-top:-6vw;overflow:hidden}
+html body .jh--edi .jh__foto img{position:absolute;right:-9vw;top:0;width:134vw;height:auto;min-height:0}
+html body .jh--edi .jh__pie{order:4;position:static;margin:8px 16px 0;text-align:right;font-size:11px}
 html body .jh--edi .jh__baj{order:5;margin:8px 16px 0;text-align:center}
-html body .jh--edi .jh__btn{order:6;align-self:center}
-html body .jh--edi .jh__abono{order:7;max-width:none;margin:10px 16px 0;text-align:center}
-html:has(#julie-consent-banner.is-visible:not(.is-adjusting)) .jh--edi .jh__foto{height:clamp(150px,calc(100svh - 540px),84vw)}
-html:has(#julie-consent-banner.is-visible:not(.is-adjusting)) .jh--edi .jh__foto img{height:auto}
+html body .jh--edi .jh__btn{order:6;align-self:center;margin-top:12px}
+html body .jh--edi .jh__abono{order:7;margin:10px 16px 0;text-align:center}
+html:has(#julie-consent-banner.is-visible:not(.is-adjusting)) .jh--edi .jh__foto{height:clamp(150px,calc(100svh - 540px),78vw)}
+html:has(#julie-consent-banner.is-visible:not(.is-adjusting)) .jh--edi .jh__foto img{height:auto;object-fit:initial}
 }
