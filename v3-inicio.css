@@ -91,3 +91,17 @@ html body .quien__f{font:400 19px/1.5 Lato,Arial,sans-serif;margin-top:14px;marg
 .com3 figure{margin:0}.com3 img{display:block;width:100%;height:auto}
 html body .com3__t{font-size:16px;margin:0 auto 24px}
 @media(max-width:767px){.quien{grid-template-columns:1fr;gap:22px}.com3{gap:6px}.ter4 a:has(img) h3,.ter4 a:has(img) p,.ter4 a:has(img) span{padding:0 12px}}
+/* 26-dic (b): banner con video, accesos sin marco y dudas antes de agendar */
+html body .acc4 a{border:0;background:#FAF7F3}
+html body .bn .bn__v .jh__foto img{aspect-ratio:1.2137;object-fit:cover}
+html body .bn .bn__v .jh__foto picture{display:block}
+html body .bn .bn__v .jh__baj{max-width:38vw}
+@media(min-width:768px) and (max-width:1024px){html body .bn .bn__v .jh__foto img{aspect-ratio:.9614}}
+@media(max-width:767px){html body .bn .bn__v .jh__foto img{aspect-ratio:auto}html body .bn .bn__v .jh__baj{max-width:none}}
+.antesde{max-width:1080px;margin:38px auto 0}
+html body .antesde h3{font:700 26px/1.2 'Playfair Display',serif;text-align:center;margin:0 0 18px}
+.antesde__g{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-bottom:24px}
+html body .antesde__g p{margin:0;padding-top:14px;border-top:1px solid #111;font:400 15px/1.5 Lato,Arial,sans-serif;text-align:left}
+.antesde__g b{display:block;font-size:16px;margin-bottom:4px}.antesde__g a{text-decoration:underline}
+@media(max-width:900px){.antesde__g{grid-template-columns:1fr 1fr;gap:18px 14px}}
+@media(min-width:768px) and (max-width:1024px){html body .bn .bn__v .jh__baj>span{display:inline}}
