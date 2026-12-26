@@ -78,3 +78,33 @@ html body .jh--lig .jh__pie{order:4;position:static;margin:6px 16px 0;text-align
 html body .jh--lig .jh__baj{order:5;margin:8px 16px 0;text-align:center}
 html body .jh--lig .jh__btn{order:6;align-self:center}
 }
+
+/* Hero Esponja del Multiactivo: mismo estilo, texto a la derecha */
+html body section.jh--der{background:#fbe6da}
+html body .jh--der .jh__txt{left:56.5vw}
+html body .jh--der .jh__tit{top:6vw;font-size:10.6vw}
+html body .jh--der .jh__tit em{line-height:.95}
+html body .jh--der .jh__man{font-size:5vw;line-height:1.05}
+html body .jh--der .jh__bajo{bottom:7vw}
+/* Hero Humo de la Linea Profesional: mismo estilo sobre negro */
+html body section.jh--osc{background:#080405}
+html body .jh--osc .jh__tit{top:6vw;font-size:8.9vw;mix-blend-mode:normal}
+html body .jh--osc .jh__tit em{line-height:.95}
+html body .jh--osc .jh__man{font-size:5.6vw;line-height:1.05;color:#fff;-webkit-text-stroke-color:#fff}
+html body .jh--osc .jh__eti,html body .jh--osc .jh__baj{color:#fff}
+html body .jh--osc .jh__bajo{bottom:7.4vw}
+html body .jh--osc .jh__btn{background:#fff;color:#111}
+html body .jh--osc .jh__pie{color:#cfc4bf}
+@media (min-width:768px) and (max-width:1024px){
+html body .jh--der .jh__txt{left:56.5vw}
+html body .jh--der .jh__tit,html body .jh--osc .jh__tit{top:4.6vw}
+html body .jh--der .jh__bajo,html body .jh--osc .jh__bajo{bottom:2.6vw}
+}
+@media (max-width:767px){
+html body .jh--der .jh__tit{font-size:23.5vw}
+html body .jh--osc .jh__tit{font-size:21.5vw}
+html body .jh--der .jh__man{font-size:12.4vw}
+html body .jh--osc .jh__man{font-size:13.5vw}
+html body .jh--der .jh__tit em,html body .jh--osc .jh__tit em{line-height:1.02}
+html body .jh--der .jh__foto,html body .jh--osc .jh__foto{margin-top:7vw}
+}
