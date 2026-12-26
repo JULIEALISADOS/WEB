@@ -77,3 +77,17 @@ html body .antes .rv img,html body .rv video{position:absolute;inset:0;width:100
 html body .rv video{opacity:0;transition:opacity .3s}
 html body .rv button{position:absolute;left:10px;bottom:10px;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:rgba(17,17,17,.6);color:#fff;font:700 13px/44px Arial,sans-serif;cursor:pointer;z-index:2}
 @media(max-width:767px){html body #resultados .antes--v{justify-content:flex-start;gap:12px}html body .rv{flex:0 0 78%;scroll-snap-align:center}}
+/* 26-dic: fotos en terapias, Julie y comunidad */
+html body .ter4 a:has(img){padding:0 0 18px;overflow:hidden}
+html body .ter4 a img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;margin:0 0 8px}
+.ter4 a:has(img) h3,.ter4 a:has(img) p,.ter4 a:has(img) span{padding:0 16px}
+.quien{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:56px;align-items:center;max-width:1080px;margin:0 auto}
+.quien figure{margin:0}.quien img{display:block;width:100%;height:auto}
+.quien figcaption{font:400 14px/1.4 Lato,Arial,sans-serif;padding-top:10px;color:#333}.quien figcaption b{display:block;font:700 20px/1.2 'Playfair Display',serif;color:#111}
+html body section .quien__t>.kick{text-align:left!important;justify-content:flex-start!important;margin-left:0!important}
+html body .quien__t>*{text-align:left;margin-left:0;margin-right:0;justify-content:flex-start}
+html body .quien__f{font:400 19px/1.5 Lato,Arial,sans-serif;margin-top:14px;margin-bottom:12px}
+.com3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:900px;margin:22px auto 14px}
+.com3 figure{margin:0}.com3 img{display:block;width:100%;height:auto}
+html body .com3__t{font-size:16px;margin:0 auto 24px}
+@media(max-width:767px){.quien{grid-template-columns:1fr;gap:22px}.com3{gap:6px}.ter4 a:has(img) h3,.ter4 a:has(img) p,.ter4 a:has(img) span{padding:0 12px}}
