@@ -105,3 +105,4 @@ html body .antesde__g p{margin:0;padding-top:14px;border-top:1px solid #111;font
 .antesde__g b{display:block;font-size:16px;margin-bottom:4px}.antesde__g a{text-decoration:underline}
 @media(max-width:900px){.antesde__g{grid-template-columns:1fr 1fr;gap:18px 14px}}
 @media(min-width:768px) and (max-width:1024px){html body .bn .bn__v .jh__baj>span{display:inline}}
+html body .antesde__m{text-align:center;margin:0 0 20px;font:700 16px/1.5 Lato,Arial,sans-serif}.antesde__m a{text-decoration:underline}
