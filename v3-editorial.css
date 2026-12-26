@@ -1,0 +1,34 @@
+/* Banner editorial (26-dic-2026): el titulo pasa por detras del cabello. El texto es HTML. */
+html body section.jh--edi{height:43vw}
+html body .jh--edi .jh__foto{position:absolute;right:0;bottom:0;width:29.4vw;z-index:2;pointer-events:none}
+html body .jh--edi .jh__foto img{aspect-ratio:auto;width:100%;height:auto}
+html body .jh--edi .jh__txt{z-index:1;left:6vw;right:0}
+html body .jh--edi .jh__tit{margin:1.2vw 0 1.5vw;font-size:19.5vw;line-height:1;letter-spacing:-.045em;white-space:nowrap}
+html body .jh--edi .jh__tit em{line-height:.6;margin:-.02em 0 0 -.03em;padding-bottom:.1em;font-weight:700}
+html body .jh--edi .jh__man{display:block;color:#111;font:400 5.4vw/1.05 Yellowtail,'Playfair Display',serif;letter-spacing:0}
+html body .jh--edi .jh__baj>span{display:inline}
+html body .jh--edi .jh__abono{max-width:44vw}
+html body .jh--edi .jh__pie{position:absolute;right:31vw;bottom:1.6vw;margin:0;color:#555;font:400 clamp(11px,.8vw,14px)/1.4 Lato,Arial,sans-serif;text-align:right}
+@media (min-width:768px) and (max-width:1024px){
+html body section.jh--edi{height:54vw}
+html body .jh--edi .jh__foto{width:36vw}
+html body .jh--edi .jh__tit{font-size:18.2vw}
+html body .jh--edi .jh__pie{right:38vw;bottom:.4vw}
+html body .jh--edi .jh__txt{left:4vw}
+}
+@media (max-width:767px){
+html body section.jh--edi{height:auto;display:flex;flex-direction:column;padding:14px 0 10px}
+html body .jh--edi .jh__txt{display:contents}
+html body .jh--edi .jh__eti{order:1}
+html body .jh--edi .jh__tit{order:2;position:relative;z-index:1;margin:6px 0 0;padding-left:4vw;font-size:23.6vw;text-align:left}
+html body .jh--edi .jh__man{font-size:11.5vw}
+html body .jh--edi .jh__man--f{font-size:10vw;margin-top:1.5vw}
+html body .jh--edi .jh__foto{order:3;position:relative;width:100%;height:84vw;margin-top:-15.5vw;overflow:hidden}
+html body .jh--edi .jh__foto img{height:auto;min-height:0;object-position:initial}
+html body .jh--edi .jh__pie{order:4;position:static;margin:8px 16px 0;text-align:center;font-size:12px}
+html body .jh--edi .jh__baj{order:5;margin:8px 16px 0;text-align:center}
+html body .jh--edi .jh__btn{order:6;align-self:center}
+html body .jh--edi .jh__abono{order:7;max-width:none;margin:10px 16px 0;text-align:center}
+html:has(#julie-consent-banner.is-visible:not(.is-adjusting)) .jh--edi .jh__foto{height:clamp(150px,calc(100svh - 540px),84vw)}
+html:has(#julie-consent-banner.is-visible:not(.is-adjusting)) .jh--edi .jh__foto img{height:auto}
+}
