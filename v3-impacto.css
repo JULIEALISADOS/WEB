@@ -1,0 +1,47 @@
+/* Banners de impacto (26-dic-2026): una persona o producto, una palabra enorme, un color de fondo y un boton. Todo el texto es HTML. */
+html body .bn .bn__s{height:auto}
+html body .bn .jh--imp{height:100%}
+html body .jh--imp .jh__foto img{aspect-ratio:2732/1148;min-height:0!important;max-height:none!important}
+html body .jh--imp .jh__txt{left:4.7vw}
+html body .jh--imp .jh__eti{margin:0 0 1.1vw}
+html body .jh--imp .jh__tit{margin:0;font-size:11vw;line-height:.92;letter-spacing:-.035em;font-weight:900;white-space:nowrap}
+html body .jh--imp .jh__man{display:block;color:#111;font:400 4.55vw/1 'Oooh Baby',Yellowtail,cursive;letter-spacing:0;-webkit-text-stroke:.036em currentColor;paint-order:stroke fill}
+html body .jh--imp .jh__tit em{font-size:1em;font-weight:900;margin-left:-.04em}
+html body .jh--imp .jh__baj,html body .bn .jh--imp.bn__v .jh__baj{max-width:27vw;margin-top:1.4vw;font-size:clamp(14px,1.32vw,25px)}
+html body .jh--imp .jh__baj>span{display:inline}
+html body .jh--imp .jh__nom{font-weight:inherit;white-space:nowrap}
+html body .jh--imp .jh__btn{margin-top:1.5vw}
+html body .jh--imp .jh__pie{position:absolute;right:1.2vw;bottom:.7vw;z-index:2;color:#6b5a50;font:400 11px/1.4 Lato,Arial,sans-serif}
+/* Videos */
+html body .jh--imp.jh--dos .jh__foto{flex:0 0 57%;width:57%;height:42.02vw}
+html body .bn .jh--imp.bn__v .jh__foto picture,html body .bn .jh--imp.bn__v .jh__foto img{height:100%;aspect-ratio:auto;object-fit:cover;object-position:50% 40%}
+html body .jh--imp.jh--dos .jh__txt{padding-left:4.7vw}
+html body .jh--imp.jh--dos .jh__tit{font-size:11vw}
+/* Texto a la derecha */
+html body .jh--ladoder .jh__txt{left:54.5%}
+/* Promocion: fucsia pleno */
+html body .jh--promo,html body .jh--promo .jh__tit,html body .jh--promo .jh__tit em,html body .jh--promo .jh__man,html body .jh--promo .jh__eti,html body .jh--promo .jh__baj{color:#fff}
+html body .jh--promo{background:#E6007E}
+html body .jh--promo .jh__eti:before{background:#fff}
+html body .jh--promo .jh__foto{height:42.02vw}
+html body .jh--promo .jh__foto img{position:absolute;right:0;bottom:0;width:auto;height:96%;aspect-ratio:auto;object-fit:contain}
+html body .jh--promo .jh__tit em{font:400 13.4vw/1.12 Anton,Impact,sans-serif;letter-spacing:0;margin-left:-.02em}
+html body .jh--promo .jh__baj{margin-top:.6vw}
+html body .jh--promo.jh:not(.jh--dos):hover .jh__btn{background:#fff;color:#111}
+@media (max-width:767px){
+html body .bn .jh--imp{flex-direction:column}
+html body .jh--imp .jh__txt,html body .jh--imp.jh--dos .jh__txt{order:1;flex:none;padding:18px 6vw 16px;text-align:left}
+html body .jh--imp .jh__eti{justify-content:flex-start;margin-bottom:10px}
+html body .jh--imp .jh__tit,html body .jh--imp.jh--dos .jh__tit{margin:0;font-size:21.4vw}
+html body .jh--imp .jh__man{font-size:10.8vw}
+html body .jh--imp .jh__baj,html body .bn .jh--imp.bn__v .jh__baj{max-width:none;min-height:2.8em;margin-top:10px;font-size:clamp(14px,4vw,20px)}
+html body .jh--imp .jh__foto,html body .jh--imp.jh--dos .jh__foto{order:2;flex:none;width:100%;height:auto;margin-top:auto}
+html body .jh--imp .jh__foto img,html body .bn .jh--imp.bn__v .jh__foto img{aspect-ratio:auto;height:68vw}
+html body .jh--promo .jh__foto{position:relative;height:68vw}
+html body .jh--promo .jh__foto img{height:100%}
+html body .jh--promo .jh__tit em{font-size:19.4vw}
+html body .jh--promo .jh__baj{margin-top:6px}
+html body .jh--julie{background:#e9ecee}
+html body .jh--multi{background:#fbe9e0}
+html body .jh--extra{background:#f3ddd2}
+}
