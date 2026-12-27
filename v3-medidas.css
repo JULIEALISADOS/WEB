@@ -57,3 +57,20 @@ html body .jh--edi.jh.jh.jh .jh__baj,html body .jh--lig.jh.jh.jh .jh__baj{margin
 html body .jh--edi.jh.jh.jh .jh__btn,html body .jh--lig.jh.jh.jh .jh__btn{align-self:flex-start;margin-left:var(--m)}
 html body .jh--edi.jh.jh.jh .jh__abono{margin-left:var(--m);margin-right:var(--m)}
 }
+/* Linea Profesional: video real a la derecha, fondo blanco */
+html body .jh--pro.jh.jh.jh{padding:0;margin:0}
+html body .jh--pro.jh.jh.jh .jh__tit{font-size:8vw}
+html body .jh--pro.jh.jh.jh .jh__baj{max-width:37vw}
+html body .jh--pro.jh.jh.jh .jh__baj>span{display:block}
+html body .jh--pro.jh.jh.jh .jh__man{font-size:4.2vw}
+html body .jh--pro.jh.jh.jh .jh__foto picture,html body .jh--pro.jh.jh.jh .jh__foto img{display:block;width:100%;height:100%;aspect-ratio:auto;object-fit:cover}
+@media (max-width:767px){
+html body .jh--pro.jh.jh.jh .jh__tit{font-size:18.6vw}
+html body .jh--pro.jh.jh.jh .jh__baj{max-width:none}
+html body .jh--pro.jh.jh.jh .jh__man{font-size:10.8vw}
+html body .jh--pro.jh.jh.jh .jh__foto img{height:73.7vw}
+}
+@media (min-width:1025px) and (max-height:680px){
+html body .jh--pro.jh.jh.jh .jh__tit{font-size:7.6vw}
+html body .jh--pro.jh.jh.jh .jh__man{font-size:3.9vw}
+}
