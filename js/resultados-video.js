@@ -10,7 +10,7 @@
     v.setAttribute('muted','');v.setAttribute('playsinline','');v.setAttribute('aria-hidden','true');
     v.src=f.dataset.v+cel+'.mp4';
     b.type='button';b.textContent='\u275A\u275A';b.setAttribute('aria-label','Pausar el video');
-    b.onclick=function(){f._pausa=!f._pausa;if(f._pausa)v.pause();else v.play();
+    b.onclick=function(e){e.preventDefault();e.stopPropagation();f._pausa=!f._pausa;if(f._pausa)v.pause();else v.play();
       b.textContent=f._pausa?'\u25BA':'\u275A\u275A';b.setAttribute('aria-label',f._pausa?'Reproducir el video':'Pausar el video')};
     v.addEventListener('playing',function(){v.style.opacity=1;if(!b.parentNode)f.appendChild(b)});
     f.appendChild(v);f._v=v;
