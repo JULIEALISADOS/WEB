@@ -1,0 +1,68 @@
+/* UNA SOLA MEDIDA PARA LOS BANNERS (borrador 26-dic-2026). Se carga de ultima y manda sobre v3-hero, v3-impacto y v3-editorial.
+   Margen 4,7vw. Rotulo-titulo 16 px, titulo-texto 24, texto-boton 24 (celular 12, 16, 16), desde el borde visible de la letra.
+   Dos titulos: portada 11vw y paginas internas 5vw. Playfair y Lato. Un fucsia: #FF3D9A. Boton siempre negro.
+   Los descuentos en em quitan el aire que cada letra trae dentro de su caja. */
+html body .jh.jh.jh.jh{--g1:16px;--g2:24px;--g3:24px;--m:4.7vw;--t:5vw;--d:.085em}
+html body .jh--imp.jh.jh.jh{--t:11vw;--d:.045em}
+html body .jh.jh--baja.jh.jh{--d:-.1em}
+html body .jh--imp.jh--baja.jh.jh{--d:-.15em}
+html body .jh.jh.jh.jh .jh__txt{left:var(--m);text-align:left}
+html body .jh--dos.jh.jh.jh .jh__txt{padding-left:var(--m)}
+html body .jh.jh.jh.jh .jh__eti{position:static;justify-content:flex-start;margin:0 0 calc(var(--g1) - .33em)}
+html body .jh.jh.jh.jh .jh__tit{position:static;margin:-.13em 0 calc(var(--g2) - var(--d));padding:0;font-size:var(--t);line-height:1;font-weight:500;letter-spacing:-.04em;white-space:nowrap;mix-blend-mode:normal}
+html body .jh.jh.jh.jh .jh__tit em{font:700 1em/1 'Playfair Display',serif;letter-spacing:-.04em;margin:0;padding:0;color:#FF3D9A}
+html body .jh.jh.jh.jh .jh__man{display:block;margin:0;font:inherit;letter-spacing:inherit;color:inherit;-webkit-text-stroke:0}
+html body .jh.jh.jh.jh .jh__bajo{position:static;width:auto}
+html body .jh.jh.jh.jh .jh__baj{margin:-.4em 0 -.34em;max-width:32vw;font-size:clamp(14px,1.32vw,25px);line-height:1.45}
+html body .jh.jh.jh.jh .jh__btn{display:flex;width:max-content;margin:var(--g3) 0 0}
+html body .jh.jh.jh.jh .jh__abono{margin:12px 0 0}
+html body .jh.jh.jh.jh:hover .jh__btn,html body .jh.jh.jh.jh .jh__btn:hover{background:#111;color:#fff}
+html body .jh.jh.jh.jh .jh__btn i{transition:transform .2s}
+html body .jh.jh.jh.jh:hover .jh__btn i{color:#FF3D9A;transform:translateX(5px)}
+/* Portada: primera linea pequena y palabra principal enorme */
+html body .jh--imp.jh.jh.jh .jh__tit{margin-top:0}
+html body .jh--imp.jh.jh.jh .jh__tit em{font-weight:900;line-height:.92}
+html body .jh--imp.jh.jh.jh .jh__man{font-size:.4em;line-height:1;letter-spacing:-.03em;margin-top:-.13em}
+/* La manuscrita queda en una sola palabra: Primero */
+html body .jh--julie.jh.jh.jh .jh__man{font:400 .42em/1 'Oooh Baby',cursive;letter-spacing:0;margin-top:-.1em;-webkit-text-stroke:.036em currentColor}
+html body .jh--ladoder.jh.jh.jh .jh__txt{left:54.5%}
+/* Promocion: fondo blanco, el fucsia solo en la palabra */
+html body .jh--promo.jh.jh.jh{background:#fff}
+html body .jh--promo.jh.jh.jh .jh__man,html body .jh--promo.jh.jh.jh .jh__eti,html body .jh--promo.jh.jh.jh .jh__baj{color:#111}
+html body .jh--promo.jh.jh.jh .jh__eti:before{background:#FF3D9A}
+/* Fichas de producto y servicio con foto recortada */
+html body .jh--edi.jh.jh.jh .jh__txt,html body .jh--lig.jh.jh.jh .jh__txt{inset:auto;top:50%;left:var(--m);transform:translateY(-50%);width:auto;z-index:3}
+html body .jh--der.jh.jh.jh .jh__txt{left:60vw}
+html body .jh--osc.jh.jh.jh .jh__man{color:#fff}
+/* Sobre fondo negro el boton negro no se ve: ahi va blanco */
+html body .jh--osc.jh.jh.jh .jh__btn,html body .jh--osc.jh.jh.jh:hover .jh__btn{background:#fff;color:#111}
+@media (min-width:768px){
+html body section.jh--edi.jh.jh.jh{height:42.02vw}
+html body .jh--edi.jh.jh.jh .jh__foto{width:68vw;right:-5vw;top:auto;bottom:0}
+html body .jh--edi.jh.jh.jh .jh__abono{max-width:27vw}
+html body .jh--edi.jh.jh.jh .jh__baj{max-width:30vw}
+html body .jh--edi.jh.jh.jh .jh__pie{left:var(--m);right:auto;bottom:.7vw}
+}
+@media (min-width:768px) and (max-width:1024px){
+html body .jh--dos.jh.jh.jh .jh__baj,html body .jh--dos.jh.jh.jh .jh__abono{max-width:41vw}
+html body .jh--dos:not(.jh--imp).jh.jh.jh .jh__txt{padding-top:18px;padding-bottom:18px}
+html body section.jh--edi.jh.jh.jh{height:53vw}
+html body .jh--julie.jh.jh.jh .jh__baj{max-width:38vw}
+}
+@media (min-width:1025px) and (max-height:680px){
+html body .jh--imp.jh.jh.jh{--t:9.3vw}
+html body .jh:not(.jh--dos).jh.jh.jh .jh__txt{top:24px;transform:none}
+html body .jh--dos.jh.jh.jh .jh__txt{align-self:flex-start;padding-top:24px}
+}
+@media (max-width:767px){
+html body .jh.jh.jh.jh{--g1:12px;--g2:16px;--g3:16px;--t:clamp(31px,9.8vw,56px)}
+html body .jh--imp.jh.jh.jh{--t:21.4vw}
+html body .jh.jh.jh.jh .jh__txt{display:block;position:static;transform:none;padding:18px var(--m) 16px;width:100%;box-sizing:border-box}
+html body .jh.jh.jh.jh .jh__bajo{display:block}
+html body .jh.jh.jh.jh .jh__baj{max-width:none;min-height:0;text-align:left;font-size:clamp(14px,4vw,20px)}
+html body .jh.jh.jh.jh .jh__abono{max-width:none;text-align:left}
+html body section.jh--edi.jh.jh.jh,html body section.jh--lig.jh.jh.jh{padding:0}
+html body .jh--edi.jh.jh.jh .jh__foto,html body .jh--lig.jh.jh.jh .jh__foto{order:0;margin:0;-webkit-mask-image:none;mask-image:none}
+html body .jh--edi.jh.jh.jh .jh__txt,html body .jh--lig.jh.jh.jh .jh__txt{order:1}
+html body .jh--edi.jh.jh.jh .jh__pie,html body .jh--lig.jh.jh.jh .jh__pie{order:2;margin:0 var(--m) 12px;text-align:left}
+}
