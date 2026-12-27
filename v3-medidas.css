@@ -74,3 +74,29 @@ html body .jh--pro.jh.jh.jh .jh__foto img{height:73.7vw}
 html body .jh--pro.jh.jh.jh .jh__tit{font-size:7.6vw}
 html body .jh--pro.jh.jh.jh .jh__man{font-size:3.9vw}
 }
+/* Linea Profesional: video 4:5 con titulo dentro y sonido opcional */
+html body .jh--humo.jh.jh.jh{padding:0;margin:0}
+html body .jh--humo.jh.jh.jh .jh__foto{--h:min(46vw,max(380px,calc(100vh - 93px)));position:relative;flex:none;height:var(--h);width:calc(var(--h)*.8);margin-right:9vw}
+html body .jh--humo.jh.jh.jh .jh__foto picture,html body .jh--humo.jh.jh.jh .jh__foto img,html body .jh--humo.jh.jh.jh .jh__foto video{position:absolute;inset:0;display:block;width:100%;height:100%;aspect-ratio:auto;object-fit:cover}
+html body .jh--humo.jh.jh.jh .jh__txt{align-self:center;padding-top:0}
+html body .jh--humo.jh.jh.jh .jh__tit{font-size:min(8.6vw,17vh)}
+html body .jh--humo.jh.jh.jh .jh__tit em{display:block}
+html body .jh--humo.jh.jh.jh .jh__baj>span{display:block}
+html body #heroHumo button{position:absolute;bottom:12px;height:44px;min-height:44px;border:0;border-radius:22px;background:rgba(17,17,17,.78);color:#fff;font:700 14px/44px Lato,Arial,sans-serif;cursor:pointer;z-index:2}
+html body #heroHumo .humo__p{right:calc(100% + 14px);width:44px;padding:0}
+html body #heroHumo .humo__s{right:calc(100% + 66px);padding:0 16px;white-space:nowrap;background:#fff;color:#111;box-shadow:inset 0 0 0 1px #111}
+html body .jh--humo.jh.jh.jh .jh__tit{margin-bottom:0}
+html body .jh--humo.jh.jh.jh .jh__baj{margin-top:24px}
+@media (max-width:767px){
+html body .jh--humo.jh.jh.jh .jh__foto{--h:min(125vw,max(340px,calc(100svh - 262px)));order:1;margin:0 auto}
+html body .jh--humo.jh.jh.jh .jh__txt{order:2;align-self:stretch;padding-top:18px}
+html body .jh--humo.jh.jh.jh .jh__baj{margin-top:12px}
+html body .jh--humo.jh.jh.jh .jh__eti{display:none}
+html body .jh--humo.jh.jh.jh .jh__tit{margin-top:0;font-size:10.4vw}
+html body .jh--humo.jh.jh.jh .jh__tit em{display:inline}
+}
+@media (max-width:1024px){
+html body #heroHumo button{bottom:auto;top:46%}
+html body #heroHumo .humo__p{right:12px}
+html body #heroHumo .humo__s{right:64px;background:rgba(17,17,17,.78);color:#fff;box-shadow:none}
+}
