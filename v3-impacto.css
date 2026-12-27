@@ -56,3 +56,5 @@ html body .jh--promo .jh__tit em{font-size:11vw}
 html body .jh--imp .jh__baj,html body .bn .jh--imp.bn__v .jh__baj{margin-top:.7vw;font-size:clamp(14px,1.25vw,20px);line-height:1.35;max-width:31vw}
 html body .jh--imp .jh__btn{margin-top:.9vw;min-height:46px}
 }
+/* Letras que bajan (g, j, p): aire antes del texto */
+html body .jh--multi .jh__tit em,html body .jh--extra .jh__tit em{padding-bottom:.13em}
