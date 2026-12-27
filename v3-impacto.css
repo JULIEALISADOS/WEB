@@ -45,3 +45,14 @@ html body .jh--julie{background:#e9ecee}
 html body .jh--multi{background:#fbe9e0}
 html body .jh--extra{background:#f3ddd2}
 }
+/* Pantallas bajas: el boton se ve sin bajar */
+@media (min-width:1025px) and (max-height:680px){
+html body .jh--imp .jh__txt{top:1.7vw;transform:none}
+html body .jh--imp.jh--dos .jh__txt{align-self:flex-start;padding-top:1.7vw}
+html body .jh--imp .jh__eti{margin-bottom:.5vw}
+html body .jh--imp .jh__tit,html body .jh--imp.jh--dos .jh__tit{font-size:9.3vw}
+html body .jh--imp .jh__man{font-size:3.9vw}
+html body .jh--promo .jh__tit em{font-size:11vw}
+html body .jh--imp .jh__baj,html body .bn .jh--imp.bn__v .jh__baj{margin-top:.7vw;font-size:clamp(14px,1.25vw,20px);line-height:1.35;max-width:31vw}
+html body .jh--imp .jh__btn{margin-top:.9vw;min-height:46px}
+}
