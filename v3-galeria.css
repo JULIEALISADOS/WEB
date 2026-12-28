@@ -110,5 +110,5 @@ html body .lc-vit-b a.lc-b1{display:none}
 .lc-test p{font-size:15px}
 html body .lc-test a{width:100%;padding:14px 6px;box-sizing:border-box}
 }
-html body .product-card-large .lc-top1{position:absolute;left:10px;top:10px;z-index:2;padding:6px 10px;background:#fff;color:#111;border:1px solid #111;font:700 12px/1.2 Lato,sans-serif;letter-spacing:.04em;text-transform:uppercase}
-@media (max-width:767px){html body .product-card-large .lc-top1{left:6px;top:6px;padding:5px 7px;font-size:11px}}
+html body .product-card-large .lc-top1{position:absolute;left:0;top:0;z-index:2;padding:6px 10px;max-width:100%;background:#FF3D9A;color:#111;border:0;font:900 12px/1.2 Lato,sans-serif;letter-spacing:.04em;text-transform:uppercase}
+@media (max-width:767px){html body .product-card-large .lc-top1{padding:4px 7px;font-size:10.5px;letter-spacing:0;white-space:nowrap}}
