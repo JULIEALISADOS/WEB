@@ -130,3 +130,5 @@ html body .quien{display:block}html body .quien__v{float:left;width:128px;margin
 html body .quien__t{display:block}html body .quien__t h2{font-size:26px}html body .quien__f{font-size:16px;margin:0 0 10px;clear:both}html body .quien__t .lead{clear:both}
 html body .dos2{grid-template-columns:1fr 1fr;gap:8px}html body .dos2__c{padding:18px 12px 14px;align-items:flex-start}html body .dos2__x img{display:none}html body .dos2 h3{font-size:17px}html body .dos2 span{font-size:12px;font-weight:400}
 }
+
+@media(max-width:767px){html body main .sec.fx,html body .sec.fx{padding-top:24px;padding-bottom:24px}}
