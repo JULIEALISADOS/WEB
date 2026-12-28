@@ -40,7 +40,7 @@
       b.classList.toggle('bbb-espera', vis.size > 0);
     });
     b.classList.add('bbb-espera');
-    [].forEach.call(document.querySelectorAll('.jh .jh__btn, body > footer, .v3-pie'), function (e) { o.observe(e); });
+    [].forEach.call(document.querySelectorAll('.jh .jh__btn, #tu-largo, body > footer, .v3-pie'), function (e) { o.observe(e); });
     if (!document.querySelector('.jh .jh__btn, body > footer, .v3-pie')) b.classList.remove('bbb-espera');
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();

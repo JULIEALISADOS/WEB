@@ -1,0 +1,49 @@
+/* Precio por largo: la clienta toca o desliza hasta dónde llega su cabello y ve el total de la promo. */
+(function(){
+// PRECIOS: cambiar aquí con cada promoción (vigentes del 1-dic-2026 al 31-ene-2027)
+var S={saludable:{n:'Alisado Saludable',p:[200000,230000,250000,250000],x:40000},classic:{n:'Alisado Classic',p:[160000,160000,180000,180000],x:30000}};
+var N=[['Axila',650,'hasta la axila'],['Mitad de espalda',770,'hasta la mitad de la espalda'],['Cintura',890,'hasta la cintura'],['Más largo',1050,'más abajo de la cintura']];
+var R=document.getElementById('tu-largo');if(!R)return;var q=function(c){return R.querySelector(c)},F=q('.lgx-f'),C=q('canvas'),g=C.getContext('2d'),LN=q('.lgx-l'),
+quieto=matchMedia('(prefers-reduced-motion:reduce)').matches,s='saludable',k=1,ab=0,L=560,meta=560,v=0,val=0,cola=[],toco=false,ve=false,raf=0,ult=0,brillo=-1,vel=0,arr=false,I=new Image();
+var $=function(n){return '$'+Math.round(n).toString().replace(/\B(?=(\d{3})+$)/g,'.')};
+var B=N.map(function(n,i){var e=document.createElement('button');e.type='button';e.className='lgx-n';e.style.top=n[1]/11.7+'%';e.onclick=function(){mano();ir(i);cuenta('largo_elegido')};F.appendChild(e);return e});
+function mano(){toco=true;cola=[]}
+function ir(i,libre){k=i;if(!libre)meta=N[i][1];brillo=0;txt();sigue()}
+function txt(){var c=S[s],n=N[k],mas=k===3||ab;
+R.querySelectorAll('.lgx-t button').forEach(function(e){e.setAttribute('aria-pressed',e.dataset.s===s)});
+B.forEach(function(e,i){e.innerHTML=N[i][0]+'<b>'+(i===3?'+'+$(c.x):$(c.p[i]))+'</b>';e.setAttribute('aria-pressed',i===k)});
+q('.lgx-ab').setAttribute('aria-pressed',!!ab);q('.lgx-q').textContent=c.n+', '+n[2]+(ab?', muy abundante':'');
+if(toco)q('.lgx-sr').textContent=c.n+' '+n[2]+': '+$(total());q('.lgx-su').textContent=mas?$(c.p[k])+' + '+$(c.x)+(k===3?' por el largo':' por la abundancia'):'';
+q('.lgx-b').href='https://wa.me/573043588180?text='+encodeURIComponent('Hola, quiero agendar el '+c.n+' de la promo');
+q('.lgx-o').innerHTML='Cabello muy abundante o más largo que la cintura: '+$(c.x)+' adicionales. Cabello afro o pago con Addi: tarifa regular de salón. <a href="#aviso-legal">Condiciones</a>. Imagen de referencia.'}
+function total(){return S[s].p[k]+(k===3||ab?S[s].x:0)}
+function precio(){q('.lgx-pr').textContent=$(Math.round(val/1000)*1000)}
+function cuenta(e){try{if(typeof gtag==='function')gtag('event',e,{send_to:'G-2BPKBTDBG5',transport_type:'beacon',alisado:S[s].n,largo:N[k][0],abundante:ab?'si':'no'})}catch(x){}}
+function pinta(t){LN.style.transform='translateY('+(L*F.clientWidth/1000)+'px)';var W=C.width,e=W/696;g.imageSmoothingQuality='high';g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,W,C.height);g.setTransform(e,0,0,e,0,0);if(!I.naturalWidth)return;
+var base=Math.max(0,Math.min(1,(L-540)/70)),m1=L-158,h=2/e,Y,y,u,z,w,dx,d;
+function fila(Y,sy,al){if(al<=0||sy<0||sy>=1044)return;y=Y/e;u=Math.max(0,(y-150)/900);z=1+v*(.03+.2*Math.min(1,u*1.7));w=308*z;dx=quieto?0:(Math.sin(t/950-u*2.2)*5+Math.sin(t/430-u*4)*1.2+vel*.5)*u*u*1.5;al=Math.min(1,al);g.globalAlpha=base*al*al*(3-2*al);g.drawImage(I,0,sy,308,h,(350-154*z+dx)*e,Y,w*e,2)}
+g.setTransform(1,0,0,1,0,0);
+for(Y=Math.round(44*e);Y/e<m1+105;Y+=2)fila(Y,Y/e-44,(m1+105-Y/e)/150); // largo base, tamaño real
+for(Y=Math.round((m1-110)*e);Y/e<L+28;Y+=2)fila(Y,860+Y/e-m1,(Y/e-m1+110)/110); // puntas naturales
+g.setTransform(e,0,0,e,0,0);
+g.globalAlpha=1;if(brillo>=0&&!quieto){y=60+brillo*(L+120);d=g.createLinearGradient(0,y-110,0,y+110);d.addColorStop(0,'rgba(255,236,224,0)');d.addColorStop(.5,'rgba(255,236,224,.26)');d.addColorStop(1,'rgba(255,236,224,0)');g.globalCompositeOperation='source-atop';g.fillStyle=d;g.fillRect(100,y-110,500,220);g.globalCompositeOperation='source-over'}
+}
+function paso(t){raf=0;var dt=Math.min(50,t-ult||16);ult=t;var a=L,f=quieto?1:1-Math.pow(.994,dt);L+=(meta-L)*f;if(Math.abs(meta-L)<.3)L=meta;vel+=((L-a)*.6-vel)*.1;v+=(ab-v)*f;var o=total();val+=(o-val)*(quieto?1:1-Math.pow(.988,dt));if(Math.abs(o-val)<2500)val=o;
+if(brillo>=0){brillo+=dt/1300;if(brillo>1)brillo=-1}
+if(cola.length&&t>cola[0][0]){ir(cola.shift()[1])}
+precio();pinta(t);if((ve&&!quieto)||val!==total()||L!==meta)sigue()}
+function sigue(){if(!raf)raf=requestAnimationFrame(paso)}
+function mide(){var d=Math.min(2,devicePixelRatio||1),w=Math.round(F.clientWidth*.696*d);if(w&&C.width!==w){C.width=w;C.height=Math.round(w*1200/696)}sigue()}
+R.querySelectorAll('.lgx-t button').forEach(function(e){e.onclick=function(){mano();s=e.dataset.s;ir(k);cuenta('largo_alisado')}});
+q('.lgx-ab').onclick=function(){mano();ab=ab?0:1;ir(k);cuenta('largo_abundante')};
+addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#tu-largo .lgx-b'))cuenta('largo_agendar')},true);
+var H=q('.lgx-h');H.addEventListener('pointerdown',function(e){mano();arr=true;H.setPointerCapture(e.pointerId);e.preventDefault()});
+H.addEventListener('pointermove',function(e){if(!arr)return;var r=F.getBoundingClientRect();meta=Math.max(600,Math.min(1050,(e.clientY-r.top)*1000/r.width));var i=0;while(i<3&&N[i][1]<meta-14)i++;if(i!==k)ir(i,true);sigue()});
+['pointerup','pointercancel'].forEach(function(n){H.addEventListener(n,function(){if(arr){arr=false;ir(k);cuenta('largo_elegido')}})});
+I.onload=function(){mide()};I.src='largo-precio-cabello-v3.webp';addEventListener('resize',mide);
+var ya=false;function entra(){if(ya)return;ya=true;var t=performance.now();if(quieto){L=meta=N[1][1];ir(1);return}val=S[s].p[0]*.8;cola=[[t+300,0],[t+1900,1],[t+3500,2],[t+5300,1]];sigue()}
+txt();precio();
+if('IntersectionObserver' in window)new IntersectionObserver(function(x){ve=x[0].isIntersecting;if(ve){entra();sigue()}},{threshold:.35}).observe(F);else entra();
+// En celular el botón flotante de WhatsApp se aparta mientras los precios pasan por su esquina (el bloque ya tiene su botón)
+if('IntersectionObserver' in window)new IntersectionObserver(function(x){document.documentElement.classList.toggle('lgx-paso',x[0].isIntersecting)},{rootMargin:'-80% 0px 0px 0px'}).observe(F);
+})();
