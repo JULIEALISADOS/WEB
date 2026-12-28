@@ -9,7 +9,7 @@ recode:{n:'Re-Code',p:[150000,150000],x:20000,N:[['Normal',770,''],['Muy largo',
 var NA=[['Axila',650,'hasta la axila'],['Mitad de espalda',770,'hasta la mitad de la espalda'],['Cintura',890,'hasta la cintura'],['Más largo',1050,'más abajo de la cintura']];
 var pasan=[];
 function monta(R,S,N,s,k0){var M=N.length-1,q=function(c){return R.querySelector(c)},F=q('.lgx-f'),C=q('canvas'),g=C.getContext('2d'),LN=q('.lgx-l'),
-quieto=matchMedia('(prefers-reduced-motion:reduce)').matches,k=k0,ab=0,L=560,meta=560,v=0,val=S[s].p[k0],cola=[],toco=false,ve=false,raf=0,ult=0,fa=-.25,WA=q('.lgx-w'),brillo=-1,vel=0,arr=false,I=new Image();
+quieto=matchMedia('(prefers-reduced-motion:reduce)').matches,k=k0,ab=0,L=M<3?N[k0][1]:560,meta=L,v=0,val=S[s].p[k0],cola=[],toco=false,ve=false,raf=0,ult=0,fa=-.25,WA=q('.lgx-w'),brillo=-1,vel=0,arr=false,I=new Image();
 var $=function(n){return '$'+Math.round(n).toString().replace(/\B(?=(\d{3})+$)/g,'.')};
 var B=N.map(function(n,i){var e=document.createElement('button');e.type='button';e.className='lgx-n';e.style.top=n[1]/11.7+'%';e.onclick=function(){mano();ir(i);cuenta('largo_elegido')};F.appendChild(e);return e});
 var AB=[['Normal',315],['Muy abundante',430]].map(function(n,i){var e=document.createElement('button');e.type='button';e.className='lgx-n';e.style.top=n[1]/11.7+'%';e.onclick=function(){mano();vol(i);cuenta('largo_abundante')};F.appendChild(e);return e}),vm=0,PA=q('.lgx-a'),YA=500;
@@ -61,10 +61,15 @@ I.onload=function(){mide()};I.src='largo-precio-cabello-v3.webp';addEventListene
 if(M===3)q('.lgx-gb').onclick=function(){mano();s='saludable';ir(k);cuenta('largo_ver_saludable')};
 var ya=false;function entra(){if(ya)return;ya=true;if(toco)return;var t=performance.now();if(quieto){L=meta=N[k0][1];ir(k0);return}if(M<3){cola=[[t+300,0],[t+1700,11],[t+3500,10],[t+3900,1],[t+5700,0]];sigue();return}val=S[s].p[0]*.8;cola=[[t+300,0],[t+1900,1],[t+3500,2],[t+5100,11],[t+7000,10],[t+7300,1]];sigue()}
 txt();precio();
-if('IntersectionObserver' in window)new IntersectionObserver(function(x){ve=x[0].isIntersecting;if(ve){entra();sigue()}},{threshold:.35}).observe(F);else entra();
+// Mide la posición: la usan el observador y, de respaldo, el desplazamiento y un reloj corto (una vez el observador no avisó)
+function ojo(){var r=F.getBoundingClientRect(),h=innerHeight,a=Math.min(r.bottom,h)-Math.max(r.top,0),antes=ve;ve=r.height>0&&a>=Math.min(r.height,h)*.35;
+var p=r.height>0&&r.bottom>h*.8&&r.top<h;pasan=pasan.filter(function(z){return z!==R});if(p)pasan.push(R);document.documentElement.classList.toggle('lgx-paso',pasan.length>0);
+if(ve){entra();if(!antes)sigue()}}
+var pend=0;function luego(){if(!pend)pend=setTimeout(function(){pend=0;ojo()},120)}
+addEventListener('scroll',luego,{passive:true});addEventListener('resize',luego);[300,1200,3000].forEach(function(n){setTimeout(ojo,n)});
+if('IntersectionObserver' in window)new IntersectionObserver(ojo,{threshold:[0,.35]}).observe(F);
 addEventListener('click',function(e){if(e.target.closest&&R.contains(e.target)&&e.target.closest('.lgx-b,.tc-b a'))cuenta('largo_agendar')},true);
-// El botón flotante de WhatsApp se aparta mientras los precios pasan por su esquina (el bloque ya tiene su botón)
-if('IntersectionObserver' in window)new IntersectionObserver(function(x){pasan=pasan.filter(function(e){return e!==R});if(x[0].isIntersecting)pasan.push(R);document.documentElement.classList.toggle('lgx-paso',pasan.length>0)},{rootMargin:'-80% 0px 0px 0px'}).observe(F);
+// El botón flotante de WhatsApp se aparta mientras los precios pasan por su esquina: ver ojo()
 }
 var A=document.getElementById('tu-largo');if(A)monta(A,S,NA,'saludable',1);
 document.querySelectorAll('[data-lgx]').forEach(function(e){var z=e.dataset.lgx,o={};if(!T[z])return;o[z]=T[z];monta(e,o,T[z].N,z,0)});
