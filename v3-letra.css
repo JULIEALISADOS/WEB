@@ -44,23 +44,25 @@ html body.letra .jh__real{font-size:13px}
 html body.letra .nota .num{font-size:28px!important}
 html body.letra .opin .estrellas,html body.letra .nota .estrellas,html body.letra .opin__fl{font-size:16px!important}
 @media (max-width:767px){html body.letra .nota .num{font-size:24px!important}}
-/* Portada con clienta real y tarjeta de producto */
+/* Portada con video de clientas reales y tarjeta de producto */
 html body.letra .jh--tj.jh.jh.jh{background:#FAF7F3;align-items:stretch}
-html body.letra .jh--tj.jh.jh.jh .jh__foto{position:relative;flex:0 0 48%;width:48%;height:min(45.7vw,max(430px,calc(100vh - 93px)))}
-html body.letra .jh--tj.jh.jh.jh .jh__foto picture img{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:50% 25%}
-html body.letra .jh--tj.jh.jh.jh .jh__txt{align-self:center;padding-right:2vw}
-html body.letra .jh--tj.jh.jh.jh .jh__tit{font-size:3.7vw}
-html body.letra .jh--tj .tj{position:absolute;right:4.8%;bottom:5%;z-index:2;box-sizing:border-box;width:clamp(132px,31%,230px);padding:12px;background:#fff;color:#111;text-decoration:none;text-align:left;display:block}
-html body.letra .jh--tj .tj img{display:block;position:static;width:100%!important;height:auto!important;aspect-ratio:1.08!important;object-fit:contain!important;background:#F1EEEA;margin:0 0 10px}
-html body.letra .jh--tj .tj__e,html body.letra .jh--tj .tj__p{display:block;font:400 13px/1.4 Lato,Arial,sans-serif;color:#111}
+html body.letra .jh--tj.jh.jh.jh .jh__foto{position:relative;flex:0 0 56%;width:56%;height:auto;aspect-ratio:1156/790;max-height:calc(100vh - 93px);overflow:hidden}
+html body.letra .jh--tj.jh.jh.jh .jh__foto picture img,html body.letra .jh--tj.jh.jh.jh .jh__foto video{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:50% 20%}
+html body.letra .jh--tj.jh.jh.jh .jh__txt{align-self:center;padding-right:1.5vw}
+html body.letra .jh--tj.jh.jh.jh .jh__tit{font-size:3.1vw}
+html body.letra .jh--tj .tj{position:absolute;right:16px;bottom:16px;z-index:3;box-sizing:border-box;display:flex;align-items:center;gap:12px;width:max-content;max-width:290px;padding:8px 16px 8px 8px;background:#fff;color:#111;text-decoration:none;text-align:left}
+html body.letra .jh--tj .tj img{position:static;flex:none;width:72px!important;height:72px!important;aspect-ratio:1!important;object-fit:contain!important;background:#F1EEEA;margin:0}
+html body.letra .jh--tj .tj__c,html body.letra .jh--tj .tj__e,html body.letra .jh--tj .tj__p{display:block}
+html body.letra .jh--tj .tj__e,html body.letra .jh--tj .tj__p{font:400 13px/1.3 Lato,Arial,sans-serif;color:#111}
 html body.letra .jh--tj .tj__p{font-weight:700;font-size:16px}
-html body.letra .jh--tj .tj__n{display:block;font:700 16px/1.2 'Playfair Display',Georgia,serif;margin:4px 0 6px;text-wrap:balance}
+html body.letra .jh--tj .tj__n{display:block;font:700 16px/1.2 'Playfair Display',Georgia,serif;margin:2px 0 3px;text-wrap:balance}
 html body.letra .jh--tj .tj:hover,html body.letra .jh--tj .tj:focus-visible{outline:2px solid #FF3D9A;outline-offset:0}
-@media (max-width:767px){html body.letra .jh--tj.jh.jh.jh .jh__foto{flex:none;width:100%;height:80vw}
+@media (max-width:1024px){html body.letra .jh--tj .tj{right:10px;bottom:10px;gap:8px;max-width:208px;padding:5px 10px 5px 5px}
+html body.letra .jh--tj .tj img{width:52px!important;height:52px!important}
+html body.letra .jh--tj .tj__n{font-size:13px;margin:0 0 1px}html body.letra .jh--tj .tj__p{font-size:13px}html body.letra .jh--tj .tj__e{font-size:12px}}
+@media (max-width:767px){html body.letra .jh--tj.jh.jh.jh .jh__foto{flex:none;width:100%;max-height:none}
 html body.letra .jh--tj.jh.jh.jh .jh__txt{align-self:stretch;padding:24px var(--m) 24px}
-html body.letra .jh--tj.jh.jh.jh .jh__tit{font-size:7.7vw}
-html body.letra .jh--tj .tj{right:10px;bottom:10px;width:124px;padding:7px}
-html body.letra .jh--tj .tj img{aspect-ratio:1.25!important;margin-bottom:6px}
-html body.letra .jh--tj .tj__n{font-size:13px;margin:2px 0 3px}
-html body.letra .jh--tj .tj__p{font-size:13px}}
-@media (min-width:768px) and (max-width:1024px){html body.letra .jh--tj .tj{padding:10px}html body.letra .jh--tj .tj__n{font-size:14px}}
+html body.letra .jh--tj.jh.jh.jh .jh__tit{font-size:7.7vw}}
+@media (max-width:1024px){html body.letra .jh--tj .jh__que{display:none}}
+@media (min-width:768px) and (max-width:1024px){html body.letra .jh--tj .jh__baj br{display:none}html body.letra .jh--tj .jh__baj{text-wrap:balance}}
+@media (max-width:767px){html body.letra .jh--tj .jh__real{padding-left:62px;font-size:13px}html body.letra .jh--tj .tj{right:6px;bottom:8px;max-width:178px;gap:6px;padding:5px 6px 5px 5px}html body.letra .jh--tj .tj img{width:44px!important;height:44px!important}}
