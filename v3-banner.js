@@ -64,11 +64,11 @@
     window.addEventListener('resize', function () { pista.scrollLeft = actual * pista.clientWidth; });
 
     /* automático */
-    function parar() { clearInterval(timer); timer = null; }
+    function parar() { clearTimeout(timer); timer = null; }
     function arrancar() {
       parar();
       if (reducido || pausado || !visible || document.hidden) return;
-      timer = setInterval(function () { ir(actual + 1); }, ms);
+      timer = setTimeout(function () { ir(actual + 1); arrancar(); }, parseInt(slides[actual].getAttribute('data-ms'), 10) || ms);
     }
     function reiniciar() { arrancar(); }
 
