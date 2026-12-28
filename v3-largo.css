@@ -1,4 +1,4 @@
-/* Precio por largo y abundancia de los alisados (PAUTA v4, 27-dic-2026). Solo promociones-condiciones.html */
+/* Simulador de precio por largo y abundancia (PAUTA v5). Solo promociones-condiciones.html */
 .lgx.lgx{background:#FAF7F3;color:#111;margin:32px 0 56px;padding:40px 18px;font:16px/1.5 Lato,sans-serif;text-align:left;scroll-margin-top:90px}
 .lgx *{box-sizing:border-box}
 .lgx .lgx-in{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;max-width:1040px;margin:0 auto}
@@ -26,12 +26,19 @@
 .lgx .lgx-n[aria-pressed=true]{opacity:1;font-weight:700}.lgx .lgx-n[aria-pressed=true] b{font-size:16px}
 .lgx.lgx .lgx-pr{font:700 clamp(38px,11.5vw,48px)/1 "Playfair Display",serif;font-variant-numeric:lining-nums tabular-nums;color:#FF3D9A;letter-spacing:-.02em;margin:6px 0 12px;white-space:nowrap}
 .lgx .lgx-pr small{font-size:.46em;display:inline-block}
+.lgx.lgx .lgx-s{font-size:14px;margin:-4px 0 10px}.lgx.lgx .lgx-s:empty{display:none}
+.lgx.lgx .lgx-v{font-size:14px;border-left:2px solid #FF3D9A;padding-left:12px;margin:0 0 14px;max-width:44ch}
+.lgx .lgx-g{border:1px dashed rgba(17,17,17,.45);background:rgba(255,255,255,.55);padding:16px 18px;margin-top:18px;max-width:460px;animation:lgxg .6s both}
+.lgx .lgx-g[hidden]{display:none}@keyframes lgxg{from{opacity:0;transform:translateY(8px)}}
+.lgx.lgx .lgx-g1{font-size:14px}.lgx.lgx .lgx-g2{font:700 25px/1.15 "Playfair Display",serif;font-variant-numeric:lining-nums;letter-spacing:-.02em;margin:4px 0 10px;color:#111}
+.lgx.lgx .lgx-g ul{margin:0;padding:0;list-style:none}.lgx.lgx .lgx-g li{font-size:14px;line-height:1.4;margin:0 0 6px;padding-left:18px;position:relative;color:#111}.lgx .lgx-g li:before{content:"+";position:absolute;left:0;font-weight:700;color:#FF3D9A}
+.lgx .lgx-gb{min-height:44px;border:0;border-bottom:2px solid #FF3D9A;background:none;font-weight:700;font-size:14px;padding:0;margin-top:2px}
+.lgx .lgx-w{position:absolute;left:35%;top:0;transform:translateX(-50%);font-weight:700;font-size:11px;line-height:1.3;white-space:nowrap;opacity:0}
 .lgx.lgx .lgx-b{display:inline-block;background:#111;color:#fff;text-decoration:none;font-weight:700;font-size:14px;line-height:1.4;letter-spacing:.08em;padding:16px 26px;margin-top:16px}
 .lgx.lgx .lgx-o{font-size:13px;margin-top:16px;max-width:54ch}
 .lgx .lgx-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .lgx button:focus-visible,.lgx a:focus-visible{outline:3px solid #FF3D9A;outline-offset:2px}
-@media(min-width:900px){.lgx .lgx-c{font-size:12px}.lgx.lgx{padding:64px}.lgx .lgx-in{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:56px;row-gap:32px}.lgx .lgx-f{grid-column:2;grid-row:1/3;max-width:520px;align-self:center}.lgx.lgx h2{font-size:50px;margin-bottom:24px}.lgx.lgx .lgx-e{margin-bottom:16px}.lgx.lgx .lgx-pr{font-size:70px}.lgx .lgx-n{font-size:15px}.lgx .lgx-n b{font-size:18px}.lgx .lgx-n[aria-pressed=true] b{font-size:23px}}
-.lgx.lgx .lgx-su{font-size:15px;min-height:23px;margin:-6px 0 8px}
+@media(min-width:900px){.lgx .lgx-c{font-size:12px}.lgx .lgx-w{font-size:14px}.lgx.lgx{padding:64px}.lgx .lgx-in{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:56px;row-gap:32px}.lgx .lgx-f{grid-column:2;grid-row:1/3;max-width:520px;align-self:center}.lgx.lgx h2{font-size:50px;margin-bottom:24px}.lgx.lgx .lgx-e{margin-bottom:16px}.lgx.lgx .lgx-pr{font-size:70px}.lgx .lgx-n{font-size:15px}.lgx .lgx-n b{font-size:18px}.lgx .lgx-n[aria-pressed=true] b{font-size:23px}}
 .lgx-paso .wa-float{opacity:0;visibility:hidden;transition:opacity .2s}
 /* Compacto: va dentro de la columna de promociones, después de los dos alisados (Director 27-dic) */
 .lgx.lgx{margin:0 0 48px;padding:28px 16px 24px}.lgx .lgx-in{gap:16px}
@@ -49,3 +56,6 @@ html body #tu-largo .lgx-h,html body #tu-largo .lgx-a{min-height:0!important;min
 html body #tu-largo .lgx-n{font-size:12px!important;font-weight:400!important;line-height:1.15!important}
 html body #tu-largo .lgx-n[aria-pressed=true]{font-weight:700!important}
 @media(max-width:374px){html body #tu-largo .lgx-n{font-size:11.5px!important}html body #tu-largo .lgx-t button{padding:0 4px!important;font-size:13px}}
+html body #tu-largo .lgx-gb{border:0!important;border-bottom:2px solid #FF3D9A!important;background:none!important;padding:0!important;min-height:44px}
+.lgx.lgx .lgx-s{margin:-6px 0 8px}.lgx.lgx .lgx-v{font-size:13px;margin:0 0 4px}.lgx .lgx-g{padding:12px 14px 6px;margin:12px 0 8px}.lgx.lgx .lgx-g1,.lgx.lgx .lgx-g li{font-size:13px}.lgx.lgx .lgx-g li{margin-bottom:4px}.lgx.lgx .lgx-g2{font-size:20px;margin:2px 0 8px}.lgx .lgx-gb{font-size:13px}.lgx .lgx-w{font-size:11px}
+@media(max-width:340px){html body #tu-largo .lgx-n{font-size:9.5px!important}.lgx .lgx-c{font-size:9px;letter-spacing:.06em}.lgx .lgx-n b,.lgx .lgx-n[aria-pressed=true] b{font-size:13px}}
