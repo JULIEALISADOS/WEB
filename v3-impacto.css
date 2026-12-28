@@ -58,3 +58,17 @@ html body .jh--imp .jh__btn{margin-top:.9vw;min-height:46px}
 }
 /* Letras que bajan (g, j, p): aire antes del texto */
 html body .jh--multi .jh__tit em,html body .jh--extra .jh__tit em{padding-bottom:.13em}
+/* Banners vivos en fichas (28-dic-2026): color de campana completo y letras directas sobre la foto. --f fondo, --w manuscrita, --p palabra, --t textos */
+html body section.jh--viva.jh.jh{background:var(--f)}
+html body .jh--viva.jh.jh .jh__eti,html body .jh--viva.jh.jh .jh__baj{color:var(--t);font-weight:700}
+html body .jh--viva.jh.jh .jh__eti:before{background:var(--t)}
+html body .jh--viva .jh__tit{font-size:11vw}
+html body .jh--viva.jh.jh .jh__tit em{color:var(--p)}
+html body .jh--viva.jh.jh .jh__man{color:var(--w);font-size:4.8vw}
+html body .jh--viva.jh--plana .jh__tit em{margin-top:-.17em}
+html body .jh--viva .jh__baj{max-width:36vw}
+html body .jh--viva.jh.jh .jh__btn{background:#111;color:#fff}
+@media (max-width:767px){html body .jh--viva .jh__tit{font-size:22vw}
+html body .jh--viva.jh.jh .jh__man{font-size:11vw}
+html body .jh--viva .jh__baj{max-width:none;min-height:0}
+html body .jh--viva .jh__foto img{height:auto;aspect-ratio:1170/840}}
