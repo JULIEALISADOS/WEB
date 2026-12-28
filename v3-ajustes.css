@@ -238,36 +238,26 @@ html body .ter-g:has(.vu){align-items:start}
 html body .g20 .rv button,html body figure.rv.vu button{background:rgba(17,17,17,.5)!important;color:#fff!important;border:0!important;border-radius:0!important}
 @media(max-width:520px){html body .promodet>summary{font-size:13px;letter-spacing:.04em;white-space:nowrap}}
 
-/* Tarjetas vivas de alisados: texto directo sobre el color, video al lado (celular) o debajo (PC) */
+/* Tarjetas vivas: letras directas sobre el video, sin telon */
 html body .alvs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:24px 0 40px}
-html body .alv{display:flex;flex-direction:column;background:var(--f);color:var(--t);text-decoration:none;overflow:hidden;text-align:left}
-html body .alv--s{--f:#FF3D9A;--t:#111;--p:#FFF7EF}
-html body .alv--c{--f:#F7C600;--t:#111;--p:#FF3D9A}
-html body .alv--r{--f:#3ED0DA;--t:#111;--p:#FF3D9A}
-html body .alv__t{display:flex;flex-direction:column;align-items:flex-start;padding:24px 24px 24px;flex:1}
+html body .alv{position:relative;display:flex;align-items:flex-end;aspect-ratio:3/4.3;overflow:hidden;background:#1b1616;color:#FFF7EF;text-decoration:none;text-align:left}
+html body .alvs .alv .alv__f,html body .acc4.acc4--v a .rv{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;margin:0;padding:0;background:none}
+html body .alvs .alv .alv__f img,html body .alvs .alv .alv__f video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;max-width:none}
+html body .alv__t{position:relative;z-index:1;display:flex;flex-direction:column;align-items:flex-start;padding:24px;text-shadow:0 1px 14px rgba(0,0,0,.55)}
 html body .alv__e{font:700 13px/1.3 Lato,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
-html body .alv__m{font:400 42px/1 "Oooh Baby",cursive;color:var(--t);-webkit-text-stroke:.9px currentColor}
-html body .alv__p{font:900 84px/.95 "Playfair Display",Georgia,serif;letter-spacing:-.02em;color:var(--p);margin:4px 0 16px -3px}
+html body .alv__m{font:400 42px/1 "Oooh Baby",cursive;-webkit-text-stroke:.9px currentColor}
+html body .alv__p{font:900 84px/.95 "Playfair Display",Georgia,serif;letter-spacing:-.02em;color:#FF3D9A;margin:4px 0 16px -3px}
 html body .alv__v{font:700 26px/1.2 Lato,Arial,sans-serif}
-html body .alv__d{font:400 15px/1.4 Lato,Arial,sans-serif;margin-top:4px}
-html body .alv__b{display:inline-block;white-space:nowrap;background:#111;color:#fff;font:700 13px/1 Lato,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:16px 18px;margin-top:20px}
-html body .alv__b i{font-style:normal;color:#FF3D9A;margin-left:8px}
-html body .alv:hover .alv__b{background:#fff;color:#111}
-html body .alv:focus-visible{outline:3px solid #111;outline-offset:3px}
-html body .alvs .alv .alv__f{position:relative;display:block;width:100%;aspect-ratio:1/1.12;min-height:0;flex:none;overflow:hidden;margin:0}
-html body .alvs .alv .alv__f img,html body .alvs .alv .alv__f video{position:absolute!important;inset:0;width:100%;height:100%;object-fit:cover;max-width:none}
-html body .alv__f video{opacity:0;transition:opacity .3s}
-html body .alvs .alv.alv--c .alv__f img{object-fit:contain;padding:12px 0 24px;box-sizing:border-box;animation:alvf 5s ease-in-out infinite}
-html body .alv .alv__f button{position:absolute;left:10px;bottom:10px;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:rgba(17,17,17,.6);color:#fff;font:700 13px/44px Arial,sans-serif;cursor:pointer;z-index:2}
-@keyframes alvf{50%{transform:translateY(-8px) rotate(1.5deg)}}
-@media (prefers-reduced-motion:reduce){html body .alvs .alv.alv--c .alv__f img{animation:none}}
-@media (max-width:1100px) and (min-width:768px){html body .alv__t{padding:20px 16px}html body .alv__m{font-size:30px}html body .alv__p{font-size:60px}html body .alv__v{font-size:22px}html body .alv__b{padding:15px 12px;font-size:12px;letter-spacing:.04em}}
+html body .alv__d{font:700 15px/1.4 Lato,Arial,sans-serif;margin-top:4px}
+html body .alv__b{display:inline-block;white-space:nowrap;background:#FFF7EF;color:#111;text-shadow:none;font:700 13px/1 Lato,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:16px 18px;margin-top:20px}
+html body .alv__b i{font-style:normal;margin-left:8px}
+html body .alv:hover .alv__b{background:#FF3D9A}
+html body .alv:focus-visible{outline:3px solid #FF3D9A;outline-offset:3px}
+html body .alvs .alv__s{position:absolute;z-index:1;right:7%;top:5%;height:47%;width:auto;max-width:none;transform:rotate(8deg);filter:drop-shadow(3px 0 #fff) drop-shadow(-3px 0 #fff) drop-shadow(0 3px #fff) drop-shadow(0 -3px #fff) drop-shadow(0 6px 12px rgba(0,0,0,.35))}
+html body .alv .alv__f button,html body .acc4.acc4--v a .rv button{left:auto;right:10px;bottom:10px}
+@media (max-width:1100px) and (min-width:768px){html body .alv__t{padding:16px}html body .alv__m{font-size:30px}html body .alv__p{font-size:58px}html body .alv__v{font-size:21px}html body .alv__d{font-size:13px}html body .alv__b{padding:15px 12px;font-size:12px;letter-spacing:.02em}html body .alv{aspect-ratio:3/4.8}}
 @media (max-width:767px){html body .alvs{grid-template-columns:1fr;gap:12px}
-html body .alv{flex-direction:row}
-html body .alv__t{flex:0 0 55%;padding:20px 12px 20px 16px;box-sizing:border-box}
-html body .alvs .alv .alv__f{flex:0 0 45%;width:45%;aspect-ratio:auto;min-height:272px}
-html body .alv__e{font-size:12px;letter-spacing:.08em;margin-bottom:8px}
-html body .alv__m{font-size:32px}html body .alv__p{font-size:54px;margin:4px 0 12px -2px}
-html body .alv__v{font-size:21px}html body .alv__d{font-size:14px}
-html body .alv__b{font-size:12px;letter-spacing:0;padding:16px 12px;margin-top:auto}html body .alv__d{margin-bottom:16px}
-html body .alvs .alv.alv--c .alv__f img{padding:14px 0}}
+html body .alv{aspect-ratio:1/1.08}
+html body .alv__t{padding:20px 16px}
+html body .alv__m{font-size:40px}html body .alv__p{font-size:76px;margin-bottom:12px}
+html body .alvs .alv__s{height:64%;top:6%;right:8%}}
