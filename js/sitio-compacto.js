@@ -28,3 +28,20 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
+
+/* El aviso "Armar mi rutina" se esconde mientras se ve el botón principal de la portada o el pie, para no taparlos. */
+(function () {
+  'use strict';
+  function init() {
+    var b = document.getElementById('bookingBottomBar');
+    if (!b || !('IntersectionObserver' in window)) return;
+    var vis = new Set(), o = new IntersectionObserver(function (l) {
+      l.forEach(function (e) { if (e.isIntersecting) vis.add(e.target); else vis.delete(e.target); });
+      b.classList.toggle('bbb-espera', vis.size > 0);
+    });
+    b.classList.add('bbb-espera');
+    [].forEach.call(document.querySelectorAll('.jh .jh__btn, body > footer, .v3-pie'), function (e) { o.observe(e); });
+    if (!document.querySelector('.jh .jh__btn, body > footer, .v3-pie')) b.classList.remove('bbb-espera');
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();

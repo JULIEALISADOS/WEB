@@ -216,3 +216,6 @@ html body .cab .logo,html body .v3-cab .v3-logo{margin:0!important;padding:0!imp
 @media (min-width:1200px){html body .cab .logo,html body .v3-cab .v3-logo{column-gap:12px}}
 @media (max-width:1199px){html body .cab .logo .firma,html body .v3-cab .v3-logo .v3-firma{margin-top:0!important}}
 html body>footer:not(.v3-pie),html body .v3-pie{padding-left:4.7vw!important;padding-right:4.7vw!important}
+html body .booking-bottom-bar.bbb-espera{visibility:hidden!important;pointer-events:none!important}
+html body>footer h2,html body .v3-pie h2{text-wrap:balance}
+html body>footer .legal,html body .v3-pie .v3-legal{font-size:13px!important;line-height:1.5!important}
