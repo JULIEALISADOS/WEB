@@ -1,4 +1,3 @@
-/* Heros con texto en HTML (24-dic-2026). Marca: negro y blanco, fucsia #FF3D9A solo en la frase destacada y detalles. */
 html body .bn:has(.jh){background:#fff}
 html body .jh{position:relative;display:block;overflow:hidden;background:#fff;color:#111;text-decoration:none}
 html body .jh .jh__foto,html body .jh .jh__foto picture{display:block;width:100%}
@@ -15,23 +14,17 @@ html body .jh .jh__btn i{color:#FF3D9A;font:400 1.7em/1 Arial,sans-serif}
 html body .jh:not(.jh--dos):hover .jh__btn,html body .jh .jh__btn:hover{background:#FF3D9A;color:#111}
 html body .jh:not(.jh--dos):hover .jh__btn i,html body .jh .jh__btn:hover i{color:#111}
 html body .jh:focus-visible,html body .jh .jh__btn:focus-visible{outline:3px solid #FF3D9A;outline-offset:-3px}
-/* Alisados: texto a la izquierda, antes y despues a la derecha */
 html body .jh--dos{display:flex;flex-direction:row-reverse;align-items:center}
 html body .jh--dos .jh__foto{position:relative;flex:0 0 51%;width:51%}
 html body .jh--dos .jh__foto img{aspect-ratio:auto}
 html body .jh--dos .jh__txt{position:static;transform:none;flex:1;padding-left:6vw}
 html body .jh--dos .jh__tit{font-size:4.75vw}
-html body .jh .jh__ad{position:absolute;bottom:4%;left:25%;transform:translateX(-50%);padding:.5em 1em;background:rgba(255,255,255,.93);color:#111;font:700 clamp(11px,.85vw,16px)/1.3 Lato,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
-html body .jh .jh__ad--d{left:75%}
-@media (min-width:768px) and (max-width:1024px){
-html body .jh .jh__foto img{aspect-ratio:1640/870}
+@media (min-width:768px) and (max-width:1024px){html body .jh .jh__foto img{aspect-ratio:1640/870}
 html body .jh--dos .jh__foto img{aspect-ratio:auto}
 html body .jh .jh__txt{left:4%}
 html body .jh--dos .jh__txt{padding-left:4vw}
-html body .jh .jh__tit{font-size:5.1vw}
-}
-@media (max-width:767px){
-html body .jh,html body .jh--dos{display:flex;flex-direction:column;align-items:stretch}
+html body .jh .jh__tit{font-size:5.1vw}}
+@media (max-width:767px){html body .jh,html body .jh--dos{display:flex;flex-direction:column;align-items:stretch}
 html body .jh .jh__foto,html body .jh--dos .jh__foto{flex:none;width:100%}
 html body .jh .jh__foto img,html body .jh--dos .jh__foto img{aspect-ratio:auto;height:68vw;object-position:50% 40%}
 html body .jh .jh__txt,html body .jh--dos .jh__txt{position:static;transform:none;padding:14px 16px 10px;text-align:center}
@@ -40,10 +33,7 @@ html body .jh .jh__eti:before{width:24px}
 html body .jh .jh__tit,html body .jh--dos .jh__tit{margin:8px 0;font-size:clamp(31px,9.8vw,56px)}
 html body .jh .jh__baj{font-size:clamp(14px,3.9vw,20px);line-height:1.4}
 html body .jh .jh__btn{gap:24px;margin-top:12px;padding:0 24px;min-height:46px}
-/* Primera visita: con el aviso de cookies abierto la foto cede altura y el boton queda libre */
-html:has(#julie-consent-banner.is-visible:not(.is-adjusting)) .jh .jh__foto img{height:clamp(110px,calc(100svh - 420px),68vw)}
-}
-/* Terapias: aviso del abono debajo del boton */
+html:has(#julie-consent-banner.is-visible:not(.is-adjusting)) .jh .jh__foto img{height:clamp(110px,calc(100svh - 420px),68vw)}}
 html body section.jh--ter{padding:0;margin:0;min-height:0}
 @media (min-width:768px){html body .jh--ter .jh__tit{font-size:4.3vw}}
 html body .jh .jh__abono{display:block;max-width:34vw;margin:1vw 0 0;color:#333;font:400 clamp(12px,.9vw,15px)/1.45 Lato,Arial,sans-serif}

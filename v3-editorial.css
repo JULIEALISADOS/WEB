@@ -1,4 +1,3 @@
-/* Banner editorial (26-dic-2026): el cabello pasa por delante del titulo. El texto es HTML. */
 html body section.jh--edi{height:43vw;overflow:hidden;background:#fff}
 html body .jh--edi .jh__foto{position:absolute;left:auto;right:-3.6vw;top:.2vw;bottom:auto;width:78.6vw;height:auto;z-index:2;pointer-events:none}
 html body .jh--edi .jh__foto img{aspect-ratio:auto;width:100%;height:auto;max-width:none}
@@ -12,26 +11,20 @@ html body .jh--edi .jh__baj{margin:0;max-width:none}
 html body .jh--edi .jh__btn{margin-top:1vw}
 html body .jh--edi .jh__abono{margin:.7vw 0 0;max-width:none}
 html body .jh--edi .jh__pie{position:absolute;left:auto;right:51vw;bottom:1.3vw;margin:0;z-index:3;color:#767676;font:400 11px/1.4 Lato,Arial,sans-serif}
-@media (min-width:768px) and (max-width:1024px){
-html body section.jh--edi{height:58vw}
+@media (min-width:768px) and (max-width:1024px){html body section.jh--edi{height:58vw}
 html body .jh--edi .jh__foto{width:88vw;right:-10vw;top:2vw}
 html body .jh--edi .jh__bajo{width:44vw;left:4vw}
 html body .jh--edi .jh__eti,html body .jh--edi .jh__tit{left:4vw}
 html body .jh--edi .jh__pie{right:3vw}
-html body .jh--edi .jh__tit em{margin-top:.05em}
-}
-/* Pantallas bajas: el boton se ve sin bajar */
-@media (min-width:1025px) and (max-height:640px){
-html body section.jh--edi{height:37.5vw}
+html body .jh--edi .jh__tit em{margin-top:.05em}}
+@media (min-width:1025px) and (max-height:640px){html body section.jh--edi{height:37.5vw}
 html body .jh--edi .jh__foto{width:69vw;right:-3vw}
 html body .jh--edi .jh__eti{top:1.4vw}
 html body .jh--edi .jh__tit{top:2.8vw;font-size:14.4vw}
 html body .jh--edi .jh__man{font-size:4.9vw}
 html body .jh--edi .jh__bajo{bottom:.8vw;width:21.5vw}
-html body .jh--edi .jh__btn{min-height:44px;margin-top:.7vw}
-}
-@media (max-width:767px){
-html body section.jh--edi{height:auto;display:flex;flex-direction:column;padding:14px 0 14px}
+html body .jh--edi .jh__btn{min-height:44px;margin-top:.7vw}}
+@media (max-width:767px){html body section.jh--edi{height:auto;display:flex;flex-direction:column;padding:14px 0 14px}
 html body .jh--edi .jh__txt,html body .jh--edi .jh__bajo{display:contents}
 html body .jh--edi .jh__eti{order:1;position:static}
 html body .jh--edi .jh__tit{order:2;position:relative;left:0;top:0;margin:6px 0 0;padding-left:4vw;font-size:23.6vw;text-align:left}
@@ -43,10 +36,7 @@ html body .jh--edi .jh__baj{order:5;margin:8px 16px 0;text-align:center}
 html body .jh--edi .jh__btn{order:6;align-self:center;margin-top:12px}
 html body .jh--edi .jh__abono{order:7;margin:10px 16px 0;text-align:center}
 html:has(#julie-consent-banner.is-visible:not(.is-adjusting)) .jh--edi .jh__foto{height:clamp(150px,calc(100svh - 540px),78vw)}
-html:has(#julie-consent-banner.is-visible:not(.is-adjusting)) .jh--edi .jh__foto img{height:auto;object-fit:initial}
-}
-
-/* Hero Ligero de Shampoo Extractos (26-dic-2026): la palabra se funde detras de las puntas del cabello */
+html:has(#julie-consent-banner.is-visible:not(.is-adjusting)) .jh--edi .jh__foto img{height:auto;object-fit:initial}}
 html body section.jh--lig{background:#f1ded1}
 html body .jh--lig .jh__txt{left:6vw;top:0;bottom:0;transform:none}
 html body .jh--lig .jh__eti{position:absolute;left:0;top:3vw;white-space:nowrap}
@@ -56,17 +46,14 @@ html body .jh--lig .jh__man{display:block;color:#111;font:400 5.6vw/.98 'Oooh Ba
 html body .jh--lig .jh__bajo{position:absolute;left:0;bottom:2.4vw;white-space:nowrap}
 html body .jh--lig .jh__btn{margin-top:1.1vw}
 html body .jh--lig .jh__pie{position:absolute;right:1.2vw;bottom:.7vw;color:#6b5a50;font:400 11px/1.4 Lato,Arial,sans-serif}
-@media (min-width:768px) and (max-width:1024px){
-html body .jh--lig .jh__foto img{aspect-ratio:2732/1148}
+@media (min-width:768px) and (max-width:1024px){html body .jh--lig .jh__foto img{aspect-ratio:2732/1148}
 html body .jh--lig .jh__txt{left:4vw}
 html body .jh--lig .jh__eti{top:2vw}
 html body .jh--lig .jh__tit{top:3.8vw;font-size:14vw}
 html body .jh--lig .jh__bajo{bottom:1.6vw}
 html body .jh--lig .jh__baj{font-size:13px;line-height:1.35}
-html body .jh--lig .jh__btn{min-height:44px;margin-top:6px}
-}
-@media (max-width:767px){
-html body section.jh--lig{padding:18px 0 16px}
+html body .jh--lig .jh__btn{min-height:44px;margin-top:6px}}
+@media (max-width:767px){html body section.jh--lig{padding:18px 0 16px}
 html body .jh--lig .jh__txt,html body .jh--lig .jh__bajo{display:contents}
 html body .jh--lig .jh__eti{order:1;position:static}
 html body .jh--lig .jh__tit{order:2;position:relative;top:0;z-index:3;margin:8px 0 0;padding-left:4vw;font-size:37vw;text-align:left}
@@ -76,35 +63,17 @@ html body .jh--lig .jh__foto{order:3;margin-top:4vw;-webkit-mask-image:linear-gr
 html body .jh--lig .jh__foto img{height:auto;aspect-ratio:1170/840}
 html body .jh--lig .jh__pie{order:4;position:static;margin:6px 16px 0;text-align:right}
 html body .jh--lig .jh__baj{order:5;margin:8px 16px 0;text-align:center}
-html body .jh--lig .jh__btn{order:6;align-self:center}
-}
-
-/* Hero Esponja del Multiactivo: mismo estilo, texto a la derecha */
+html body .jh--lig .jh__btn{order:6;align-self:center}}
 html body section.jh--der{background:#fbe6da}
 html body .jh--der .jh__txt{left:56.5vw}
 html body .jh--der .jh__tit{top:6vw;font-size:10.6vw}
 html body .jh--der .jh__tit em{line-height:.95}
 html body .jh--der .jh__man{font-size:5vw;line-height:1.05}
 html body .jh--der .jh__bajo{bottom:7vw}
-/* Hero Humo de la Linea Profesional: mismo estilo sobre negro */
-html body section.jh--osc{background:#080405}
-html body .jh--osc .jh__tit{top:6vw;font-size:8.9vw;mix-blend-mode:normal}
-html body .jh--osc .jh__tit em{line-height:.95}
-html body .jh--osc .jh__man{font-size:5.6vw;line-height:1.05;color:#fff;-webkit-text-stroke-color:#fff}
-html body .jh--osc .jh__eti,html body .jh--osc .jh__baj{color:#fff}
-html body .jh--osc .jh__bajo{bottom:7.4vw}
-html body .jh--osc .jh__btn{background:#fff;color:#111}
-html body .jh--osc .jh__pie{color:#cfc4bf}
-@media (min-width:768px) and (max-width:1024px){
-html body .jh--der .jh__txt{left:56.5vw}
-html body .jh--der .jh__tit,html body .jh--osc .jh__tit{top:4.6vw}
-html body .jh--der .jh__bajo,html body .jh--osc .jh__bajo{bottom:2.6vw}
-}
-@media (max-width:767px){
-html body .jh--der .jh__tit{font-size:23.5vw}
-html body .jh--osc .jh__tit{font-size:21.5vw}
+@media (min-width:768px) and (max-width:1024px){html body .jh--der .jh__txt{left:56.5vw}
+html body .jh--der .jh__tit{top:4.6vw}
+html body .jh--der .jh__bajo{bottom:2.6vw}}
+@media (max-width:767px){html body .jh--der .jh__tit{font-size:23.5vw}
 html body .jh--der .jh__man{font-size:12.4vw}
-html body .jh--osc .jh__man{font-size:13.5vw}
-html body .jh--der .jh__tit em,html body .jh--osc .jh__tit em{line-height:1.02}
-html body .jh--der .jh__foto,html body .jh--osc .jh__foto{margin-top:7vw}
-}
+html body .jh--der .jh__tit em{line-height:1.02}
+html body .jh--der .jh__foto{margin-top:7vw}}

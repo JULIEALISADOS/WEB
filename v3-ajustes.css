@@ -1,106 +1,60 @@
-/* 15-dic-2026: las imagenes con width/height (evita saltos de pagina) no deben fijar la altura; la altura la dan el ancho y la proporcion */
 :where(img){height:auto}
-/* Ajustes V3 comunes a las 26 páginas: tableta, celular y toques con el dedo. */
-/* Pie de página: columnas flexibles (antes 320px+498px fijas = desborde de 229px en tableta) */
-@media (min-width:768px) and (max-width:1100px){
-  .pie .cols,.v3-pie .v3-cols{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 32px}
-}
-@media (max-width:767px){
-  .v3-pie .v3-cols{grid-template-columns:1fr}
-  .v3-pie h2{font-size:24px;line-height:26.4px}
-}
-@media (min-width:1101px){
-  .pie .cols,.v3-pie .v3-cols{grid-template-columns:minmax(220px,320px) minmax(0,498px) minmax(0,1fr)}
-}
+@media (min-width:768px) and (max-width:1100px){.pie .cols,.v3-pie .v3-cols{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 32px}}
+@media (max-width:767px){.v3-pie .v3-cols{grid-template-columns:1fr}
+.v3-pie h2{font-size:24px;line-height:26.4px}}
+@media (min-width:1101px){.pie .cols,.v3-pie .v3-cols{grid-template-columns:minmax(220px,320px) minmax(0,498px) minmax(0,1fr)}}
 .pie .cols>div,.v3-pie .v3-cols>div{min-width:0}
 .pie a,.v3-pie a{overflow-wrap:anywhere}
-/* Zonas táctiles de al menos 44 px en enlaces del pie y del menú móvil */
-@media (pointer:coarse),(max-width:1024px){
-  .pie .cols a[href],.v3-pie .v3-cols a[href]{padding:11px 0}
-  #drawer a{min-height:44px;display:flex;align-items:center}
-}
-/* Tablas anchas (cookies, políticas): se deslizan con el dedo, no rompen la página */
-@media (max-width:767px){
-  main table,.sec table,.contenido table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
-}
-/* UNA sola franja superior: fucsia, letras blancas, en movimiento (orden del Director 21-nov). La franja fija de texto se retira. */
+@media (pointer:coarse),(max-width:1024px){.pie .cols a[href],.v3-pie .v3-cols a[href]{padding:11px 0}
+#drawer a{min-height:44px;display:flex;align-items:center}}
+@media (max-width:767px){main table,.sec table,.contenido table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}}
 .anuncio,.v3-anuncio{display:none!important}
-/* 26-nov: la cinta superior de promociones se borro del codigo; esta regla solo oculta la banda decorativa .marquee. */
 .marquee{display:none!important}
-/* Cierre de "JA Hair System": de párrafo suelto a bloque editorial (mismo texto, mejor presentación) */
 .cierre{max-width:820px;margin:40px auto 0!important;padding:28px 24px!important;border-top:1px solid #111;border-bottom:1px solid #111;text-align:center;font:400 clamp(17px,2vw,21px)/1.6 'Playfair Display',Georgia,serif!important;color:#111}
 .cierre .btn{display:flex!important;width:max-content!important;margin:22px auto 0}
 .cierre b{display:block;margin-bottom:10px;font:700 12px/1.4 Lato,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#111}
 @media (max-width:767px){.cierre{margin-top:28px!important;padding:22px 4px!important}}
-/* Párrafos "lead" seguidos: no se montan uno sobre otro (el -18px solo sirve justo debajo de un título) */
 .lead+.lead,.lead+p,p+.lead{margin-top:14px!important;position:static}
 .sec .lead{line-height:1.65}
-/* 21-nov (Director): "sin formol" ya no va resaltado en amarillo. (El amarillo era marca de revisión; la condición legal del certificado sigue pendiente.) */
 html body .rev,html body mark{background:transparent!important;padding:0!important;color:inherit!important}
-/* Imágenes y videos nunca más anchos que su caja */
 img,video,iframe{max-width:100%}
-/* Botón único de WhatsApp en el encabezado: fucsia, legible, sin partirse en dos líneas */
 .pildora{white-space:nowrap}
-/* 25-nov (Director: "la web en móvil no está optimizada"): en celular
-   1) título de cada sección centrado igual que su texto (antes título a la izquierda y texto centrado)
-   2) tarjetas deslizables (pasos, alisados/terapias, videos) con su propia altura: sin hueco en blanco
-   3) primera foto del carrusel: texto sobre la parte vacía de la imagen */
-/* 27-nov: "Ver producto completo" iba primero en la tarjeta (antes del nombre); va al final, debajo del botón */
 .product-card-large .product-info>a.lc-ver{order:9!important;margin-top:10px}
-@media (max-width:767px){
-  section.sec>h2,section.sec>.wrap>h2,section.sec .kick,section.sec>.lead,section.sec>.wrap>.lead,.vc__titulo,.dividida h2{text-align:center!important;margin-left:auto!important;margin-right:auto!important}
-  .co h2,.co p,.teaser3,.teaser3 h3,.teaser3 p{text-align:center!important}
-  section.sec>a.masinfo,section.sec>.wrap>a.masinfo{display:table!important;margin-left:auto!important;margin-right:auto!important}
-  .pasos,.terap{align-items:flex-start!important}
-  .paso,.ter{min-height:0!important;height:auto!important}
-  .ter{justify-content:flex-start!important;gap:14px}
-  .vc__stage,.vc__track{height:auto!important}
-  .vc__track{align-items:flex-start!important}
-  /* las secciones aparecían con desvanecido de 0,8 s al bajar: en celular dejaba huecos blancos */
-  .fx{opacity:1!important;transform:none!important;transition:none!important}
-}
+@media (max-width:767px){section.sec>h2,section.sec>.wrap>h2,section.sec .kick,section.sec>.lead,section.sec>.wrap>.lead,.dividida h2{text-align:center!important;margin-left:auto!important;margin-right:auto!important}
+.co h2,.co p{text-align:center!important}
+section.sec>a.masinfo,section.sec>.wrap>a.masinfo{display:table!important;margin-left:auto!important;margin-right:auto!important}
+.pasos{align-items:flex-start!important}
+.paso,.ter{min-height:0!important;height:auto!important}
+.ter{justify-content:flex-start!important;gap:14px}
+.vc__stage,.vc__track{height:auto!important}
+.vc__track{align-items:flex-start!important}
+.fx{opacity:1!important;transform:none!important;transition:none!important}}
 @media (prefers-reduced-motion:reduce){.fx{opacity:1!important;transform:none!important;transition:none!important}}
 .bn__cap{display:none}
-@media (max-width:767px){
-  .bn__s{position:relative}
-  .bn__cap{display:block;position:absolute;left:22px;right:22px;bottom:64px;text-align:center;color:#111}
-  .bn__cap small{display:block;font:700 11px/1.4 Lato,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;margin-bottom:10px}
-  .bn__cap strong{display:block;font:400 29px/1.18 'Playfair Display',Georgia,serif;margin-bottom:18px}
-  .bn__cap a{display:inline-block;background:#111;color:#fff;font:700 12px/1 Lato,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:15px 24px;text-decoration:none}
-}
-
-/* 25-nov (Director: "heros sin letras, solo imagen y mucho espacio"): la 1.ª lamina en PC/tableta tambien lleva texto encima */
-@media (min-width:768px){
-  .bn__s{position:relative}
-  .bn__cap{display:block;position:absolute;left:7%;top:50%;transform:translateY(-50%);max-width:44%;text-align:left;color:#111}
-  .bn__cap small{display:block;font:700 clamp(11px,1.1vw,15px)/1.4 Lato,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;margin-bottom:14px}
-  .bn__cap strong{display:block;font:400 clamp(26px,3.9vw,58px)/1.12 'Playfair Display',Georgia,serif;margin-bottom:26px}
-  .bn__cap a{display:inline-block;background:#111;color:#fff;font:700 clamp(11px,1vw,14px)/1 Lato,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:16px 30px;text-decoration:none}
-}
-/* zona de toque de los puntos del banner (sin cambiar su tamano visible) */
+@media (max-width:767px){.bn__s{position:relative}
+.bn__cap{display:block;position:absolute;left:22px;right:22px;bottom:64px;text-align:center;color:#111}
+.bn__cap small{display:block;font:700 11px/1.4 Lato,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;margin-bottom:10px}
+.bn__cap strong{display:block;font:400 29px/1.18 'Playfair Display',Georgia,serif;margin-bottom:18px}
+.bn__cap a{display:inline-block;background:#111;color:#fff;font:700 12px/1 Lato,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:15px 24px;text-decoration:none}}
+@media (min-width:768px){.bn__s{position:relative}
+.bn__cap{display:block;position:absolute;left:7%;top:50%;transform:translateY(-50%);max-width:44%;text-align:left;color:#111}
+.bn__cap small{display:block;font:700 clamp(11px,1.1vw,15px)/1.4 Lato,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;margin-bottom:14px}
+.bn__cap strong{display:block;font:400 clamp(26px,3.9vw,58px)/1.12 'Playfair Display',Georgia,serif;margin-bottom:26px}
+.bn__cap a{display:inline-block;background:#111;color:#fff;font:700 clamp(11px,1vw,14px)/1 Lato,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:16px 30px;text-decoration:none}}
 .bn__dot{position:relative}
 .bn__dot::after{content:"";position:absolute;inset:-12px -4px}
-/* enlaces pequenos en celular: mas alto para el dedo */
-@media (max-width:767px){
-  a.masinfo,a.vsede{display:inline-block;padding:8px 0;min-height:32px;box-sizing:border-box}
-  .pie a{display:inline-block;padding:7px 0;min-height:32px;box-sizing:border-box}
-}
+@media (max-width:767px){a.masinfo,a.vsede{display:inline-block;padding:8px 0;min-height:32px;box-sizing:border-box}
+.pie a{display:inline-block;padding:7px 0;min-height:32px;box-sizing:border-box}}
 @media (min-width:768px) and (max-width:1024px){.bn__s:first-child img{object-position:right center}}
-/* 25-nov: a 1024-1199 px el menu se montaba sobre el logo: se usa el boton de menu hasta 1199 px */
-@media (min-width:1024px) and (max-width:1199px){.cab nav,.cab .der .t,.v3-nav,.v3-der .v3-t{display:none}.cab .burger,.v3-burger{display:block}header.cab{height:83px;padding:0 24px}.v3-cab{height:83px;padding:0 24px}}
-
-/* 25-nov (Director): celular = logo a la izquierda y boton de menu a la derecha; boton flotante de WhatsApp en fucsia de marca */
-@media (max-width:1199px){
-  .cab .logo,.v3-cab .v3-logo{order:1}
-  .cab .burger,.v3-cab .v3-burger{order:3;margin-left:auto}
-}
+@media (min-width:1024px) and (max-width:1199px){.cab nav,.cab .der .t,.v3-nav{display:none}
+.cab .burger,.v3-burger{display:block}
+header.cab{height:83px;padding:0 24px}
+.v3-cab{height:83px;padding:0 24px}}
+@media (max-width:1199px){.cab .logo,.v3-cab .v3-logo{order:1}
+.cab .burger,.v3-cab .v3-burger{order:3;margin-left:auto}}
 .wa-flot3 a,.wa-float a{background:#FF3D9A!important;box-shadow:0 6px 18px -6px rgba(255,61,154,.6)!important}
-/* 25-nov: en celular el banner 9x16 no se recorta (antes max-height:78svh cortaba la cabeza de Julie en pantallas cortas) */
 @media (max-width:767px){.bn__s img{max-height:none!important;object-position:center top}}
-/* 25-nov (Director): palabras clave resaltadas en fucsia, muy leve (solo algunas frases dentro de parrafos) */
 .rs{color:#FF3D9A;font-weight:700}
-
-/* 25-nov (Director: "optimizar productos como K18"): tarjetas compactas, una sola accion de compra */
 .product-card-large h3 img,.product-card-large h3 .firma,.product-card-large h3 .v3-firma{display:none!important}
 .product-card-large .product-info{display:flex;flex-direction:column}
 .product-card-large .product-info>.ext-tag{order:1}
@@ -119,149 +73,109 @@ img,video,iframe{max-width:100%}
 .qty-selector-container{border:0!important;padding:0!important;background:none!important}
 .product-card-large .product-info>h3{min-height:76px!important}
 .product-card-large .product-info>.cat-chips{min-height:46px!important;margin-top:6px!important}
-
-@media (max-width:767px){
-  .product-card-large .product-image-container{height:auto!important;aspect-ratio:1/1}
-  .product-card-large .product-image-container img{width:100%;height:100%}
-  .lc-filter-bar{flex-wrap:nowrap!important;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:4px}
-  .lc-filter-bar::-webkit-scrollbar{display:none}
-  .lc-filter-btn{flex:0 0 auto;white-space:nowrap}
-  .product-card-large .product-info>h3{min-height:0!important}
-  .product-card-large .product-info>.ext-motto{min-height:0!important}
-  .product-card-large .product-info>.cat-chips{min-height:0!important}
-}
+@media (max-width:767px){.product-card-large .product-image-container{height:auto!important;aspect-ratio:1/1}
+.product-card-large .product-image-container img{width:100%;height:100%}
+.lc-filter-bar{flex-wrap:nowrap!important;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:4px}
+.lc-filter-bar::-webkit-scrollbar{display:none}
+.lc-filter-btn{flex:0 0 auto;white-space:nowrap}
+.product-card-large .product-info>h3{min-height:0!important}
+.product-card-large .product-info>.ext-motto{min-height:0!important}
+.product-card-large .product-info>.cat-chips{min-height:0!important}}
 .product-card-large{display:flex;flex-direction:column}
 .product-card-large .product-info{flex:1 1 auto}
 .product-card-large .product-info>.product-price{margin-top:auto!important}
-
-/* 25-nov (Director): en celular/tableta el encabezado lleva JULIE ALISADOS en negro y la firma By Julie Valencia debajo (como la web anterior) */
 .wm{display:none}
-@media (max-width:1199px){
-  .logo,.v3-logo{display:grid!important;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:10px;row-gap:0;align-items:center}
-  .logo .sello,.v3-logo .v3-sello{grid-row:1/3;grid-column:1}
-  .logo .wm,.v3-logo .wm{display:block;grid-column:2;grid-row:1;align-self:end;font:500 14px/1.2 'Playfair Display',Georgia,serif;letter-spacing:.16em;color:#111;white-space:nowrap}
-  .logo .firma,.v3-logo .v3-firma{grid-column:2;grid-row:2;align-self:start;width:104px!important;height:auto!important;margin-top:1px}
-}
+@media (max-width:1199px){.logo,.v3-logo{display:grid!important;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:10px;row-gap:0;align-items:center}
+.logo .sello,.v3-logo .v3-sello{grid-row:1/3;grid-column:1}
+.logo .wm,.v3-logo .wm{display:block;grid-column:2;grid-row:1;align-self:end;font:500 14px/1.2 'Playfair Display',Georgia,serif;letter-spacing:.16em;color:#111;white-space:nowrap}
+.logo .firma,.v3-logo .v3-firma{grid-column:2;grid-row:2;align-self:start;width:104px!important;height:auto!important;margin-top:1px}}
 @media (max-width:360px){.logo .wm,.v3-logo .wm{font-size:12px;letter-spacing:.12em}}
-
-/* 25-nov (Director): en celular/tableta el encabezado se encoge al bajar por la pagina */
-@media (max-width:1199px){
-  header.cab,.v3-cab{transition:height .25s ease,box-shadow .25s ease}
-  .cab .sello,.v3-cab .v3-sello,.cab .firma,.v3-cab .v3-firma,.cab .wm,.v3-cab .wm{transition:width .25s ease,font-size .25s ease}
-  html.cab-compacta header.cab,html.cab-compacta .v3-cab{height:58px!important;box-shadow:0 2px 10px rgba(0,0,0,.08)}
-  html.cab-compacta .cab .sello,html.cab-compacta .v3-cab .v3-sello{width:40px!important;height:auto!important}
-  html.cab-compacta .cab .wm,html.cab-compacta .v3-cab .wm{font-size:12px}
-  html.cab-compacta .cab .firma,html.cab-compacta .v3-cab .v3-firma{width:80px!important}
-}
+@media (max-width:1199px){header.cab,.v3-cab{transition:height .25s ease,box-shadow .25s ease}
+.cab .sello,.v3-cab .v3-sello,.cab .firma,.v3-cab .v3-firma,.cab .wm,.v3-cab .wm{transition:width .25s ease,font-size .25s ease}
+html.cab-compacta header.cab,html.cab-compacta .v3-cab{height:58px!important;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+html.cab-compacta .cab .sello,html.cab-compacta .v3-cab .v3-sello{width:40px!important;height:auto!important}
+html.cab-compacta .cab .wm,html.cab-compacta .v3-cab .wm{font-size:12px}
+html.cab-compacta .cab .firma,html.cab-compacta .v3-cab .v3-firma{width:80px!important}}
 @media (prefers-reduced-motion:reduce){header.cab,.v3-cab,.cab .sello,.v3-cab .v3-sello{transition:none!important}}
-
-/* 25-nov (Director: "acortar el inicio sin perder informacion"): en celular los bloques apilados pasan a filas deslizables y lo largo se pliega. Ningun texto se borra. */
 .plg-btn{display:none}
-@media (max-width:767px){
-  #cuidado .duo3,#porque .lista2,#test .testgrid,#sedes .sedes2{display:flex!important;grid-template-columns:none!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:10px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
-  #cuidado .duo3::-webkit-scrollbar,#porque .lista2::-webkit-scrollbar,#test .testgrid::-webkit-scrollbar,#sedes .sedes2::-webkit-scrollbar,#comunidad .sellos3::-webkit-scrollbar{display:none}
-  #cuidado .duo3>*,#porque .lista2>*,#test .testgrid>*,#sedes .sedes2>*{flex:0 0 84%;scroll-snap-align:start;min-width:0}
-  #comunidad .sellos3{display:flex!important;grid-template-columns:none!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding-bottom:10px;scrollbar-width:none}
-  #comunidad .sellos3>*{flex:0 0 46%;scroll-snap-align:start}
-  .plg-btn{display:flex;width:100%;align-items:center;justify-content:space-between;background:none;border:0;border-bottom:1px solid rgba(127,127,127,.35);padding:14px 2px;font:700 13px/1.2 Lato,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:inherit;cursor:pointer;text-align:left}
-  .plg-btn i{font-style:normal;font-size:20px;line-height:1;transition:transform .2s}
-  .plg.abierto>.plg-btn i{transform:rotate(45deg)}
-  .plg:not(.abierto)>.plg-cuerpo{display:none}
-  .plg-titulo-orig{display:none!important}
-  .plg-jahs{margin:18px 0 6px}
-}
-/* 25-nov (Director: "en movil el hero debe quedar ajustado a la pantalla y la barra de titulo mas pequena") */
-@media (max-width:767px){
-  header.cab,.v3-cab{height:58px!important}
-  .cab .sello,.v3-cab .v3-sello{width:40px!important;height:auto!important}
-  .logo .wm,.v3-logo .wm{font-size:12px;letter-spacing:.13em}
-  .logo .firma,.v3-logo .v3-firma{width:82px!important}
-  html.cab-compacta header.cab,html.cab-compacta .v3-cab{height:48px!important}
-  html.cab-compacta .cab .sello,html.cab-compacta .v3-cab .v3-sello{width:34px!important}
-  html.cab-compacta .cab .wm,html.cab-compacta .v3-cab .wm{font-size:11px}
-  html.cab-compacta .cab .firma,html.cab-compacta .v3-cab .v3-firma{width:70px!important}
-  /* hero: nunca mas alto que lo que queda de pantalla bajo el encabezado; se recorta lo vacio de abajo, no la cabeza */
-  .bn__s img{max-height:calc(100svh - 58px)!important;min-height:480px;object-fit:cover;object-position:center top}
-}
-/* 25-nov (Director: "la barra de titulo esta desordenada" en PC ~1280 px): el menu nunca parte palabras en dos lineas */
-@media (min-width:1200px){
-  .cab nav,.v3-nav{position:static!important;transform:none!important;margin:0 auto;flex-wrap:nowrap}
-  .cab nav a,.v3-nav a{white-space:nowrap}
-  .cab .der,.v3-der{flex-shrink:0}
-  .cab .logo,.v3-logo{flex-shrink:0}
-}
-@media (min-width:1200px) and (max-width:1439px){
-  .cab nav,.v3-nav{gap:16px!important}
-  .cab nav a,.v3-nav a{font-size:13px!important;line-height:15px!important}
-  header.cab,.v3-cab{padding:0 32px!important}
-  .cab .pildora,.v3-cab .v3-pildora{padding:10px 13px!important;font-size:13px}
-}
-/* 25-nov auditoria: en tableta/PC pequeno (768-1199 px) la seccion "Alisado a tu medida" se salia 13 px a la derecha (video de ancho fijo 659 px) */
-@media (min-width:768px) and (max-width:1199px){
-  .dividida{grid-template-columns:minmax(0,55%) minmax(0,1fr)!important}
-  .dividida video{width:100%!important;height:auto!important;aspect-ratio:16/9}
-  .dividida .t{padding-left:32px!important;min-width:0}
-  .dividida h2{font-size:34px!important;line-height:1.15!important;margin-bottom:28px!important}
-}
-/* 25-nov (Director: "aplicalo a todo el sitio"): en celular los bloques de tarjetas apiladas pasan a filas deslizables (la siguiente tarjeta asoma a la derecha). Ningun texto se borra. */
-@media (max-width:767px){
-  .sedes3,div.svc,.why,.duo,.quizcards,.redes{display:flex!important;flex-wrap:nowrap!important;grid-template-columns:none!important;flex-direction:row!important;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;gap:12px!important;padding-bottom:12px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
-  .sedes3::-webkit-scrollbar,div.svc::-webkit-scrollbar,.why::-webkit-scrollbar,.duo::-webkit-scrollbar,.quizcards::-webkit-scrollbar,.redes::-webkit-scrollbar{display:none}
-  .sedes3>*,div.svc>*,.why>*,.duo>*,.quizcards>*{flex:0 0 84%!important;max-width:84%;min-width:0;scroll-snap-align:start;margin:0!important}
-  .redes>*{flex:0 0 72%!important;max-width:72%;min-width:0;scroll-snap-align:start;margin:0!important}
-  .v3-pie .v3-cols{gap:0!important}
-}@media (max-width:767px){
-  html body #porque-elegirnos .why{display:flex!important}
-  html body #porque-elegirnos .why>div{flex:0 0 84%!important;max-width:84%;scroll-snap-align:start}
-}/* 25-nov (todo el sitio, celular): catalogos y listas mas cortos sin quitar texto */
-@media (max-width:767px){
-  /* Julie Tips: una tarjeta por fila, con la foto completa arriba (26-nov: la fila foto+texto recortaba las fotos) */
-  .articles-grid{grid-template-columns:1fr!important;gap:18px!important}
-  /* Alisados: las 4 tarjetas de servicio en 2 columnas */
-  .pickgrid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:12px!important}
-  .pickgrid .pickimg,.pickgrid .pickimg img{height:auto!important;aspect-ratio:1/1;object-fit:cover;width:100%}
-  /* Linea Profesional: productos en 2 columnas, igual que Linea de Cuidado */
-  .pro-grid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:12px!important}
-  /* Terapias: cuadros vacios "Video en camino" no ocupan pantalla en celular */
-  .video-container:not(:has(video,iframe,img)){display:none!important}
-}/* 25-nov auditoria: circulo blanco decorativo (resto de V2) en "Por que elegirnos" de las sedes; V3 no lleva burbujas */
-#porque-elegirnos::before{display:none!important}@media (max-width:767px){
-  .pro-grid .pro-media{padding:14px!important}
-  .pro-grid .pro-media img{width:100%!important;height:auto!important;max-width:130px;margin:0 auto;display:block}
-  .pro-grid .pro-body{padding:14px 12px 14px!important}
-  .pro-grid .pro-body h3{font-size:16px!important;line-height:1.25!important}
-  .pro-grid .pro-meta{display:flex!important;flex-wrap:wrap!important;align-items:center;gap:6px!important}
-  .pro-grid .stock-badge{white-space:nowrap;padding:3px 8px!important;font-size:10px!important}
-  .pro-grid .pro-body>p{font-size:13.5px!important;line-height:1.45!important}
-  .pro-grid .btn-details-trigger{width:100%;padding:12px 8px!important;font-size:11px!important}
-  .pro-grid>.pro-card:first-child{grid-column:1/-1}
-}@media (max-width:767px){.pro-grid .pro-tag{position:relative!important;z-index:2;display:inline-block;margin-bottom:8px}.pro-grid .pro-media{display:flex!important;flex-direction:column;align-items:flex-start}}/* 25-nov sedes con plantilla del inicio: botones del bloque local */
+@media (max-width:767px){#test .testgrid,#sedes .sedes2{display:flex!important;grid-template-columns:none!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:10px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+#test .testgrid::-webkit-scrollbar,#sedes .sedes2::-webkit-scrollbar{display:none}
+#test .testgrid>*,#sedes .sedes2>*{flex:0 0 84%;scroll-snap-align:start;min-width:0}
+.plg-btn{display:flex;width:100%;align-items:center;justify-content:space-between;background:none;border:0;border-bottom:1px solid rgba(127,127,127,.35);padding:14px 2px;font:700 13px/1.2 Lato,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:inherit;cursor:pointer;text-align:left}
+.plg-btn i{font-style:normal;font-size:20px;line-height:1;transition:transform .2s}
+.plg.abierto>.plg-btn i{transform:rotate(45deg)}
+.plg:not(.abierto)>.plg-cuerpo{display:none}
+.plg-titulo-orig{display:none!important}
+.plg-jahs{margin:18px 0 6px}}
+@media (max-width:767px){header.cab,.v3-cab{height:58px!important}
+.cab .sello,.v3-cab .v3-sello{width:40px!important;height:auto!important}
+.logo .wm,.v3-logo .wm{font-size:12px;letter-spacing:.13em}
+.logo .firma,.v3-logo .v3-firma{width:82px!important}
+html.cab-compacta header.cab,html.cab-compacta .v3-cab{height:48px!important}
+html.cab-compacta .cab .sello,html.cab-compacta .v3-cab .v3-sello{width:34px!important}
+html.cab-compacta .cab .wm,html.cab-compacta .v3-cab .wm{font-size:11px}
+html.cab-compacta .cab .firma,html.cab-compacta .v3-cab .v3-firma{width:70px!important}
+.bn__s img{max-height:calc(100svh - 58px)!important;min-height:480px;object-fit:cover;object-position:center top}}
+@media (min-width:1200px){.cab nav,.v3-nav{position:static!important;transform:none!important;margin:0 auto;flex-wrap:nowrap}
+.cab nav a,.v3-nav a{white-space:nowrap}
+.cab .der,.v3-der{flex-shrink:0}
+.cab .logo,.v3-logo{flex-shrink:0}}
+@media (min-width:1200px) and (max-width:1439px){.cab nav,.v3-nav{gap:16px!important}
+.cab nav a,.v3-nav a{font-size:13px!important;line-height:15px!important}
+header.cab,.v3-cab{padding:0 32px!important}
+.cab .pildora,.v3-cab .v3-pildora{padding:10px 13px!important;font-size:13px}}
+@media (min-width:768px) and (max-width:1199px){.dividida{grid-template-columns:minmax(0,55%) minmax(0,1fr)!important}
+.dividida video{width:100%!important;height:auto!important;aspect-ratio:16/9}
+.dividida .t{padding-left:32px!important;min-width:0}
+.dividida h2{font-size:34px!important;line-height:1.15!important;margin-bottom:28px!important}}
+@media (max-width:767px){div.svc,.why,.redes{display:flex!important;flex-wrap:nowrap!important;grid-template-columns:none!important;flex-direction:row!important;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;gap:12px!important;padding-bottom:12px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+div.svc::-webkit-scrollbar,.why::-webkit-scrollbar,.redes::-webkit-scrollbar{display:none}
+div.svc>*,.why>*{flex:0 0 84%!important;max-width:84%;min-width:0;scroll-snap-align:start;margin:0!important}
+.redes>*{flex:0 0 72%!important;max-width:72%;min-width:0;scroll-snap-align:start;margin:0!important}
+.v3-pie .v3-cols{gap:0!important}}
+@media (max-width:767px){html body #porque-elegirnos .why{display:flex!important}
+html body #porque-elegirnos .why>div{flex:0 0 84%!important;max-width:84%;scroll-snap-align:start}}
+@media (max-width:767px){.articles-grid{grid-template-columns:1fr!important;gap:18px!important}
+.pickgrid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:12px!important}
+.pickgrid .pickimg,.pickgrid .pickimg img{height:auto!important;aspect-ratio:1/1;object-fit:cover;width:100%}
+.pro-grid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:12px!important}}
+#porque-elegirnos::before{display:none!important}
+@media (max-width:767px){.pro-grid .pro-media{padding:14px!important}
+.pro-grid .pro-media img{width:100%!important;height:auto!important;max-width:130px;margin:0 auto;display:block}
+.pro-grid .pro-body{padding:14px 12px 14px!important}
+.pro-grid .pro-body h3{font-size:16px!important;line-height:1.25!important}
+.pro-grid .pro-meta{display:flex!important;flex-wrap:wrap!important;align-items:center;gap:6px!important}
+.pro-grid .stock-badge{white-space:nowrap;padding:3px 8px!important;font-size:10px!important}
+.pro-grid .pro-body>p{font-size:13.5px!important;line-height:1.45!important}
+.pro-grid .btn-details-trigger{width:100%;padding:12px 8px!important;font-size:11px!important}
+.pro-grid>.pro-card:first-child{grid-column:1/-1}}
+@media (max-width:767px){.pro-grid .pro-tag{position:relative!important;z-index:2;display:inline-block;margin-bottom:8px}
+.pro-grid .pro-media{display:flex!important;flex-direction:column;align-items:flex-start}}
 .sede-local-acc{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
-/* 26-nov (Director): firma "By Julie Valencia" pegada a JULIE ALISADOS; la barra se esconde al bajar y vuelve al subir solo con JULIE ALISADOS */
-@media (max-width:1199px){
-  .logo .firma,.v3-logo .v3-firma{margin-top:-8px!important}
-  header.cab,.v3-cab{transition:transform .28s ease,height .25s ease,box-shadow .25s ease!important;will-change:transform}
-  html.cab-oculta header.cab,html.cab-oculta .v3-cab{transform:translateY(-110%)}
-  html.cab-compacta .cab .firma,html.cab-compacta .v3-cab .v3-firma{display:none!important}
-  html.cab-compacta .logo .wm,html.cab-compacta .v3-logo .wm{grid-row:1/3!important;align-self:center!important;font-size:13px!important}
-}
+@media (max-width:1199px){.logo .firma,.v3-logo .v3-firma{margin-top:-8px!important}
+header.cab,.v3-cab{transition:transform .28s ease,height .25s ease,box-shadow .25s ease!important;will-change:transform}
+html.cab-oculta header.cab,html.cab-oculta .v3-cab{transform:translateY(-110%)}
+html.cab-compacta .cab .firma,html.cab-compacta .v3-cab .v3-firma{display:none!important}
+html.cab-compacta .logo .wm,html.cab-compacta .v3-logo .wm{grid-row:1/3!important;align-self:center!important;font-size:13px!important}}
 @media (prefers-reduced-motion:reduce){header.cab,.v3-cab{transition:none!important}}
-/* 26-nov: en las paginas con .v3-logo la firma se montaba sobre "JULIE ALISADOS" (el margen negativo es solo para .logo) */
 @media (max-width:1199px){.v3-logo .v3-firma{margin-top:0!important}}
-/* 26-nov (Director): Julie Tips ordenado: fotos completas, titulos sin subrayado y filtros sin barra gris */
 html body main :is(.article-card,.featured-card,.related-card,.popular-list) a:not(#_){text-decoration:none!important}
 .featured-card .featured-image img,.article-card .card-img-wrap img,.article-hero-media img{object-fit:contain!important;background:#F7F7F7}
-@media (max-width:1100px){.featured-card .featured-image{height:min(60vw,360px);min-height:0!important}.featured-card .featured-image img{position:absolute;inset:0}}
-.category-tags-scroll{scrollbar-width:none!important}.category-tags-scroll::-webkit-scrollbar{display:none}
+@media (max-width:1100px){.featured-card .featured-image{height:min(60vw,360px);min-height:0!important}
+.featured-card .featured-image img{position:absolute;inset:0}}
+.category-tags-scroll{scrollbar-width:none!important}
+.category-tags-scroll::-webkit-scrollbar{display:none}
 @media (max-width:1199px){.categories-filter-section{padding-left:18px!important;padding-right:18px!important}}
-/* 26-nov (Director): 3 logos de redes fijos en una fila en celular, sin deslizar */
-@media (max-width:767px){.redes{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;overflow:visible!important;scroll-snap-type:none!important;gap:6px!important;padding-bottom:0!important}.redes>*{flex:none!important;max-width:none!important}.redes .red{font-size:12px;line-height:16px}.redes .red small{display:none}.redes .red svg{width:48px;height:48px}}
-/* 26-nov: enlaces del pie plegable, uno por linea */
+@media (max-width:767px){.redes{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;overflow:visible!important;scroll-snap-type:none!important;gap:6px!important;padding-bottom:0!important}
+.redes>*{flex:none!important;max-width:none!important}
+.redes .red{font-size:12px;line-height:16px}
+.redes .red small{display:none}
+.redes .red svg{width:48px;height:48px}}
 .pie .plg-cuerpo>a,.v3-pie .plg-cuerpo>a{display:block!important}
-/* 26-nov (Director): tambien en PC el logo dice JULIE ALISADOS con la firma By Julie Valencia debajo */
-@media (min-width:1200px){.logo,.v3-logo{display:grid!important;grid-template-columns:auto auto;grid-template-rows:auto auto;column-gap:12px;row-gap:0;align-items:center}.logo .sello,.v3-logo .v3-sello{grid-row:1/3;grid-column:1}.logo .wm,.v3-logo .wm{display:block;grid-column:2;grid-row:1;align-self:end;font:500 15px/1.2 'Playfair Display',Georgia,serif;letter-spacing:.16em;color:#111;white-space:nowrap}.logo .firma,.v3-logo .v3-firma{grid-column:2;grid-row:2;align-self:start;width:112px!important;height:auto!important;margin-top:-2px}}
-
-/* 26-nov Julie Tips: fichas de producto y cajas de cita dentro de los articulos */
+@media (min-width:1200px){.logo,.v3-logo{display:grid!important;grid-template-columns:auto auto;grid-template-rows:auto auto;column-gap:12px;row-gap:0;align-items:center}
+.logo .sello,.v3-logo .v3-sello{grid-row:1/3;grid-column:1}
+.logo .wm,.v3-logo .wm{display:block;grid-column:2;grid-row:1;align-self:end;font:500 15px/1.2 'Playfair Display',Georgia,serif;letter-spacing:.16em;color:#111;white-space:nowrap}
+.logo .firma,.v3-logo .v3-firma{grid-column:2;grid-row:2;align-self:start;width:112px!important;height:auto!important;margin-top:-2px}}
 html body .jt-prod{display:grid;grid-template-columns:200px minmax(0,1fr);gap:22px;align-items:center;border:1px solid #E5E8E8;border-radius:12px;padding:16px;margin:18px 0;background:#fff}
 html body .jt-prod a.jt-foto{display:block;background:#F7F7F7!important;border:0!important;border-radius:8px!important;padding:0!important;overflow:hidden;box-shadow:none!important;min-height:0}
 html body .jt-prod .jt-foto img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;margin:0;border:0;box-shadow:none}
@@ -272,41 +186,27 @@ html body .jt-prod p.jt-uso{font-size:14px;color:#555}
 html body a.btn.jt-btn{display:inline-block;margin-top:4px;padding:12px 18px;background:#111!important;color:#fff!important;border:1px solid #111!important;border-radius:2px!important;font:700 11.5px/1.2 Lato,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none!important}
 html body .jt-cita{background:#F7F7F7;border-radius:12px;padding:22px;margin:26px 0;text-align:center}
 html body .jt-cita p.jt-nom{font:700 21px/1.3 'Playfair Display',Georgia,serif;color:#111}
-@media (max-width:600px){html body .jt-prod{grid-template-columns:1fr;gap:12px;text-align:center}html body .jt-prod a.jt-foto{width:70%;margin:0 auto}html body a.btn.jt-btn{display:block}}
-
-/* 26-nov: JA Hair System sin texto montado sobre las tarjetas; estrellas de Google siempre en fucsia */
+@media (max-width:600px){html body .jt-prod{grid-template-columns:1fr;gap:12px;text-align:center}
+html body .jt-prod a.jt-foto{width:70%;margin:0 auto}
+html body a.btn.jt-btn{display:block}}
 #ja-hair-system .pasos{margin-bottom:28px!important}
 .estrellas,.op-stars,.op-top-head b,.op-mini b,[class*="star"],[class*="estrella"]{color:#FF3D9A!important}
 .pp-dol span{color:#FF3D9A;font-weight:700}
-
-/* 26-nov (Director, aprobado): esquinas rectas estilo K18 en tarjetas, cajas, botones y fotos.
-   Quedan redondos solo: flechas y puntos de carruseles, botón flotante de WhatsApp, etiquetas de color, logos y casillas. */
 html body *:not(input):not(textarea):not(select):not(svg):not(svg *):not(.bn__nav):not(.bn__dot):not(.pc__flecha):not(.vc__fl):not(.vc__btn):not(.opin__fl):not(.lch-nav):not(.lch-dots button):not(.wa-flot3):not(.wa-flot3 *):not(.wa-float):not(.wa-float *):not(.cat-chips i):not(.nx__ch i):not(.nx__p i):not(.co__l li):not(.cart-bar-close):not(.vbrand img):not(.bk):not([class*="logo"]):not([class*="logo"] *):not([class*="switch"]):not([class*="switch"] *):not([class*="toggle"]):not([class*="toggle"] *):not([class*="dot"]):not([class*="chip"]):not([class*="avatar"]){border-radius:0!important}
-
-/* Director 30-nov-2026: sin barra inferior "Promociones / Agenda por WhatsApp" en celular y tableta; solo el boton redondo de WhatsApp abajo a la derecha (estilo K18), en todo el sitio */
-@media (max-width:1199px){
-.mbar{display:none!important}
+@media (max-width:1199px){.mbar{display:none!important}
 body{padding-bottom:0!important}
 .wa-float{display:flex!important;bottom:18px!important;right:16px!important}
 .wa-float>span{display:none!important}
-.cart-mini-pill{left:16px!important;right:auto!important;transform:none!important}
-}
+.cart-mini-pill{left:16px!important;right:auto!important;transform:none!important}}
 @media (max-width:768px){.cart-floating-bar.active{bottom:16px!important}}
 body:has(.cart-floating-bar.active:not(.minimized)) .wa-float,body:has(.cart-floating-bar.active:not(.minimized)) .wa-flot3{display:none!important}
-
-/* Director 10-dic-2026 (manual 3 §4.21): el fucsia #FF3D9A tambien en paginas legales, promociones, preguntas y terapias; un solo rosado y sin verde en "EN STOCK".
-   El texto legal sigue en #141414 para que se lea bien: el fucsia va en la etiqueta, la raya de los subtitulos y el subrayado de los enlaces. */
-main.doc>h1:first-of-type::before,.doc-hero h1::before{content:"\2726  cuentas claras";display:block;font:700 11px/1.4 Lato,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#FF3D9A;margin:0 0 10px}
+main.doc>h1:first-of-type::before{content:"\2726  cuentas claras";display:block;font:700 11px/1.4 Lato,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#FF3D9A;margin:0 0 10px}
 main.doc h2{border-left:3px solid #FF3D9A;padding-left:12px}
 main.doc p a,main.doc li a,main.doc td a{color:#141414;text-decoration:underline;text-decoration-color:#FF3D9A;text-decoration-thickness:2px;text-underline-offset:3px}
 main.doc hr{border:0;border-top:1px solid #E5E8E8}
-.sv-hero .spark{color:#FF3D9A!important}
-.services-list .feature-box h3{border-left:3px solid #FF3D9A;padding-left:10px}
 .product-card-large:not(.pp-card) p.lc-dol{color:#141414!important}
 .stock-badge{background:#FFFFFF!important;color:#141414!important;border-color:#141414!important}
-/* 24-dic: botones con clase sedelocal (heredaban 80 px de la seccion del mismo nombre) y botones de las franjas negras (quedaban negro sobre negro) */
 html body a.btn.sedelocal,html body a.btn-pro-wa.sedelocal{display:inline-flex!important;align-items:center;justify-content:center;width:auto!important;padding:15px 28px!important;font:700 12px/1.3 Lato,Arial,sans-serif!important;letter-spacing:.12em!important;text-transform:uppercase!important}
 html body .cta-band a.btn-gold,html body .pro-cta-band a.btn-pro-wa{background:#fff!important;color:#111!important;border:1px solid #fff!important;font:700 12px/1.3 Lato,Arial,sans-serif!important;letter-spacing:.12em!important;text-transform:uppercase!important}
 html body .cta-band a.btn-gold:hover,html body .pro-cta-band a.btn-pro-wa:hover{background:#111!important;color:#fff!important}
-/* "Combina bien con": si solo hay dos productos, van uno al lado del otro */
 .pro-grid:has(>.pro-card:nth-child(2):last-child)>.pro-card:first-child{grid-column:auto!important}

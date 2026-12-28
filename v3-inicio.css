@@ -1,50 +1,27 @@
-/* Distribucion de Inicio (BORRADOR 24-dic-2026): una pregunta de la clienta por bloque, sin repetir */
 .acc4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:1180px;margin:26px auto 0}
 html body .acc4 a{display:flex;flex-direction:column;gap:4px;padding:16px 18px;border:1px solid #111;background:#fff;color:#111;text-decoration:none;text-align:left}
 .acc4 b{font:700 20px/1.2 'Playfair Display',serif}
 .acc4 span{font:400 14px/1.4 Lato,Arial,sans-serif;color:#333}
 html body .acc4 a:hover,html body .acc4 a:focus-visible{background:#FAF7F3;outline:2px solid #FF3D9A;outline-offset:-2px}
-/* complex y sello colombiano: compactos y en marfil */
 html body #cuidado .cx{background:#FAF7F3;padding:32px 24px;margin:24px 0 0}
-html body #cuidado .cx .cx__l a{background:#fff;border:1px solid #111;border-radius:0}
 html body #cuidado .co{margin:16px 0 0;padding:26px 24px 22px}
 html body #cuidado .co h2{font-size:28px;margin-bottom:8px}
 html body #cuidado .co .co__p{margin-bottom:0;font-size:15px}
 html body #cuidado .co .co__flag{width:64px;height:auto;margin-bottom:8px}
 html body #cuidado>.masinfo{margin:14px auto 0}
-/* resultados y opiniones se leen como un solo bloque de confianza */
 html body #resultados{padding-bottom:0}
-@media (max-width:767px){
-.acc4{grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+@media (max-width:767px){.acc4{grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
 html body .acc4 a{padding:12px}
 .acc4 b{font-size:17px}
 .acc4 span{font-size:13px}
 html body #cuidado .cx{padding:20px 16px 24px}
-html body #cuidado .cx .cx__img{width:62%}
-html body #cuidado .cx .cx__l{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scroll-snap-type:x proximity;margin:0 -16px 16px;padding:2px 16px;scrollbar-width:none}
-html body #cuidado .cx .cx__l::-webkit-scrollbar{display:none}
-html body #cuidado .cx .cx__l li{flex:none;scroll-snap-align:start}
-html body #cuidado .co h2{font-size:23px}
-}
-@media (max-width:900px){
-html body #cuidado .cx .cx__in{grid-template-columns:minmax(0,1fr)}
-html body #cuidado .cx .cx__t{min-width:0}
-}
-@media (min-width:1100px){
-html body #resultados .antes{justify-content:center}
-html body #porque .lista2{row-gap:20px}
-html body #porque .lista2 .paso{min-height:0;height:auto}
-}
-/* accesos con foto (las mismas fotos y textos que estaban mas abajo) y dos enlaces por terapia */
+html body #cuidado .co h2{font-size:23px}}
+@media (min-width:1100px){html body #resultados .antes{justify-content:center}}
 html body .acc4 a{padding:0 0 14px;overflow:hidden}
 html body .acc4 a img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin:0 0 8px}
 .acc4 b,.acc4 span{padding:0 16px}
-html body .ter .ter__l{font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#111;text-decoration:none;padding:8px 0;display:block}
-html body .ter .ter__l:hover{color:#111;text-decoration:underline;text-decoration-color:#FF3D9A;text-underline-offset:4px}
 html body .ter{gap:8px}
-html body .ter .ter__w{font-weight:400}
 @media (max-width:767px){.acc4 b,.acc4 span{padding:0 12px}}
-/* Inicio como portal: cada bloque muestra lo principal y lleva a su pagina */
 html body .sec .h2c{font-size:clamp(24px,2.6vw,34px)}
 html body #opiniones{padding-top:28px}
 .ter4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:1180px;margin:22px auto 0}
@@ -53,7 +30,8 @@ html body .ter4 h3{font:700 20px/1.2 'Playfair Display',serif;margin:0}
 html body .ter4 p{font-size:15px;line-height:1.45;margin:0;flex:1}
 .ter4 span,.dos2 span{font:700 13px/1.4 Lato,Arial,sans-serif;letter-spacing:.04em}
 html body .ter4 a:hover,html body .ter4 a:focus-visible,html body .dos2__c:hover,html body .dos2__c:focus-visible{outline:2px solid #FF3D9A;outline-offset:-2px}
-.nota1{font-size:15px;margin:14px 0 0}.nota1 a{text-decoration:underline;color:inherit}
+.nota1{font-size:15px;margin:14px 0 0}
+.nota1 a{text-decoration:underline;color:inherit}
 .dos2{display:grid;grid-template-columns:1.5fr 1fr;gap:12px;margin:24px 0 0}
 html body .dos2__c{display:flex;align-items:center;gap:20px;padding:20px 24px;background:#FAF7F3;color:#111;text-decoration:none;position:relative}
 .dos2__x img{width:42%;height:auto;flex:none}
@@ -61,60 +39,63 @@ html body .dos2 h3{font:700 24px/1.2 'Playfair Display',serif;margin:0 0 8px}
 .dos2__co p{font:700 12px/1.2 Lato,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;margin:0 0 8px}
 .dos2__co::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,#FCD116 0 50%,#003893 50% 75%,#CE1126 75%)}
 .par2{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
-@media (max-width:1000px){.ter4{grid-template-columns:1fr 1fr}.dos2{grid-template-columns:1fr}}
-@media (max-width:767px){
-.ter4{gap:10px}
+@media (max-width:1000px){.ter4{grid-template-columns:1fr 1fr}
+.dos2{grid-template-columns:1fr}}
+@media (max-width:767px){.ter4{gap:10px}
 html body .ter4 a{padding:14px 12px}
 html body .ter4 h3{font-size:17px}
 html body .ter4 p{font-size:14px}
 html body .dos2__c{padding:18px 14px;gap:12px}
-html body .dos2 h3{font-size:19px}
-}
-/* resultados reales en video: 3 en fila en PC y tableta, se pasan con el dedo en celular */
+html body .dos2 h3{font-size:19px}}
 html body .antes--v{gap:20px;max-width:1140px;margin:0 auto 24px;scroll-snap-type:x mandatory}
 html body .rv{position:relative;flex:1 1 0;min-width:0;margin:0;aspect-ratio:5/8;overflow:hidden;background:#F3F1EE}
 html body .antes .rv img,html body .rv video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 html body .rv video{opacity:0;transition:opacity .3s}
 html body .rv button{position:absolute;left:10px;bottom:10px;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:rgba(17,17,17,.6);color:#fff;font:700 13px/44px Arial,sans-serif;cursor:pointer;z-index:2}
-@media(max-width:767px){html body #resultados .antes--v{justify-content:flex-start;gap:12px}html body .rv{flex:0 0 78%;scroll-snap-align:center}}
-/* 26-dic: fotos en terapias, Julie y comunidad */
+@media(max-width:767px){html body #resultados .antes--v{justify-content:flex-start;gap:12px}
+html body .rv{flex:0 0 78%;scroll-snap-align:center}}
 html body .ter4 a:has(img){padding:0 0 18px;overflow:hidden}
 html body .ter4 a img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;margin:0 0 8px}
 .ter4 a:has(img) h3,.ter4 a:has(img) p,.ter4 a:has(img) span{padding:0 16px}
 .quien{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:56px;align-items:center;max-width:1080px;margin:0 auto}
-.quien figure{margin:0}.quien img{display:block;width:100%;height:auto}
-.quien figcaption{font:400 14px/1.4 Lato,Arial,sans-serif;padding-top:10px;color:#333}.quien figcaption b{display:block;font:700 20px/1.2 'Playfair Display',serif;color:#111}
+.quien figure{margin:0}
+.quien img{display:block;width:100%;height:auto}
+.quien figcaption{font:400 14px/1.4 Lato,Arial,sans-serif;padding-top:10px;color:#333}
+.quien figcaption b{display:block;font:700 20px/1.2 'Playfair Display',serif;color:#111}
 html body section .quien__t>.kick{text-align:left!important;justify-content:flex-start!important;margin-left:0!important}
 html body .quien__t>*{text-align:left;margin-left:0;margin-right:0;justify-content:flex-start}
 html body .quien__f{font:400 19px/1.5 Lato,Arial,sans-serif;margin-top:14px;margin-bottom:12px}
 .com3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:900px;margin:22px auto 14px}
-.com3 figure{margin:0}.com3 img{display:block;width:100%;height:auto}
+.com3 figure{margin:0}
+.com3 img{display:block;width:100%;height:auto}
 html body .com3__t{font-size:16px;margin:0 auto 24px}
-@media(max-width:767px){.quien{grid-template-columns:1fr;gap:22px}.com3{gap:6px}.ter4 a:has(img) h3,.ter4 a:has(img) p,.ter4 a:has(img) span{padding:0 12px}}
-/* 26-dic (b): banner con video, accesos sin marco y dudas antes de agendar */
+@media(max-width:767px){.quien{grid-template-columns:1fr;gap:22px}
+.com3{gap:6px}
+.ter4 a:has(img) h3,.ter4 a:has(img) p,.ter4 a:has(img) span{padding:0 12px}}
 html body .acc4 a{border:0;background:#FAF7F3}
 html body .bn .bn__v .jh__foto img{aspect-ratio:1.2137;object-fit:cover}
 html body .bn .bn__v .jh__foto picture{display:block}
 html body .bn .bn__v .jh__baj{max-width:38vw}
 @media(min-width:768px) and (max-width:1024px){html body .bn .bn__v .jh__foto img{aspect-ratio:.9614}}
-@media(max-width:767px){html body .bn .bn__v .jh__foto img{aspect-ratio:auto}html body .bn .bn__v .jh__baj{max-width:none}}
+@media(max-width:767px){html body .bn .bn__v .jh__foto img{aspect-ratio:auto}
+html body .bn .bn__v .jh__baj{max-width:none}}
 .antesde{max-width:1080px;margin:38px auto 0}
 html body .antesde h3{font:700 26px/1.2 'Playfair Display',serif;text-align:center;margin:0 0 18px}
 .antesde__g{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-bottom:24px}
 html body .antesde__g p{margin:0;padding-top:14px;border-top:1px solid #111;font:400 15px/1.5 Lato,Arial,sans-serif;text-align:left}
-.antesde__g b{display:block;font-size:16px;margin-bottom:4px}.antesde__g a{text-decoration:underline}
+.antesde__g b{display:block;font-size:16px;margin-bottom:4px}
+.antesde__g a{text-decoration:underline}
 @media(max-width:900px){.antesde__g{grid-template-columns:1fr 1fr;gap:18px 14px}}
 @media(min-width:768px) and (max-width:1024px){html body .bn .bn__v .jh__baj>span{display:inline}}
-html body .antesde__m{text-align:center;margin:0 0 20px;font:700 16px/1.5 Lato,Arial,sans-serif}.antesde__m a{text-decoration:underline}
+html body .antesde__m{text-align:center;margin:0 0 20px;font:700 16px/1.5 Lato,Arial,sans-serif}
+.antesde__m a{text-decoration:underline}
 html body .nuestro{list-style:none;max-width:1180px;margin:34px auto 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
 html body .nuestro li{margin:0;padding:14px 0 0;border-top:1px solid #111;font:400 15px/1.5 Lato,Arial,sans-serif;text-align:left}
-.nuestro b{display:block;font:700 19px/1.25 'Playfair Display',serif;margin-bottom:4px}.nuestro a{text-decoration:underline;white-space:nowrap}
+.nuestro b{display:block;font:700 19px/1.25 'Playfair Display',serif;margin-bottom:4px}
+.nuestro a{text-decoration:underline;white-space:nowrap}
 @media(max-width:900px){html body .nuestro{grid-template-columns:1fr 1fr;gap:20px 14px}}
-/* Tres accesos: lo profesional pasa al pie (26-dic-2026) */
 @media (min-width:768px){.acc4{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:767px){html body .acc4 a:last-child:nth-child(odd){grid-column:1/-1}}
-
-/* 26-dic (c): videos de clientas distintas en accesos, metodo y comunidad */
 html body .rv>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 html body .acc4 a .rv{display:block;flex:none;width:100%;aspect-ratio:16/9;margin:0 0 8px;padding:0}
 html body .acc4 a .rv img{margin:0;height:100%;aspect-ratio:auto}
