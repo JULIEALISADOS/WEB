@@ -144,7 +144,7 @@ html body .sec .t2{line-height:1;margin-bottom:24px!important}
 html body .t2 .t2__m{display:block;font:400 .92em/1 "Oooh Baby",cursive;letter-spacing:0;-webkit-text-stroke:.024em currentColor;margin-bottom:.1em}
 html body .t2 .t2__p{display:block;font-weight:900;font-size:1.3em;line-height:1;letter-spacing:-.02em}
 html body .t2 .t2__p--f{color:#FF3D9A}
-html body .acc4.acc4--v a.acc4__p{justify-content:flex-start;padding:20px 0 0}html body .acc4.acc4--v a.acc4__p>b,html body .acc4.acc4--v a.acc4__p>span:not(.rv){color:#111;text-shadow:none}
+html body .acc4.acc4--v a.acc4__p{justify-content:flex-start;padding:20px 0 0}
 @media (max-width:1100px) and (min-width:768px){html body .acc4.acc4--v a>b{font-size:42px}html body .acc4.acc4--v a>b i{font-size:27px}html body .acc4.acc4--v a>span:not(.rv){font-size:13px;padding-right:58px}}
 @media (max-width:767px){html body .acc4.acc4--v{grid-template-columns:1fr}
 html body .acc4.acc4--v a{aspect-ratio:16/11;padding-bottom:16px}html body .acc4.acc4--v a>b{font-size:54px}html body .acc4.acc4--v a>b,html body .acc4.acc4--v a>span:not(.rv){padding-left:16px}}
