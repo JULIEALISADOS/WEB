@@ -1,0 +1,46 @@
+/* Letra, distancias, alineación y logo: Manual de Marca 12.5c (aprobada 27-dic-2026).
+   Solo actúa en páginas con <body class="letra">. */
+body.letra{--mg:4.7vw;--t-nota:13px;--t-txt:16px;--t-ent:18px;--t-tar:22px;--t-sec:40px;--e-rot:16px;--e-tit:24px;--e-btn:24px;--e-tar:40px;--e-par:16px;--e-sec:96px}
+@media (max-width:767px){body.letra{--t-ent:17px;--t-tar:20px;--t-sec:30px;--e-rot:12px;--e-tit:16px;--e-btn:16px;--e-tar:24px;--e-sec:56px}}
+/* Encabezado: el logo arranca donde arrancan los textos */
+html body.letra .v3-cab{padding-left:var(--mg)!important}
+html body.letra .v3-cab .v3-logo{margin-left:0!important;padding-left:0!important}
+/* Secciones: mismo margen a los lados y misma distancia entre ellas */
+html body.letra section:not(.jh):not(.cta-band){box-sizing:border-box;width:100%!important;max-width:none!important;margin:0!important;padding:var(--e-sec) var(--mg) 0!important}
+html body.letra section#opiniones{padding-bottom:var(--e-sec)!important}
+html body.letra section.jh{margin:0!important;padding-top:0!important;padding-bottom:0!important}
+html body.letra .v3-pie{padding-left:var(--mg)!important;padding-right:var(--mg)!important}
+html body.letra .v3-pie h2{font-size:var(--t-sec)!important;line-height:1.05!important;letter-spacing:-.025em;text-wrap:balance;margin-bottom:var(--e-tit)!important}
+/* Títulos de sección */
+html body.letra section:not(.jh) h2{font:700 var(--t-sec)/1.05 'Playfair Display',Georgia,serif!important;letter-spacing:-.025em!important;text-align:center!important;text-wrap:balance;margin:0 auto var(--e-tit)!important;padding:0!important;max-width:22em}
+html body.letra section:not(.jh) h2:has(+.cx-g),html body.letra section:not(.jh) h2:has(+ul){margin-bottom:var(--e-tar)!important}
+html body.letra section:not(.jh) h2+.cx-g,html body.letra section:not(.jh) h2+ul{margin-top:0!important}
+html body.letra .cx-k,html body.letra .ter-b{font:700 var(--t-nota)/1.5 Lato,Arial,sans-serif!important;letter-spacing:.12em;text-transform:uppercase;text-align:center!important;margin:0 0 var(--e-rot)!important;padding:0!important}
+html body.letra .ter-b a{font:inherit!important;letter-spacing:inherit}
+/* Frase bajo el título */
+html body.letra .cv-l,html body.letra .pq__e,html body.letra #opiniones .lead{font:400 var(--t-ent)/1.5 Lato,Arial,sans-serif!important;text-align:center!important;text-wrap:balance;max-width:34em!important;margin:0 auto var(--e-tar)!important;padding:0!important}
+/* Tarjetas */
+html body.letra section h3,html body.letra section h3 a{font:700 var(--t-tar)/1.2 'Playfair Display',Georgia,serif!important;letter-spacing:-.01em;text-align:left!important;text-wrap:balance}
+html body.letra section h3{margin-top:0!important;margin-bottom:12px!important}
+html body.letra .cv-c h3,html body.letra .pq__c h3{margin-top:16px!important}
+html body.letra .cx-c p,html body.letra .cv-c p,html body.letra .pq__c p,html body.letra .pp-li li,html body.letra .opin blockquote{font-size:var(--t-txt)!important;line-height:1.55!important;text-align:left!important}
+html body.letra .cx-c p{margin:0 0 var(--e-par)!important}
+html body.letra .cx-c p:last-child{margin-bottom:0!important}
+html body.letra .cx-c .ter-p{font-size:var(--t-ent)!important}
+html body.letra .pq__c .pq__m,html body.letra .pp-li small,html body.letra .cv-n,html body.letra .opin blockquote b,html body.letra .nota,html body.letra .jh__abono,html body.letra .jh__abono a{font-size:var(--t-nota)!important;line-height:1.5!important}
+html body.letra .pq__c .pq__m{margin:8px 0 16px!important}
+html body.letra .cv-n{text-align:center!important;margin:var(--e-tit) auto 0!important;max-width:34em!important;text-wrap:balance}
+html body.letra .pq__v{font-size:var(--t-txt)!important;margin:var(--e-tit) 0 0!important}
+html body.letra .cta-band .btn-gold{margin-top:0!important;font-size:var(--t-nota)!important}
+/* Título principal: primera línea cursiva, segunda gruesa y 25 % más grande */
+html body.letra .jh.jh.jh.jh .jh__tit{font-weight:400;font-style:italic;letter-spacing:-.02em;line-height:1}
+html body.letra .jh.jh.jh.jh .jh__tit em{display:block;font-weight:900;font-style:normal;font-size:1.25em;line-height:1;letter-spacing:-.02em}
+html body.letra .jh.jh.jh.jh .jh__eti{font-size:var(--t-nota)}
+html body.letra .jh.jh.jh.jh .jh__baj{font-size:var(--t-ent)}
+@media (min-width:768px) and (max-width:1024px){html body.letra .jh--dos.jh.jh.jh{align-items:stretch}
+html body.letra .jh--dos.jh.jh.jh .jh__txt{padding-top:40px!important;padding-bottom:40px!important}
+html body.letra .jh--dos.jh.jh.jh .jh__foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}}
+html body.letra .jh__real{font-size:13px}
+html body.letra .nota .num{font-size:28px!important}
+html body.letra .opin .estrellas,html body.letra .nota .estrellas,html body.letra .opin__fl{font-size:16px!important}
+@media (max-width:767px){html body.letra .nota .num{font-size:24px!important}}
