@@ -70,3 +70,8 @@ html body .lgx-m .lgx-n[aria-pressed=true]{font-weight:700!important}
 html body .doc2 .lgx-m .lgx-v{margin:6px 0 0}html body .doc2 .lgx-m .lgx-s{margin:-4px 0 6px}html body .doc2 .lgx-m .lgx-pr{margin:4px 0 10px}
 html body .lgx-m .lgx-n{font-size:11px!important}.lgx-m .lgx-c{font-size:9.5px;letter-spacing:.08em}.lgx.lgx-m .lgx-n b,.lgx.lgx-m .lgx-n[aria-pressed=true] b{font-size:13px}
 @media(min-width:700px){.lgx.lgx-m{grid-template-columns:minmax(0,1fr) 250px;column-gap:28px;align-items:center;padding:22px 24px}.lgx.lgx-m .lgx-pr{font-size:42px}}
+/* Alisados: 4 largos en la misma caja pequeña */
+html body .lgx-m4{scroll-margin-top:110px}
+.lgx.lgx-m4 .lgx-f{max-width:290px}
+html body .lgx-m .lgx-gb{border:0!important;border-bottom:2px solid #FF3D9A!important;background:none!important;padding:0!important;min-height:44px}
+@media(min-width:700px){.lgx.lgx-m4{grid-template-columns:minmax(0,1fr) 290px}}
