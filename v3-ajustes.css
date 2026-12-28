@@ -219,3 +219,4 @@ html body>footer:not(.v3-pie),html body .v3-pie{padding-left:4.7vw!important;pad
 html body .booking-bottom-bar.bbb-espera{visibility:hidden!important;pointer-events:none!important}
 html body>footer h2,html body .v3-pie h2{text-wrap:balance}
 html body>footer .legal,html body .v3-pie .v3-legal{font-size:13px!important;line-height:1.5!important}
+@media (max-width:1199px){html body>footer .legal,html body .v3-pie .v3-legal{padding-bottom:88px!important}}
