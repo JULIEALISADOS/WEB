@@ -86,3 +86,29 @@ body:has(.cart-floating-bar.active:not(.minimized)) .wa-float{display:none!impor
 .lc-cta-band{padding:52px 0!important}
 .trustsec{padding-bottom:52px!important}
 }
+/* Vitrina de productos: video, titulo y test en la ultima casilla */
+.lc-vit-g{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:center}
+.lc-vit .rv{order:2;position:relative;margin:0;aspect-ratio:16/9;overflow:hidden;background:#eee}
+.lc-vit .rv img,.lc-vit .rv video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.lc-vit .rv video{opacity:0;transition:opacity .4s}
+.lc-vit .rv button{position:absolute;left:auto;right:8px;top:8px;width:44px;height:44px;padding:0;border:0;background:rgba(0,0,0,.5);color:#fff;font-size:13px;cursor:pointer}
+.lc-vit-b{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+html body .lc-vit-b a,html body .lc-test a{display:inline-block;padding:15px 24px;background:#111;color:#fff;border:1px solid #111;font:700 13px/1.2 Lato,sans-serif;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;text-align:center}
+html body .lc-vit-b a.lc-b2{background:#fff;color:#111}
+.lc-test{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:16px;padding:28px 24px;background:#f7f7f7;color:#111;text-align:left}
+.lc-test b{font:400 28px/1.2 'Playfair Display',Georgia,serif}
+.lc-test p{margin:0;font-size:16px;line-height:1.5}
+@media (max-width:767px){
+.lc-vit{padding-top:0!important}
+.lc-vit .lc-vit-g{grid-template-columns:minmax(0,1fr);gap:12px;padding:0 16px}
+.lc-vit .rv{order:0;margin:0 -16px}
+.lc-vit-b{gap:8px;margin-top:16px}
+html body .lc-vit-b a{flex:1;padding:14px 8px}
+html body .lc-vit-b a.lc-b1{display:none}
+.lc-test{padding:20px 14px;gap:12px}
+.lc-test b{font-size:22px}
+.lc-test p{font-size:15px}
+html body .lc-test a{width:100%;padding:14px 6px;box-sizing:border-box}
+}
+html body .product-card-large .lc-top1{position:absolute;left:10px;top:10px;z-index:2;padding:6px 10px;background:#fff;color:#111;border:1px solid #111;font:700 12px/1.2 Lato,sans-serif;letter-spacing:.04em;text-transform:uppercase}
+@media (max-width:767px){html body .product-card-large .lc-top1{left:6px;top:6px;padding:5px 7px;font-size:11px}}
