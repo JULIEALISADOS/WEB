@@ -33,3 +33,19 @@
 @media(min-width:900px){.lgx .lgx-c{font-size:12px}.lgx.lgx{padding:64px}.lgx .lgx-in{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:56px;row-gap:32px}.lgx .lgx-f{grid-column:2;grid-row:1/3;max-width:520px;align-self:center}.lgx.lgx h2{font-size:50px;margin-bottom:24px}.lgx.lgx .lgx-e{margin-bottom:16px}.lgx.lgx .lgx-pr{font-size:70px}.lgx .lgx-n{font-size:15px}.lgx .lgx-n b{font-size:18px}.lgx .lgx-n[aria-pressed=true] b{font-size:23px}}
 .lgx.lgx .lgx-su{font-size:15px;min-height:23px;margin:-6px 0 8px}
 .lgx-paso .wa-float{opacity:0;visibility:hidden;transition:opacity .2s}
+/* Compacto: va dentro de la columna de promociones, después de los dos alisados (Director 27-dic) */
+.lgx.lgx{margin:0 0 48px;padding:28px 16px 24px}.lgx .lgx-in{gap:16px}
+.lgx.lgx h2{font-size:26px;margin-bottom:10px}.lgx.lgx p,.lgx.lgx .lgx-q{font-size:15px}.lgx .lgx-t{margin-top:16px}.lgx .lgx-t button{min-height:44px}
+.lgx .lgx-f{max-width:310px}.lgx.lgx .lgx-pr{font-size:38px;margin:4px 0 10px}.lgx.lgx .lgx-su{font-size:14px;margin:-6px 0 4px}
+.lgx.lgx .lgx-b{padding:14px 24px;margin-top:8px}.lgx.lgx .lgx-o{font-size:13px;margin-top:12px}
+.tc-p .lgx-ir.lgx-ir{margin:14px 0 0;font-size:14px}
+@media(min-width:900px){.lgx.lgx{padding:28px 24px}.lgx .lgx-in{grid-template-columns:minmax(0,1fr) 310px;column-gap:32px;row-gap:16px}.lgx.lgx h2{font-size:30px;margin-bottom:12px}.lgx.lgx .lgx-e{margin-bottom:10px}.lgx.lgx .lgx-pr{font-size:46px}.lgx .lgx-c{font-size:10.5px}.lgx .lgx-n{font-size:12px}.lgx .lgx-n b{font-size:14px}.lgx .lgx-n[aria-pressed=true] b{font-size:16px}}
+/* Aísla el bloque de los estilos de la columna de texto */
+html body #tu-largo{margin-top:32px}
+html body #tu-largo h2{border:0!important;padding:0!important;margin-top:0!important}
+html body #tu-largo .lgx-n,html body #tu-largo .lgx-h,html body #tu-largo .lgx-a{border:0!important;background:none!important;padding:0!important;box-shadow:none!important}
+html body #tu-largo .lgx-n{min-height:0!important;height:auto!important}
+html body #tu-largo .lgx-h,html body #tu-largo .lgx-a{min-height:0!important;min-width:0!important;width:44px!important;height:44px!important}
+html body #tu-largo .lgx-n{font-size:12px!important;font-weight:400!important;line-height:1.15!important}
+html body #tu-largo .lgx-n[aria-pressed=true]{font-weight:700!important}
+@media(max-width:374px){html body #tu-largo .lgx-n{font-size:11.5px!important}html body #tu-largo .lgx-t button{padding:0 4px!important;font-size:13px}}
