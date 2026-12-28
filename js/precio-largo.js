@@ -44,6 +44,6 @@ I.onload=function(){mide()};I.src='largo-precio-cabello-v3.webp';addEventListene
 var ya=false;function entra(){if(ya)return;ya=true;var t=performance.now();if(quieto){L=meta=N[1][1];ir(1);return}val=S[s].p[0]*.8;cola=[[t+300,0],[t+1900,1],[t+3500,2],[t+5300,1]];sigue()}
 txt();precio();
 if('IntersectionObserver' in window)new IntersectionObserver(function(x){ve=x[0].isIntersecting;if(ve){entra();sigue()}},{threshold:.35}).observe(F);else entra();
-// En celular el botón flotante de WhatsApp se aparta mientras los precios pasan por su esquina (el bloque ya tiene su botón)
+// El botón flotante de WhatsApp se aparta mientras los precios pasan por su esquina (el bloque ya tiene su botón)
 if('IntersectionObserver' in window)new IntersectionObserver(function(x){document.documentElement.classList.toggle('lgx-paso',x[0].isIntersecting)},{rootMargin:'-80% 0px 0px 0px'}).observe(F);
 })();
