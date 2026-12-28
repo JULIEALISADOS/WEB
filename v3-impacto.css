@@ -77,6 +77,6 @@ html body .jh--viva .jh__foto img{height:auto;aspect-ratio:1170/840}}
 html body .bn .jh--viva.jh.jh{background:var(--f)}
 @media (max-width:767px){html body .bn .jh--viva .jh__tit{font-size:18.5vw}}
 html body .bn .jh--viva .jh__tit em{font-variant-numeric:lining-nums}
-html body .bn .jh--viva.jh.jh .jh__baj{margin-top:2.1vw}
-@media (max-width:767px){html body .bn .jh--viva.jh.jh .jh__baj{margin-top:18px;min-height:0}}
-@media (min-width:1025px) and (max-height:680px){html body .bn .jh--viva.jh.jh .jh__baj{margin-top:1.5vw}}
+html body .bn .jh--viva.jh.jh .jh__baj{margin-top:2.1vw!important}
+@media (max-width:767px){html body .bn .jh--viva.jh.jh .jh__baj{margin-top:18px!important;min-height:0}}
+@media (min-width:1025px) and (max-height:680px){html body .bn .jh--viva.jh.jh .jh__baj{margin-top:1.5vw!important}}
