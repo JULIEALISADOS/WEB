@@ -17,3 +17,13 @@ html body .cv .cv-n{font-size:14px;line-height:1.5;color:#555;text-align:center;
 /* Clientas usando el producto en su casa (fichas) */
 .cv-ugc .rv{aspect-ratio:3/4}
 @media(max-width:760px){.cv-ugc .cv-1{grid-template-columns:minmax(0,72%)}}
+/* Videos de creadoras que llevan a TikTok (pagina de productos) */
+html body .cv.cv-red{max-width:1180px}
+.cv-5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.cv-v{position:relative}
+.cv-red .rv button{z-index:2}
+.cv-tt{position:absolute;inset:0;z-index:1}
+html body .cv .cv-tt span{position:absolute;left:0;bottom:0;padding:9px 11px;background:#ff3d9a;color:#111;font:700 13px/1.2 Lato,sans-serif}
+.cv-tt:focus-visible{outline:3px solid #ff3d9a;outline-offset:2px}
+html body .cv .cv-pr{display:inline-block;padding:8px 0;color:#111;font-weight:700;text-decoration:underline;text-decoration-color:#ff3d9a;text-decoration-thickness:2px;text-underline-offset:4px}
+@media(max-width:760px){.cv-5{display:flex;justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:8px}.cv-5 .cv-c{flex:0 0 62%;scroll-snap-align:start}}
