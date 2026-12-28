@@ -59,3 +59,14 @@ html body #tu-largo .lgx-n[aria-pressed=true]{font-weight:700!important}
 html body #tu-largo .lgx-gb{border:0!important;border-bottom:2px solid #FF3D9A!important;background:none!important;padding:0!important;min-height:44px}
 .lgx.lgx .lgx-s{margin:-6px 0 8px}.lgx.lgx .lgx-v{font-size:13px;margin:0 0 4px}.lgx .lgx-g{padding:12px 14px 6px;margin:12px 0 8px}.lgx.lgx .lgx-g1,.lgx.lgx .lgx-g li{font-size:13px}.lgx.lgx .lgx-g li{margin-bottom:4px}.lgx.lgx .lgx-g2{font-size:20px;margin:2px 0 8px}.lgx .lgx-gb{font-size:13px}.lgx .lgx-w{font-size:11px}
 @media(max-width:340px){html body #tu-largo .lgx-n{font-size:9.5px!important}.lgx .lgx-c{font-size:9px;letter-spacing:.06em}.lgx .lgx-n b,.lgx .lgx-n[aria-pressed=true] b{font-size:13px}}
+/* Terapias: simulador pequeño, al lado del precio, dentro de su caja */
+html body .lgx-m .lgx-n,html body .lgx-m .lgx-h,html body .lgx-m .lgx-a{border:0!important;background:none!important;padding:0!important;box-shadow:none!important}
+html body .lgx-m .lgx-n{min-height:0!important;height:auto!important}
+html body .lgx-m .lgx-h,html body .lgx-m .lgx-a{min-height:0!important;min-width:0!important;width:44px!important;height:44px!important}
+html body .lgx-m .lgx-n{font-size:12px!important;font-weight:400!important;line-height:1.15!important}
+html body .lgx-m .lgx-n[aria-pressed=true]{font-weight:700!important}
+.lgx.lgx-m{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin:18px 0;padding:18px 18px 20px}
+.lgx.lgx-m .lgx-f{max-width:250px;margin:0 auto}.lgx.lgx-m .lgx-pr{font-size:36px}
+html body .doc2 .lgx-m .lgx-v{margin:6px 0 0}html body .doc2 .lgx-m .lgx-s{margin:-4px 0 6px}html body .doc2 .lgx-m .lgx-pr{margin:4px 0 10px}
+html body .lgx-m .lgx-n{font-size:11px!important}.lgx-m .lgx-c{font-size:9.5px;letter-spacing:.08em}.lgx.lgx-m .lgx-n b,.lgx.lgx-m .lgx-n[aria-pressed=true] b{font-size:13px}
+@media(min-width:700px){.lgx.lgx-m{grid-template-columns:minmax(0,1fr) 250px;column-gap:28px;align-items:center;padding:22px 24px}.lgx.lgx-m .lgx-pr{font-size:42px}}
