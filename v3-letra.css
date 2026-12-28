@@ -68,3 +68,5 @@ html body.letra .jh--tj.jh.jh.jh .jh__tit{font-size:7.7vw}}
 @media (max-width:767px){html body.letra .jh--tj .jh__real{padding-left:62px;font-size:13px}html body.letra .jh--tj .tj{right:6px;bottom:8px;max-width:178px;gap:6px;padding:5px 6px 5px 5px}html body.letra .jh--tj .tj img{width:44px!important;height:44px!important}}
 html body.letra .jh--tj .tj .tj__e{font:400 32px/1 'Oooh Baby',cursive;color:#111;white-space:nowrap;transform:rotate(-3deg);transform-origin:0 60%;margin:0 0 4px}
 @media (max-width:1024px){html body.letra .jh--tj .tj .tj__e{font-size:24px;margin:0 0 2px}}
+/* En pantallas bajas la tarjeta sube para que el botón de WhatsApp no la pise */
+@media (min-width:1025px){html body.letra .jh--tj .tj{bottom:clamp(16px,calc(38.3vw + 177px - 100vh),84px)}}
