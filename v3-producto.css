@@ -59,3 +59,9 @@ html body .pp-pasos li strong{display:block;margin-bottom:6px;font:700 20px/1.2 
 /* Molde de ficha: todos los titulos de seccion iguales (Marca 12.5c: 40 y 30 px) */
 html body main.pp:has(.jh--pil) section h2{font-weight:700!important;font-size:40px!important;line-height:1.05!important;letter-spacing:-.025em!important;text-wrap:balance}
 @media (max-width:767px){html body main.pp:has(.jh--pil) section h2{font-size:30px!important}}
+/* Pasos segun cuantos tenga cada producto y letra segun el color */
+html body .pp-uso h2,html body .pp-uso h3{color:var(--l,#111)}
+html body .pp-uso h3{font:700 24px/1.2 'Playfair Display',serif;margin:32px 0 16px;text-align:left}
+html body .pp-uso h2+h3{margin-top:0}
+@media (min-width:1025px){html body .pp-pasos.pp-n6 li:nth-child(n){grid-column:span 4}html body .pp-pasos.pp-n4 li:nth-child(n){grid-column:span 3}html body #modo-de-uso .pp-pasos.pp-n5 li:nth-child(n+4){grid-column:span 6}}
+@media (min-width:768px) and (max-width:1024px){html body .pp-pasos.pp-n6 li:last-child,html body .pp-pasos.pp-n4 li:last-child{grid-column:span 6}}

@@ -120,3 +120,7 @@ html body .jh--cer.jh.jh .jh__tit{font-size:32vw;line-height:.88}html body .jh--
 @media (min-width:1025px){html body .jh--pil.jh.jh .jh__tit{font-size:15vw;line-height:.88}html body .jh--pil.jh.jh .jh__man{font-size:6vw}html body .jh--pil.jh.jh .jh__tit em{margin-top:-.02em}html body .jh--pil.jh.jh .jh__baj{max-width:36vw}}
 @media (min-width:768px) and (max-width:1024px){html body .jh--pil.jh.jh .jh__tit{font-size:11vw}html body .jh--pil.jh.jh .jh__tit em{margin-top:-.02em}}
 @media (max-width:767px){html body .jh--pil.jh.jh .jh__foto{margin-top:0}html body .jh--pil.jh.jh .jh__foto img{-webkit-mask-image:none;mask-image:none}html body .jh--pil.jh.jh .jh__tit em{margin-top:-.03em}}
+/* Palabra larga: mas pequena para no tocar el envase ni salirse */
+html body .jh--ficha.jh--imp.jh--pil.jh--larga .jh__tit em{font-size:13vw!important}
+@media (max-width:1024px){html body .jh--ficha.jh--imp.jh--pil.jh--larga .jh__tit em{font-size:9.6vw!important}}
+@media (max-width:767px){html body .jh--ficha.jh--imp.jh--pil.jh--larga .jh__tit em{font-size:23.5vw!important}}
