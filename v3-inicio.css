@@ -251,3 +251,7 @@ html:has(.mz) body section.sec.sec[id]{padding-top:48px!important;padding-bottom
 html:has(.mz) body section.sec.sec[id] h2.t2+.notas{margin-top:24px}
 @media (max-width:767px){html:has(.mz) body section.sec.sec[id]{padding-top:28px!important;padding-bottom:28px!important}html:has(.mz) body section.sec.sec[id] h2.t2+.notas{margin-top:16px}}
 html:has(.mz) body .t2 .t2__p+.t2__m{margin:.12em 0 0}
+/* Al llegar por un enlace, el encabezado fijo no tapa el titulo */
+html:has(.mz){scroll-padding-top:0!important}
+html:has(.mz) body section.sec.sec[id]{scroll-margin-top:72px!important}
+@media (max-width:767px){html:has(.mz) body section.sec.sec[id]{scroll-margin-top:62px!important}}
