@@ -102,3 +102,16 @@ html body .jh--prof.jh.jh .jh__foto{margin-top:-19vw;position:relative;z-index:1
 html body .jh--prof.jh.jh .jh__txt{position:relative;left:0!important;z-index:2;padding-bottom:0}
 html body .jh--prof.jh.jh .jh__tit{font-size:35vw;line-height:.86}html body .jh--prof.jh.jh .jh__man{font-size:14vw}
 html body .jh--prof.jh.jh .jh__baj{margin-top:4px}}
+
+/* Hero de primer plano (29-dic-2026): rostro y cabello en todo el alto, envase grande junto al rostro, texto al lado */
+@media (min-width:768px){
+html body .jh--cer.jh.jh .jh__txt{top:0;bottom:0;transform:none;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+html body .jh--cer.jh.jh .jh__tit{font-size:12.2vw;line-height:.9}
+html body .jh--cer.jh.jh .jh__tit em{margin-top:-.13em}
+html body .jh--cer.jh.jh .jh__man{font-size:5vw}
+html body .jh--cer.jh.jh .jh__baj{max-width:27vw;white-space:normal;margin-top:1vw;font-size:clamp(15px,1.6vw,30px)}
+html body .jh--cer.jh.jh .jh__btn{margin-top:1.8vw}}
+@media (min-width:768px) and (max-width:1024px){html body .jh--cer.jh.jh .jh__tit{font-size:9.4vw}html body .jh--cer.jh.jh .jh__man{font-size:4.6vw}html body .jh--cer.jh.jh .jh__baj{max-width:24vw}}
+@media (max-width:767px){html body .jh--cer.jh.jh .jh__foto img{aspect-ratio:1170/940;height:80.34vw!important;-webkit-mask-image:linear-gradient(transparent,#000 12%);mask-image:linear-gradient(transparent,#000 12%)}
+html body .jh--cer.jh.jh .jh__foto{margin-top:-6vw;position:relative;z-index:1}html body .jh--cer.jh.jh .jh__txt{position:relative;z-index:2;left:0!important}html body .jh--cer.jh.jh .jh__tit em{margin-top:-.13em}
+html body .jh--cer.jh.jh .jh__tit{font-size:32vw;line-height:.88}html body .jh--cer.jh.jh .jh__man{font-size:13vw}}
