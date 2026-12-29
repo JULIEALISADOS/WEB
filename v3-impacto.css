@@ -80,3 +80,7 @@ html body .bn .jh--viva .jh__tit em{font-variant-numeric:lining-nums}
 html body .bn .jh--viva.jh.jh .jh__baj{margin-top:2.1vw!important}
 @media (max-width:767px){html body .bn .jh--viva.jh.jh .jh__baj{margin-top:18px!important;min-height:0}}
 @media (min-width:1025px) and (max-height:680px){html body .bn .jh--viva.jh.jh .jh__baj{margin-top:1.5vw!important}}
+html body .jh--asp.jh.jh .jh__foto img{height:auto;aspect-ratio:2732/1148;object-fit:fill}
+@media (min-width:768px) and (max-width:1024px){html body .jh--asp.jh.jh .jh__foto img{aspect-ratio:1640/870}}
+@media (max-width:767px){html body .jh--asp.jh.jh .jh__foto img{aspect-ratio:1170/840;height:71.795vw!important}}
+@media (min-width:768px){html body .jh--asp.jh.jh .jh__txt{top:2.6vw;bottom:auto;transform:none}}
