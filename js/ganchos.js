@@ -1,0 +1,24 @@
+/* Ganchos de la portada de cada producto: dolor o deseo, verbo y con qué se logra.
+   El primero es el que está escrito en la página (el que lee Google); los demás rotan, uno por visita.
+   Formato: [línea a mano, palabra grande, línea de abajo, ancho de la palabra en em]. Textos: manual web, sección 4.35. */
+(function(){
+var G={"shampoo-extractos":[["¿Raíz grasa?","refréscala","Con 8 extractos naturales: raíz fresca y cabello liviano. Botanic Fresh⁸.",4.23],["¿Cabello pesado?","aligéralo","Raíz limpia y cabello suelto, con 8 extractos naturales. Botanic Fresh⁸.",3.72],["¿Sin volumen? Dale","cuerpo","Raíz limpia, cabello con cuerpo y movimiento. Botanic Fresh⁸.",3.03]],
+"acondicionador-extractos":[["¿Nudos al peinar?","suéltalos","Con aloe, aguacate y coco: suave y con brillo. Botanic Silk⁵.",3.77],["¿Seco al tacto?","hidrátalo","Con aloe vera y provitamina B5. Botanic Silk⁵.",3.93],["¿Cabello áspero?","suavízalo","Con aceites de aguacate y coco. Botanic Silk⁵.",3.95]],
+"combo-extractos":[["¿Grasa y nudos?","ligero","Refresca la raíz y suaviza los largos. Botanic Complete¹³.",2.47],["¿Raíz pesada?","refréscala","Raíz fresca y largos suaves, en dos pasos. Botanic Complete¹³.",4.23],["¿Largos ásperos?","suavízalos","Con aloe, aguacate y coco, y la raíz fresca. Botanic Complete¹³.",4.37]],
+"termoprotector":[["¿Olor a plancha?","perfúmalo","Menos frizz, más brillo y un aroma que se queda. Thermo Scent.",4.5],["¿Frizz al peinarte?","suavízalo","Menos frizz, más brillo y perfume en un spray. Thermo Scent.",3.95],["¿Le falta brillo?","ilumínalo","Brillo espejo sin grasa, menos frizz y perfume. Thermo Scent.",4.14]],
+"tratamiento-multiactivo":[["Después del tinte,","restáuralo","Con colágeno, argán y aloe vera. Tri‑Care Balance¹².",4.4],["Restaura, nutre,","hidrata","Doce activos en una sola aplicación. Tri‑Care Balance¹².",3.14],["Que se peine","fácil","Suave y con más brillo, con 12 activos. Tri‑Care Balance¹².",1.82]],
+"aceite-argan":[["Tus puntas piden","brillo","Nútrelas con argán y macadamia. Nutra Glow².",2.35],["Un acabado","pulido","Suave y con brillo, con argán y macadamia. Nutra Glow².",2.79],["Tus puntas, más","suaves","Nutridas con argán y macadamia. Nutra Glow².",2.83]],
+"ampolla-sos":[["¿Cabello opaco?","nútrelo","Con aceite de oliva y nuez de Magdalena. Gold Shot⁴.",3.16],["¿Puntas secas?","suavízalas","Con aceite de oliva y nuez de Magdalena. Gold Shot⁴.",4.34],["¿Tinte y sol?","ilumínalo","Un shot de brillo y suavidad. Gold Shot⁴.",4.14]],
+"shampoo-argan":[["¿Maltratado?","suavízalo","Lávalo con argán, keratina y biotina. Argan Soft³.",3.95],["¿Tinte o alisado?","cuídalo","Un lavado suave para cabello con química. Argan Soft³.",3.16],["¿Áspero al lavar?","mímalo","Limpia sin resecar, con argán. Argan Soft³.",3.3]],
+"acondicionador-argan":[["¿Puntas secas?","nútrelas","Con argán y mantequilla de mango. Argan Smooth⁶.",3.55],["¿Cabello de paja?","suavízalo","Suave y manejable, con argán y mango. Argan Smooth⁶.",3.95],["¿Tinte o alisado?","restáuralo","Su apariencia y suavidad, con keratina y argán. Argan Smooth⁶.",4.4]],
+"combo-argan":[["¿Tinte o alisado?","cuídalo","Lava con suavidad y nutre los largos. Argan Complete⁶.",3.16],["¿Maltratado?","nútrelo","Con argán y mantequilla de mango. Argan Complete⁶.",3.16],["¿Puntas secas?","suavízalas","Lava sin tensar y nutre de medios a puntas. Argan Complete⁶.",4.34]],
+"mascarilla-oro":[["¿Seco y sin vida?","ilumínalo","Con argán, jojoba y karité, de tres formas. Triphasic System.",4.14],["¿Puntas abiertas?","nútrelas","Con argán, jojoba y karité. Triphasic System.",3.55],["¿Frizz al peinar?","suavízalo","Úsala como crema para peinar, sin enjuague. Triphasic System.",3.95],["Antes de lavar,","protégelo","Ayuda a proteger la fibra. Triphasic System.",4.07],["¿Sin tiempo? Tiene","tres usos","Antes, después o como crema para peinar. Triphasic System.",3.79]]};
+var p=(location.pathname.split('/').pop()||'').replace('.html',''),L=G[p],h=document.querySelector('.jh--mez');
+if(!L||!h)return;
+var n=0,c='ja_gancho_'+p;
+try{var a=localStorage.getItem(c);n=a===null?0:(parseInt(a,10)+1)%L.length||0;localStorage.setItem(c,n)}catch(e){}
+if(n){var g=L[n],t=h.querySelector('.jh__tit');t.querySelector('.jh__man').textContent=g[0];t.querySelector('em').textContent=g[1];h.querySelector('.jh__baj').textContent=g[2];h.style.setProperty('--gan-k',g[3])}
+function ev(x){try{if(typeof gtag==='function')gtag('event','gancho_'+(n+1)+'_'+x,{send_to:'G-2BPKBTDBG5',transport_type:'beacon',pagina:location.pathname,gancho:L[n][0]+' '+L[n][1]})}catch(e){}}
+h.querySelector('.jh__btn').addEventListener('click',function(){ev('clic')});
+if('IntersectionObserver' in window){var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){o.disconnect();ev('vista')}},{threshold:.5});o.observe(h)}
+})();
