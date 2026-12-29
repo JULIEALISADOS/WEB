@@ -126,7 +126,7 @@ html body .jh--ficha.jh--imp.jh--pil.jh--larga .jh__tit em{font-size:13vw!import
 @media (max-width:767px){html body .jh--ficha.jh--imp.jh--pil.jh--larga .jh__tit em{font-size:23.5vw!important}}
 /* Mezcla dolor + verbo + ingrediente: la palabra se ajusta al espacio libre (--gan-l) según su ancho (--gan-k). Un punto fucsia: la flecha. */
 html body .jh--ficha.jh--imp.jh--mez .jh__tit em{font-size:min(15vw,calc(var(--gan-l,43vw)/var(--gan-k)))!important;line-height:.95;margin-top:.03em!important}
-html body .jh--ficha.jh--imp.jh--mez .jh__man{font-size:5.6vw}
+html body .jh--ficha.jh--imp.jh--mez .jh__man{font-size:var(--gan-p,5.6vw)}
 html body .jh--ficha.jh--imp.jh--mez .jh__baj{max-width:var(--gan-b,31vw);text-wrap:balance}
 html body .jh--mez.jh.jh .jh__btn i,html body .jh--mez.jh.jh:hover .jh__btn i{display:inline-flex;align-items:center;justify-content:center;width:1.7em;height:1.7em;background:#FF3D9A;color:#111;font-size:1.15em;line-height:1}
 @media (max-width:767px){html body .jh--ficha.jh--imp.jh--mez .jh__tit em{font-size:min(30vw,calc(88vw/var(--gan-k)))!important}
