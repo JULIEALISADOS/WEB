@@ -85,3 +85,20 @@ html body .jh--asp.jh.jh .jh__foto img{height:auto;aspect-ratio:2732/1148;object
 @media (max-width:767px){html body .jh--asp.jh.jh .jh__foto img{aspect-ratio:1170/840;height:71.795vw!important}}
 @media (min-width:768px){html body .jh--asp.jh.jh .jh__txt{top:2.6vw;bottom:auto;transform:none}}
 @media (min-width:768px) and (max-width:1024px){html body .jh--asp.jh.jh .jh__tit{font-size:9vw}html body .jh--asp.jh.jh .jh__baj{max-width:27vw;white-space:normal}}
+/* Hero con profundidad (29-dic-2026): palabra gigante detras del cabello, bloque de texto en todo el alto */
+html body .jh--prof.jh.jh .jh__del{display:none}
+@media (min-width:768px){
+html body .jh--prof.jh.jh .jh__del{display:block;position:absolute;left:0;top:0;width:55%;z-index:3;pointer-events:none}
+html body .jh--prof.jh.jh .jh__del img{display:block;width:100%;height:auto;max-width:none}
+html body .jh--prof.jh.jh .jh__txt{top:0;bottom:0;transform:none;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+html body .jh--prof.jh.jh .jh__tit{font-size:17vw;line-height:.86}
+html body .jh--prof.jh.jh .jh__man{font-size:6.2vw}
+html body .jh--prof.jh.jh .jh__tit em{margin-top:-.03em}
+html body .jh--prof.jh.jh .jh__baj{max-width:31vw;margin-top:.7vw;font-size:clamp(15px,1.6vw,30px)}
+html body .jh--prof.jh.jh .jh__btn{margin-top:1.8vw;position:relative;z-index:4}}
+@media (min-width:768px) and (max-width:1024px){html body .jh--prof.jh.jh .jh__tit{font-size:14.5vw}html body .jh--prof.jh.jh .jh__man{font-size:6vw}html body .jh--prof.jh.jh .jh__baj{max-width:25vw}}
+@media (max-width:767px){html body .jh--prof.jh.jh .jh__foto img{aspect-ratio:1170/940;height:80.34vw!important;-webkit-mask-image:linear-gradient(transparent,#000 14%);mask-image:linear-gradient(transparent,#000 14%)}
+html body .jh--prof.jh.jh .jh__foto{margin-top:-19vw;position:relative;z-index:1}
+html body .jh--prof.jh.jh .jh__txt{position:relative;left:0;z-index:2;padding-bottom:0}
+html body .jh--prof.jh.jh .jh__tit{font-size:35vw;line-height:.86}html body .jh--prof.jh.jh .jh__man{font-size:14vw}
+html body .jh--prof.jh.jh .jh__baj{margin-top:4px}}
