@@ -56,5 +56,6 @@ html body .pp-pasos li:nth-child(n+4){grid-column:span 3}
 html body .pp-pasos li strong{display:block;margin-bottom:6px;font:700 20px/1.2 'Playfair Display',serif;color:#111}
 @media (max-width:1024px){html body .pp-pasos li,html body .pp-pasos li:nth-child(n+4){grid-column:span 6}html body .pp-pasos li:last-child{grid-column:span 12}}
 @media (max-width:767px){html body .pp-uso{padding:40px 0}html body .pp-uso h2{margin-bottom:24px}html body .pp-pasos{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px;padding:0 16px 6px;scroll-padding-left:16px;scrollbar-width:none}html body .pp-pasos::-webkit-scrollbar{display:none}html body .pp-pasos li,html body .pp-pasos li:nth-child(n+4),html body .pp-pasos li:last-child{flex:0 0 78%;scroll-snap-align:start;padding:20px 18px}html body #complex .cx-g.cx-n8{display:grid;grid-template-columns:1fr 1fr;gap:10px}html body #complex .cx-n8 .cx-c{padding:14px 12px}}
-html body main.pp .pp-uso h2,html body main.pp .cv-ugc h2{font-weight:900;font-size:40px;line-height:1.05;letter-spacing:-.025em}
-@media (max-width:767px){html body main.pp .pp-uso h2,html body main.pp .cv-ugc h2{font-size:30px}}
+/* Molde de ficha: todos los titulos de seccion iguales (Marca 12.5c: 40 y 30 px) */
+html body main.pp:has(.jh--pil) section h2{font-weight:700!important;font-size:40px!important;line-height:1.05!important;letter-spacing:-.025em!important;text-wrap:balance}
+@media (max-width:767px){html body main.pp:has(.jh--pil) section h2{font-size:30px!important}}
