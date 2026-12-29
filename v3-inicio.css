@@ -183,3 +183,12 @@ html body .bn a.jh.jh--mez.jh.jh .jh__tit{margin-bottom:4px!important}html body 
 @media (min-width:768px) and (max-width:1024px){html body .bn .bn__s>a.bn__l:not(.jh--mez){height:100%}
 html body .bn .bn__s>a.bn__l:not(.jh--mez) .jh__foto,html body .bn .bn__s>a.bn__l:not(.jh--mez) .jh__foto img{display:block;width:100%;height:100%!important;max-height:none}
 html body .bn .bn__s>a.bn__l:not(.jh--mez) .jh__foto img{object-fit:cover;object-position:85% 100%}}
+
+/* Lamina de promocion con video */
+html body #heroPromo video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+html body #heroPromo button{position:absolute;right:12px;top:12px;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:rgba(17,17,17,.6);color:#fff;font:700 14px/44px Arial,sans-serif;cursor:pointer;z-index:2}
+@media (min-width:768px){html body .jh--mes.jh--cine.jh.jh.jh .jh__txt{text-shadow:none}
+html body .jh--mes.jh--cine.jh.jh .jh__eti,html body .jh--mes.jh--cine.jh.jh .jh__tit,html body .jh--mes.jh--cine.jh.jh .jh__man,html body .jh--mes.jh--cine.jh.jh .jh__baj{color:#111}
+html body .jh--mes.jh--cine.jh.jh .jh__tit em{color:#E6007E;font-size:.66em}}
+@media (max-width:767px){html body .jh--mes.jh--cine.jh.jh .jh__tit em{color:#FFF7EF}html body .jh--mes.jh--cine.jh.jh.jh .jh__tit{font-size:14.6vw}
+html body .jh--mes.jh--cine.jh.jh.jh .jh__txt{text-shadow:0 0 16px rgba(40,15,5,.85),0 1px 5px rgba(40,15,5,.8)}}
