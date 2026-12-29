@@ -47,3 +47,14 @@
 .lc-ver:hover{color:#FF3D9A}
 .lc-ver-n{color:inherit;text-decoration:none}
 .lc-ver-n:hover{text-decoration:underline}
+/* Como se usa, en el color acompanante del producto (29-dic-2026). --c color */
+html body .pp-uso{background:var(--c);padding:64px 0;margin:0}
+html body .pp-uso h2{color:#111;text-align:center;margin:0 0 32px}
+html body .pp-pasos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+html body .pp-pasos li{grid-column:span 4;margin:0;padding:22px 20px;background:#fff;color:#111;font-size:16px;line-height:1.5;text-align:left}
+html body .pp-pasos li:nth-child(n+4){grid-column:span 3}
+html body .pp-pasos li strong{display:block;margin-bottom:6px;font:700 20px/1.2 'Playfair Display',serif;color:#111}
+@media (max-width:1024px){html body .pp-pasos li,html body .pp-pasos li:nth-child(n+4){grid-column:span 6}html body .pp-pasos li:last-child{grid-column:span 12}}
+@media (max-width:767px){html body .pp-uso{padding:40px 0}html body .pp-uso h2{margin-bottom:24px}html body .pp-pasos{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px;padding:0 16px 6px;scroll-padding-left:16px;scrollbar-width:none}html body .pp-pasos::-webkit-scrollbar{display:none}html body .pp-pasos li,html body .pp-pasos li:nth-child(n+4),html body .pp-pasos li:last-child{flex:0 0 78%;scroll-snap-align:start;padding:20px 18px}html body #complex .cx-g.cx-n8{display:grid;grid-template-columns:1fr 1fr;gap:10px}html body #complex .cx-n8 .cx-c{padding:14px 12px}}
+html body main.pp .pp-uso h2,html body main.pp .cv-ugc h2{font-weight:900;font-size:40px;line-height:1.05;letter-spacing:-.025em}
+@media (max-width:767px){html body main.pp .pp-uso h2,html body main.pp .cv-ugc h2{font-size:30px}}
