@@ -236,3 +236,18 @@ html body .mz .mz__g .mz__t{top:auto;bottom:0;transform:none;width:auto;right:60
 html body .mz .mz__g small{font-size:11px;margin-bottom:4px}
 html body .mz .mz__g strong i{font-size:9vw}html body .mz .mz__g strong b{font-size:13.4vw;color:inherit}
 html body .mz .mz__d{display:none}html body .mz .mz__b{margin-top:10px}}
+
+/* Pulido de Inicio: un solo tamano de titulo (Marca 12.5c) */
+html:has(.mz) body section.sec h2.t2,html:has(.mz) body .quien .quien__t h2.t2{font-size:30.8px;text-align:center;text-wrap:balance}
+html:has(.mz) body .quien .quien__t h2.t2{text-align:left}
+html:has(.mz) body #bienvenida h1.t2{font-size:43px}
+html:has(.mz) body #opiniones .opin blockquote{display:flex;flex-direction:column}
+html:has(.mz) body #opiniones .opin blockquote b{margin-top:auto;padding-top:14px}
+html:has(.mz) body #sedes .sede h3{font-weight:700}
+@media (max-width:767px){html:has(.mz) body section.sec h2.t2,html:has(.mz) body .quien .quien__t h2.t2{font-size:24px}
+html:has(.mz) body #bienvenida h1.t2{font-size:27px}}
+/* Aire entre bloques: 96 en computador y 56 en celular (Marca 12.5c) */
+html:has(.mz) body section.sec.sec[id]{padding-top:48px!important;padding-bottom:48px!important}
+html:has(.mz) body section.sec.sec[id] h2.t2+.notas{margin-top:24px}
+@media (max-width:767px){html:has(.mz) body section.sec.sec[id]{padding-top:28px!important;padding-bottom:28px!important}html:has(.mz) body section.sec.sec[id] h2.t2+.notas{margin-top:16px}}
+html:has(.mz) body .t2 .t2__p+.t2__m{margin:.12em 0 0}
