@@ -2106,6 +2106,13 @@ const modal = document.getElementById("imageModal");
     });
   });
 
+  // Llega desde Inicio con la necesidad elegida: linea-cuidado.html#necesidad-frizz
+  function porEnlace(){
+    var m = /^#necesidad-(\w+)$/.exec(location.hash), b = m && bar.querySelector('[data-filter="' + m[1] + '"]');
+    if (b) { b.click(); bar.scrollIntoView(); }
+  }
+  porEnlace(); window.addEventListener('load', porEnlace); window.addEventListener('hashchange', porEnlace);
+
   document.addEventListener('keydown', function(e){
     if (e.key === 'Escape') {
       var m = document.getElementById('imageModal');

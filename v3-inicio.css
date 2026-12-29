@@ -153,3 +153,33 @@ html body .acc4.acc4--v a{aspect-ratio:16/11;padding-bottom:16px}html body .acc4
 @media (max-width:767px){html body .acc4.acc4--v a.acc4__p>span:not(.rv){display:none}}
 html body .sec .t2+.lead{margin-top:20px!important}
 @media (max-width:767px){html body .sec .t2+.lead{margin-top:14px!important}}
+
+/* INICIO SEGUN EL PLANO (29-dic): precio en cada camino y productos por necesidad */
+html body .acc4.acc4--v a>.acc4__d{position:relative;z-index:1;padding:0 64px 0 20px;font:700 20px/1.2 Lato,Arial,sans-serif;color:#FFF7EF;text-shadow:0 1px 14px rgba(0,0,0,.6)}
+html body .ini-pro.ini-ast{font-size:13px;margin-top:12px}html body .ini-ast a{font-weight:400}html body .ini-pro+.ini-pro{margin-top:12px}
+html body .ter4 a>.ter4__p{font:700 15px/1.3 Lato,Arial,sans-serif;padding:0 16px}
+html body .tcl-n a{text-decoration:underline;color:inherit}
+html body .nec4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;max-width:1180px;margin:0 auto 24px}
+html body .nec4__c{text-align:left;min-width:0}
+html body .nec4__f{display:block;aspect-ratio:1/1;overflow:hidden}
+html body .nec4__f img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+html body .nec4 h3{font:900 26px/1.1 "Playfair Display",Georgia,serif;letter-spacing:-.01em;margin:14px 0 6px}
+html body .nec4 h3 a{color:#111;text-decoration:none}
+html body .nec4 p{font:400 15px/1.7 Lato,Arial,sans-serif;margin:0 0 4px;text-align:left}
+html body .nec4 p a{color:#111;text-decoration:underline;white-space:nowrap}
+html body .nec4 b{font:700 15px/1.3 Lato,Arial,sans-serif}
+html body .nec4__f:focus-visible,html body .nec4 a:focus-visible{outline:3px solid #FF3D9A;outline-offset:2px}
+@media (max-width:1000px){html body .nec4{grid-template-columns:1fr 1fr}}
+@media (max-width:767px){html body .nec4{gap:20px 10px}html body .nec4 h3{font-size:21px;margin-top:10px}html body .nec4 p{font-size:14px}
+html body .acc4.acc4--v a>.acc4__d{padding-left:16px;font-size:19px}
+html body .acc4.acc4--v a{aspect-ratio:16/9.4}html body .acc4.acc4--v a.acc4__p{aspect-ratio:1/1}
+html body .acc4.acc4--v a>b{font-size:46px}html body .acc4.acc4--v a>b i{font-size:29px}
+html body .ter4 a:has(img){grid-template-rows:1fr auto auto auto 1fr}html body .ter4 a .rv.tcl{grid-row:1/6}
+html body .ter4 a>.ter4__p{grid-column:2;grid-row:4;padding:0 12px 0 0;font-size:14px}
+html body .bn a.jh.jh--mez.jh.jh{display:flex;flex-direction:column;justify-content:flex-start}
+html body .bn a.jh.jh--mez.jh.jh .jh__foto{position:absolute!important;left:0;right:0;top:auto!important;bottom:0;height:auto!important;margin:0!important;z-index:1}
+html body .bn a.jh.jh--mez.jh.jh .jh__txt{position:relative!important;top:0!important;bottom:auto!important;order:-1;z-index:2;width:auto;padding-top:16px}
+html body .bn a.jh.jh--mez.jh.jh .jh__tit{margin-bottom:4px!important}html body .bn a.jh.jh--mez.jh.jh .jh__baj{margin-top:6px!important}}
+@media (min-width:768px) and (max-width:1024px){html body .bn .bn__s>a.bn__l:not(.jh--mez){height:100%}
+html body .bn .bn__s>a.bn__l:not(.jh--mez) .jh__foto,html body .bn .bn__s>a.bn__l:not(.jh--mez) .jh__foto img{display:block;width:100%;height:100%!important;max-height:none}
+html body .bn .bn__s>a.bn__l:not(.jh--mez) .jh__foto img{object-fit:cover;object-position:85% 100%}}
