@@ -26,25 +26,10 @@ html body.ali .al-hero__d b{display:block;font-size:1.35em}html body.ali .al-her
 html body.ali .al-hero__a{display:inline-block;margin-top:1.3vw;padding:16px 20px;background:#fff;color:#111;font:700 13px/1 Lato,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;text-shadow:none;white-space:nowrap}
 html body.ali .al-hero__a i{font-style:normal;color:#E6007E;margin-left:8px}
 /* tres alisados y comparacion */
+html body.ali .ja-cmp .al-pr{margin:8px 0 0;font:700 20px/1.2 Lato,Arial,sans-serif;color:#111}
 html body.ali .alvs{margin:0!important}
-html body.ali .al-c{display:grid;grid-template-columns:1fr 1fr;max-width:860px;margin:0 auto;border:1px solid #E5E8E8;text-align:center}
-html body.ali .al-c>*{margin:0;padding:12px 16px 18px;font:400 15px/1.4 Lato,Arial,sans-serif;color:#333}
-html body.ali .al-c>.al-c__s{background:#FAF6F1}
-html body.ali .al-c__h{padding-top:22px!important}
-html body.ali .al-c__h small{display:block;min-height:2.6em;font:700 11px/1.3 Lato,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}
-html body.ali .al-c__h h3{margin:6px 0;font:700 24px/1.1 "Playfair Display",Georgia,serif;color:#111;text-align:center}
-html body.ali .al-c__h b{font-size:18px;color:#111}
-html body.ali .al-c>.al-c__e{grid-column:1/3;padding:14px 8px 0;border-top:1px solid #E5E8E8;background:linear-gradient(90deg,#FAF6F1 50%,#fff 50%);color:#111;font:700 12px/1.2 Lato,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
-html body.ali .al-c p>b{display:block;font:700 40px/1.1 "Playfair Display",Georgia,serif;color:#111}
-html body.ali .al-c p>strong{display:block;padding-top:6px;font:700 20px/1.2 "Playfair Display",Georgia,serif;color:#111}
-html body.ali .al-c>.al-c__e:has(+.al-c__j){background:#fff}
-html body.ali .al-c>.al-c__j{grid-column:1/3;padding:8px 16px 16px;text-wrap:balance}
-html body.ali .al-c__f .btn{display:block;width:100%;box-sizing:border-box;padding:15px 6px;text-align:center}
-html body.ali .al-c>.al-c__f{padding:16px}
-html body.ali .al-c__f .btn.blanco{background:#fff;color:#111;box-shadow:inset 0 0 0 1px #111}
 html body.ali main.hub{padding-top:0!important}
 html body.ali .al-p+.al-m{margin-top:.12em}
-html body.ali .al-d{margin:24px auto 0;max-width:660px;text-align:center;font:400 18px/1.5 Lato,Arial,sans-serif}
 html body.ali .al-det{max-width:860px;margin:16px auto 0;border-bottom:1px solid #ddd;text-align:left}
 html body.ali .al-det+.al-det{margin-top:0}
 html body.ali .al-det summary{display:flex;justify-content:space-between;gap:12px;padding:16px 0;font:700 15px/1.4 Lato,Arial,sans-serif;cursor:pointer;list-style:none}
@@ -80,10 +65,6 @@ html body.ali .alv:not(.alv--s) .alv__m{font-size:24px}html body.ali .alv:not(.a
 html body.ali .alv:not(.alv--s) .alv__v{font-size:16px}html body.ali .alv:not(.alv--s) .alv__d{font-size:12px}
 html body.ali .alv:not(.alv--s) .alv__b{display:none}
 html body.ali .alvs .alv__s{height:33%!important;top:3%;right:8%}
-html body.ali .al-c>*{padding:10px 8px 14px;font-size:14px}html body.ali .al-c__h h3{font-size:20px}
-html body.ali .al-c__h small{font-size:10px;letter-spacing:.06em}
-html body.ali .al-c__f .btn{font-size:12px;letter-spacing:.02em}
-html body.ali .al-d{font-size:17px}
 html body.ali #agenda .sedes2{display:grid!important;grid-template-columns:1fr 1fr;gap:8px;overflow:visible}
 html body.ali #agenda .sede{min-width:0;padding:14px 12px;font-size:14px}
 html body.ali #agenda .sede p{font-size:14px;line-height:1.45}
