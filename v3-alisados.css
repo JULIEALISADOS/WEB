@@ -1,0 +1,91 @@
+/* Pagina Alisados: mismo estilo de Inicio (29-dic-2026). Medidas: Marca 12.5c */
+html body.ali .al-m{display:block;font:400 28px/1.05 "Oooh Baby",Yellowtail,cursive;letter-spacing:0;-webkit-text-stroke:.024em currentColor}
+html body.ali h2.al-h{margin:0 0 24px!important;padding:0;font:900 40px/1.05 "Playfair Display",Georgia,serif!important;letter-spacing:-.02em;text-align:center!important;text-wrap:balance;color:#111;max-width:none}
+html body.ali .al-p{display:block}html body.ali .al-p--f{color:#FF3D9A}
+html body.ali .al-k{margin:0 0 16px;font:700 12px/1.3 Lato,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;text-align:center;color:#111}
+html body.ali .al-l,html body.ali .al-s .lead,html body.ali .al-s .pq__e{max-width:660px!important;margin:0 auto 40px!important;font:400 18px/1.55 Lato,Arial,sans-serif;text-align:center!important;text-wrap:pretty}
+html body.ali .al-n{max-width:660px;margin:16px auto 0;font:400 14px/1.55 Lato,Arial,sans-serif;text-align:center;color:#444}
+html body.ali .al-n a{text-decoration:underline;color:#111}
+html body.ali .al-s.al-s{padding:48px 0!important;margin:0 auto!important}
+html body.ali .al-ab{margin:14px auto 0;font:400 13px/1.5 Lato,Arial,sans-serif;text-align:center;color:#444}
+html body.ali .al-ab a{text-decoration:underline;color:#111}
+html body.ali [id]{scroll-margin-top:72px}
+/* portada */
+html body.ali .al-hero{position:relative;display:flex;align-items:center;min-height:42.02vw;overflow:hidden;background:#cfc7bd;color:#fff}
+html body.ali .al-hero__f{position:absolute;inset:0}
+html body.ali .al-hero__f img,html body.ali .al-hero__f video{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 40%}
+html body.ali .al-hero__f button{position:absolute;right:12px;top:12px;width:44px;height:44px;padding:0;border:0;background:rgba(17,17,17,.6);color:#fff;font:700 14px/44px Arial,sans-serif;cursor:pointer;z-index:2}
+html body.ali .al-hero__t{position:relative;z-index:1;padding:24px 0 24px 4.8vw;max-width:33vw;text-align:left;text-shadow:0 0 22px rgba(0,0,0,.6),0 1px 4px rgba(0,0,0,.65)}
+html body.ali .al-hero h1{margin:0 0 1vw;font:700 clamp(11px,.9vw,15px)/1.3 Lato,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#fff;text-align:left}
+html body.ali .al-hero__h{margin:0;white-space:nowrap}
+html body.ali .al-hero__h .al-m{font-size:4.1vw;line-height:1}
+html body.ali .al-hero__p{display:block;font:900 8.6vw/.95 "Playfair Display",Georgia,serif;letter-spacing:-.03em;color:#FF3D9A}
+html body.ali .al-hero__b{margin:1vw 0 0;max-width:24vw;font:700 clamp(14px,1.2vw,20px)/1.4 Lato,Arial,sans-serif;color:#fff}
+html body.ali .al-hero__d{margin:.9vw 0 0;font:700 clamp(13px,1.05vw,18px)/1.5 Lato,Arial,sans-serif;color:#fff}
+html body.ali .al-hero__d b{display:block;font-size:1.35em}html body.ali .al-hero__d span+span:before{content:"· "}
+html body.ali .al-hero__a{display:inline-block;margin-top:1.3vw;padding:16px 20px;background:#fff;color:#111;font:700 13px/1 Lato,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;text-shadow:none;white-space:nowrap}
+html body.ali .al-hero__a i{font-style:normal;color:#E6007E;margin-left:8px}
+/* tres alisados y comparacion */
+html body.ali .alvs{margin:0!important}
+html body.ali .al-c{display:grid;grid-template-columns:1fr 1fr;max-width:860px;margin:0 auto;border:1px solid #E5E8E8;text-align:center}
+html body.ali .al-c>*{margin:0;padding:12px 16px 18px;font:400 15px/1.4 Lato,Arial,sans-serif;color:#333}
+html body.ali .al-c>.al-c__s{background:#FAF6F1}
+html body.ali .al-c__h{padding-top:22px!important}
+html body.ali .al-c__h small{display:block;min-height:2.6em;font:700 11px/1.3 Lato,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+html body.ali .al-c__h h3{margin:6px 0;font:700 24px/1.1 "Playfair Display",Georgia,serif;color:#111;text-align:center}
+html body.ali .al-c__h b{font-size:18px;color:#111}
+html body.ali .al-c>.al-c__e{grid-column:1/3;padding:14px 8px 0;border-top:1px solid #E5E8E8;background:linear-gradient(90deg,#FAF6F1 50%,#fff 50%);color:#111;font:700 12px/1.2 Lato,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+html body.ali .al-c p>b{display:block;font:700 40px/1.1 "Playfair Display",Georgia,serif;color:#111}
+html body.ali .al-c p>strong{display:block;padding-top:6px;font:700 20px/1.2 "Playfair Display",Georgia,serif;color:#111}
+html body.ali .al-c>.al-c__e:has(+.al-c__j){background:#fff}
+html body.ali .al-c>.al-c__j{grid-column:1/3;padding:8px 16px 16px;text-wrap:balance}
+html body.ali .al-c__f .btn{display:block;width:100%;box-sizing:border-box;padding:15px 6px;text-align:center}
+html body.ali .al-c>.al-c__f{padding:16px}
+html body.ali .al-c__f .btn.blanco{background:#fff;color:#111;box-shadow:inset 0 0 0 1px #111}
+html body.ali main.hub{padding-top:0!important}
+html body.ali .al-p+.al-m{margin-top:.12em}
+html body.ali .al-d{margin:24px auto 0;max-width:660px;text-align:center;font:400 18px/1.5 Lato,Arial,sans-serif}
+html body.ali .al-det{max-width:860px;margin:16px auto 0;border-bottom:1px solid #ddd;text-align:left}
+html body.ali .al-det+.al-det{margin-top:0}
+html body.ali .al-det summary{display:flex;justify-content:space-between;gap:12px;padding:16px 0;font:700 15px/1.4 Lato,Arial,sans-serif;cursor:pointer;list-style:none}
+html body.ali .al-det summary::-webkit-details-marker{display:none}
+html body.ali .al-det summary:after{content:"+";font-size:22px;line-height:1}html body.ali .al-det[open] summary:after{content:"–"}
+html body.ali .al-det>.lead{margin-top:8px!important}
+html body.ali .ja-cierre{max-width:660px;margin:24px auto 0!important;text-align:center}
+html body.ali #faq .faqmini{max-width:860px;margin:0 auto}
+html body.ali #faq .masinfo{margin-top:24px}
+html body.ali .opin blockquote{display:flex;flex-direction:column}
+html body.ali .opin blockquote b{margin-top:auto!important;padding-top:14px}
+html body.ali #agenda .sedes2{margin-bottom:0!important}
+html body.ali #agenda .sede h3{font-weight:700}
+html body.ali #agenda .sede .btn{margin:4px 0 12px}
+@media (max-width:1024px) and (min-width:768px){html body.ali .al-hero{min-height:52vw}html body.ali .al-hero__f img,html body.ali .al-hero__f video{object-position:42% 40%}}
+@media (max-width:767px){html body.ali h2.al-h.al-h{font-size:31px!important;margin-bottom:16px!important}html body.ali .al-m{font-size:22px}
+html body.ali .al-k{margin-bottom:12px}
+html body.ali .al-l,html body.ali .al-s .lead,html body.ali .al-s .pq__e{font-size:17px;margin-bottom:24px!important}
+html body.ali .al-s.al-s{padding:28px 0!important}
+html body.ali .al-hero{min-height:max(556px,148vw);align-items:flex-end}
+html body.ali .al-hero__t{max-width:none;padding:0 20px 28px}
+html body.ali .al-hero h1{margin-bottom:8px;font-size:12px}
+html body.ali .al-hero__h .al-m{font-size:10vw}html body.ali .al-hero__p{font-size:19vw}
+html body.ali .al-hero__b{max-width:none;margin-top:8px;font-size:15px}
+html body.ali .al-hero__d{margin-top:8px;font-size:15px}
+html body.ali .al-hero__a{margin-top:14px}
+html body.ali .al-ab{padding:0 4px}
+html body.ali .alvs{grid-template-columns:1fr 1fr!important;gap:8px!important}
+html body.ali .alv{aspect-ratio:172/250!important}html body.ali .alv--s{grid-column:1/3;aspect-ratio:1/1!important}
+html body.ali .alv:not(.alv--s) .alv__t{padding:12px}
+html body.ali .alv:not(.alv--s) .alv__e{font-size:11px;letter-spacing:.06em;margin-bottom:6px}
+html body.ali .alv:not(.alv--s) .alv__m{font-size:24px}html body.ali .alv:not(.alv--s) .alv__p{font-size:42px;margin-bottom:8px}
+html body.ali .alv:not(.alv--s) .alv__v{font-size:16px}html body.ali .alv:not(.alv--s) .alv__d{font-size:12px}
+html body.ali .alv:not(.alv--s) .alv__b{display:none}
+html body.ali .alvs .alv__s{height:33%!important;top:3%;right:8%}
+html body.ali .al-c>*{padding:10px 8px 14px;font-size:14px}html body.ali .al-c__h h3{font-size:20px}
+html body.ali .al-c__h small{font-size:10px;letter-spacing:.06em}
+html body.ali .al-c__f .btn{font-size:12px;letter-spacing:.02em}
+html body.ali .al-d{font-size:17px}
+html body.ali #agenda .sedes2{display:grid!important;grid-template-columns:1fr 1fr;gap:8px;overflow:visible}
+html body.ali #agenda .sede{min-width:0;padding:14px 12px;font-size:14px}
+html body.ali #agenda .sede p{font-size:14px;line-height:1.45}
+html body.ali #agenda .sede .btn{display:block;padding:13px 4px;height:auto;min-height:44px;line-height:1.3;font-size:12px;letter-spacing:0;text-align:center}
+html body.ali #agenda .vsede{font-size:12px;letter-spacing:0}}
