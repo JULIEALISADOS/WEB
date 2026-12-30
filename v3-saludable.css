@@ -75,3 +75,6 @@ html body.ret #reSale p b{display:block;font:900 34px/1.15 "Playfair Display",Ge
 html body.ret #reSale p a{color:#111;font-weight:700;text-decoration:underline}
 html body.ret #reSale .btn{display:inline-flex;justify-content:center;width:auto;min-width:300px}
 @media (max-width:767px){html body.ret .jh__tit.jh__tit{font-size:clamp(46px,15.4vw,68px)!important;margin-bottom:12px!important}html body.ret .sl-la b{font-size:20px}html body.ret .re-f input{max-width:none}html body.ret #reSale .btn{display:flex;width:100%;min-width:0}html body.ret #reSale p b{font-size:28px}}
+/* Regla del fucsia (30-dic): en la portada, solo la frase clave */
+html body.cla .jh__tit.jh__tit em,html body.ret .jh__tit.jh__tit em{color:#111!important}
+html body.cla .jh__tit.jh__tit em span,html body.ret .jh__tit.jh__tit em span{color:#FF3D9A!important}
