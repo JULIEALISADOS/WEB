@@ -410,8 +410,10 @@ html body .product-card-large .ext-motto{font-size:13px!important;min-height:0}}
 html body .product-card-large .qty-btn{width:30px!important;min-width:30px!important;height:30px!important}}</style>
 <link rel="stylesheet" href="v3-ajustes.css?v=20261228b">
 <link rel="stylesheet" href="v3-acuerdo.css?v=20261227v">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,900;1,400&family=Oooh+Baby&display=swap">
+<link rel="stylesheet" href="v3-dudas.css?v=20261230zd">
 </head>
-<body>
+<body class="dz dz-test">
 <div class="v3-cab">
   <button class="v3-burger" id="v3-burger" aria-label="Abrir menú"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#111" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
   <a class="v3-logo" href="index.html"><img class="v3-sello" src="logo-sello-v1-w180.webp" alt="Julie Alisados" width="60" height="55"><span class="wm">JULIE ALISADOS</span><img class="v3-firma" src="firma-by-julie-valencia.png" alt="By Julie Valencia" width="118" height="30"></a>
@@ -430,229 +432,64 @@ html body .product-card-large .qty-btn{width:30px!important;min-width:30px!impor
 <nav id="mnav" class="mnav" aria-label="Navegación móvil"><a href="alisados.html">Servicios</a><a href="index.html#resultados">Resultados</a><a href="julie-tips/">Julie Tips</a><a href="index.html#opiniones">Testimonios</a><a href="index.html#dudas">Preguntas Frecuentes</a><a href="legal.html">Legal</a><a href="promociones-condiciones.html">Términos del Mes</a></nav></header>
 <div class="minibar" id="minibar"><div class="wrap mb"><a class="mbbrand" href="index.html"><img data-im="logo 1.webp" alt=""><span>JULIE ALISADOS</span></a><nav class="mbnav"><a href="alisados.html">Servicios</a><a href="index.html#resultados">Resultados</a><a href="julie-tips/">Julie Tips</a><a href="index.html#opiniones">Testimonios</a><a href="index.html#dudas">Preguntas Frecuentes</a><a href="legal.html">Legal</a></nav><a class="btn sm mbcta" href="https://wa.me/573043588180?text=Hola%2C%20estoy%20visitando%20la%20pagina%20de%20Julie%20Alisados%20y%20me%20gustaria%20recibir%20una%20asesoria%20personalizada%20para%20saber%20que%20tratamiento%20es%20el%20ideal%20para%20mi%20cabello.%20Cuando%20me%20pueden%20atender%3F">Agenda por WhatsApp</a><button class="hamb mbham" aria-label="Abrir menú" onclick="document.getElementById('mbpanel').classList.toggle('open')"><span></span><span></span><span></span></button></div><nav id="mbpanel" class="mbpanel"><a href="alisados.html">Servicios</a><a href="index.html#resultados">Resultados</a><a href="julie-tips/">Julie Tips</a><a href="index.html#opiniones">Testimonios</a><a href="index.html#dudas">Preguntas Frecuentes</a><a href="legal.html">Legal</a><a href="promociones-condiciones.html">Términos del Mes</a><a href="https://wa.me/573043588180?text=Hola%2C%20estoy%20visitando%20la%20pagina%20de%20Julie%20Alisados%20y%20me%20gustaria%20recibir%20una%20asesoria%20personalizada%20para%20saber%20que%20tratamiento%20es%20el%20ideal%20para%20mi%20cabello.%20Cuando%20me%20pueden%20atender%3F">Agenda por WhatsApp</a></nav></div>
 
-<main class="qz2">
-  <section class="qz-hero luz" data-bk="1">
-    <div class="wrap fade in">
-      <div class="qz-back-row">
-        <a href="index.html" class="qz-back">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
-          Volver al Inicio
-        </a>
-      </div>
-      <p class="qz-k">VALORACIÓN PARA SALÓN · Asesoría Personalizada Online</p>
-      <h1>Tu Valoración Capilar Personalizada</h1>
-      <p class="qz-lead">Responde 2 preguntas y descubre el servicio para lo que quieres lograr. En tu cita, el diagnóstico capilar confirma <strong class="rs">lo mejor para ti</strong>, en Tunja o Moniquirá.</p>
-    </div>
-  </section>
-
-  <section class="qz-sec">
-    <div class="wrap">
-      <div class="hair-quiz-card">
-        <div class="quiz-progress-bar">
-          <div class="quiz-progress-fill" id="serviceProgressFill" style="width:50%;"></div>
-        </div>
-
-        <div class="quiz-step active" id="serviceStep1">
-          <p class="qz-p">Paso 1 de 2</p><h2>¿Qué deseas lograr en tu cabello?</h2>
-          <p>Selecciona tu objetivo principal:</p>
-          <div class="quiz-options-grid">
-            <button type="button" class="quiz-opt-btn" onclick="selectServiceGoal('liso_espejo', 'Liso Impecable y Brillo Espejo')">
-              <span class="quiz-opt-num">01</span>
-              <span class="quiz-opt-title">Liso Total y Brillo Espejo</span>
-              <span class="quiz-opt-sub">Alisado Saludable, adiós a la plancha</span>
-            </button>
-            <button type="button" class="quiz-opt-btn" onclick="selectServiceGoal('control_frizz', 'Control de Frizz y Menos Volumen')">
-              <span class="quiz-opt-num">02</span>
-              <span class="quiz-opt-title">Control de Frizz y Volumen</span>
-              <span class="quiz-opt-sub">Disciplina, soltura y cabello sedoso con menos encrespamiento</span>
-            </button>
-            <button type="button" class="quiz-opt-btn" onclick="selectServiceGoal('reparacion', 'Restauración Profunda y Reparación')">
-              <span class="quiz-opt-num">03</span>
-              <span class="quiz-opt-title">Cabello sensibilizado: Cuidado y Reposición</span>
-              <span class="quiz-opt-sub">Recuperar cabello seco, sensibilizado o con procesos</span>
-            </button>
-            <button type="button" class="quiz-opt-btn" onclick="selectServiceGoal('afro_crespo', 'Alisado Especial para Cabello Afro o Muy Rizado')">
-              <span class="quiz-opt-num">04</span>
-              <span class="quiz-opt-title">Alisado Afro / Muy Rizado</span>
-              <span class="quiz-opt-sub">Según tu diagnóstico, para hebras muy crespas</span>
-            </button>
-          </div>
-        </div>
-
-        <div class="quiz-step" id="serviceStep2"><button type="button" class="qz-atras" onclick="qzAtras('serviceStep2','serviceStep1',50)">← Atrás</button>
-          <p class="qz-p">Paso 2 de 2</p><h2>¿En qué sede deseas visitarnos?</h2>
-          <p>Selecciona tu ciudad en Boyacá:</p>
-          <div class="quiz-options-grid">
-            <button type="button" class="quiz-opt-btn" onclick="selectServiceLocation('Tunja')">
-              <span class="quiz-opt-num">01</span>
-              <span class="quiz-opt-title">Sede Tunja</span>
-              <span class="quiz-opt-sub">Avenida Olímpica #190, Centro Comercial Pasaje Boulevard • Tunja</span>
-            </button>
-            <button type="button" class="quiz-opt-btn" onclick="selectServiceLocation('Moniquirá')">
-              <span class="quiz-opt-num">02</span>
-              <span class="quiz-opt-title">Sede Moniquirá</span>
-              <span class="quiz-opt-sub">Carrera 6 # 18-68 Centro • Moniquirá</span>
-            </button>
-          </div>
-        </div>
-
-        <div class="quiz-step" id="serviceResultStep">
-          <div class="quiz-result-box">
-            <div class="quiz-result-header">
-              <div>
-                <span class="quiz-result-badge">Tu servicio recomendado</span>
-                <h2 id="serviceResultTitle"></h2>
-                <span id="serviceResultLocation"></span>
-              </div>
-            </div>
-            <p id="serviceResultDesc"></p>
-            <ul class="qz-inc"><li>Diagnóstico capilar previo, incluido sin costo con tu servicio</li><li>100% personalizado y libre de formol</li><li>Apartas tu cupo con un abono de $30.000, que se descuenta del valor de tu servicio</li></ul>
-            <div class="quiz-result-actions">
-              <button type="button" onclick="submitServiceBooking()" id="serviceWaBtn" class="btn-quiz-wa">Agendar mi cita por WhatsApp</button>
-            </div>
-            <p class="qz-mas"><a id="serviceResultLink" href="alisados.html">Ver el servicio</a><a href="promociones-condiciones.html">Ver promociones y precios</a></p>
-            <button type="button" onclick="restartServiceQuiz()" class="qz-restart">Cambiar selección</button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="qz-band alt">
-    <div class="wrap fade">
-      <div class="head">
-        <div>
-          <span class="micro">Ciencia y Cuidado</span>
-          <h2>Nuestro Protocolo de Seguridad en Salón</h2>
-          <p style="color:#575757;margin-top:6px">Por qué cientos de mujeres en Boyacá confían en Julie Alisados:</p>
-        </div>
-      </div>
-      <div class="qz-steps3">
-        <div class="qz-card">
-          <span class="qz-num">01</span>
-          <h4>Evaluación y Cuidado Previo</h4>
-          <p>Evaluamos la salud y resistencia de tu cabello antes de cualquier procedimiento para elegir el servicio que mejor le va a tu cabello.</p>
-        </div>
-        <div class="qz-card">
-          <span class="qz-num">02</span>
-          <h4>Diagnóstico Capilar Incluido</h4>
-          <p>Antes del procedimiento revisamos tu cabello y, según lo que encontremos, personalizamos tu servicio. <strong class="rs">Va incluido en tu cita, sin costo adicional</strong>.</p>
-        </div>
-        <div class="qz-card">
-          <span class="qz-num">03</span>
-          <h4>Libre de formol</h4>
-          <p>Sin formol, <strong class="rs">sin ardor en ojos ni olores fuertes</strong>, para un procedimiento confortable y seguro.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="qz-band">
-    <div class="wrap fade">
-      <div class="head">
-        <div>
-          <span class="micro">Nuestras Sedes</span>
-          <h3>Visítanos en Boyacá</h3>
-        </div>
-      </div>
-      <div class="qz-sedes2">
-        <div class="qz-sede">
-          <h4>Sede Tunja</h4>
-          <p><strong>Dirección:</strong> Avenida Olímpica #190, Centro Comercial Pasaje Boulevard, Local 140, Tunja, Boyacá.</p>
-          <p><strong>Horario:</strong> Lunes a Sábado 8:00 AM - 7:00 PM</p>
-          <a href="https://wa.me/573043588180?text=%C2%A1Hola%2C%20Julie%20Alisados!%20Quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20el%20alisado%20en%20la%20sede%20Tunja" target="_blank" rel="noopener noreferrer" class="btn sm sedelocal">Agendar en Tunja</a>
-        </div>
-        <div class="qz-sede">
-          <h4>Sede Moniquirá</h4>
-          <p><strong>Dirección:</strong> Carrera 6 # 18 - 68, Centro, Moniquirá, Boyacá.</p>
-          <p><strong>Horario:</strong> Lunes a Sábado 8:00 AM - 7:00 PM</p>
-          <a href="https://wa.me/573043588180?text=%C2%A1Hola%2C%20Julie%20Alisados!%20Quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20el%20alisado%20en%20la%20sede%20Moniquir%C3%A1" target="_blank" rel="noopener noreferrer" class="btn sm sedelocal">Agendar en Moniquirá</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="trustsec">
-    <div class="wrap fade">
-      <p class="trustintro">Así son todos nuestros procedimientos en el salón:</p>
-      <div class="trustgrid">
-        <div><b>Sello Colombiano</b><span>Técnicas propias y personalizadas</span></div>
-        <div><b>Libre de formol</b><span>Seguridad en cada paso</span></div>
-        <div><b>Diagnóstico Capilar</b><span>Incluido en tu cita</span></div>
-        <div><b>Asesoría Personalizada</b><span>Por WhatsApp, antes de tu cita</span></div>
-        <div><b>Brillo Espejo</b><span>Acabado de Alta Gama</span></div>
-        <div><b>Abono Seguro</b><span>Lo confirmas con tu asesora por WhatsApp</span></div>
-        <div><b>Asesoría Directa</b><span>Con Julie Valencia</span></div>
-      </div>
-    </div>
-  </section>
-<section class="doc-f"><h2>¿Prefieres hablar con una asesora?</h2><div class="doc-b sedelocal"><a class="btn-o" href="https://wa.me/573043588180">Agendar cita por WhatsApp</a></div><nav class="doc-o" aria-label="Más información"><a href="alisados.html">Alisados</a><a href="index.html#terapias">Terapias</a><a href="diagnostico-productos.html">Test de productos</a></nav></section>
-</main>
+<main class="qz2 dz-main dz-sal"><div class="dz-ab"><section class="dz-hero"><nav class="dz-mi" aria-label="Ruta"><a href="index.html">Inicio</a> / <span aria-current="page">Test del salón</span></nav><h1 class="dz-h"><span class="dz-m">tu valoración capilar:</span> <span class="dz-p">¿qué le va a tu cabello?</span></h1><p class="qz-lead dz-ba">Toca 3 respuestas y mira tu servicio, su precio y cuánto toma. En tu cita, el diagnóstico lo confirma.</p><div class="dz-go dz-go--c"><a href="https://maps.app.goo.gl/WpeYPMuyPrf6tCqq6" rel="noopener"><b>4,9</b> ★ Tunja <span>56 opiniones en Google</span></a><a href="https://www.google.com/maps/search/?api=1&query=Julie+Alisados+Moniquira+Edificio+Monaco" rel="noopener"><b>5,0</b> ★ Moniquirá <span>173 opiniones en Google</span></a></div><img class="dz-vit" src="hero-saludable-clientas-v1.webp" width="1156" height="790" alt="Dos clientas reales de Julie Alisados con Alisado Saludable" decoding="async"></section><section class="qz-sec"><div class="hair-quiz-card"><div class="quiz-progress-bar"><div class="quiz-progress-fill" id="serviceProgressFill" style="width:33%"></div></div><div class="quiz-step active" id="serviceStep1"><p class="qz-p">Paso 1 de 3</p><h2>¿Qué quieres para tu cabello?</h2><div class="dz-fo"><button type="button" onclick="selectServiceGoal('liso_espejo')"><img src="tarjeta-saludable-negro-v2.webp" alt="" width="300" height="300" decoding="async"><span><b>Liso, suave y con brillo</b><i>adiós a la plancha de cada mañana</i></span></button><button type="button" onclick="selectServiceGoal('control_frizz')"><img src="terapia-disciplinantes-clienta-v1.webp" alt="" width="300" height="300" decoding="async"><span><b>Menos frizz y volumen</b><i>mis ondas más sueltas, sin quedar lisa</i></span></button><button type="button" onclick="selectServiceGoal('reparacion')"><img src="terapia-restauradoras-clienta-v1.webp" alt="" width="300" height="300" decoding="async"><span><b>Recuperarlo del maltrato</b><i>por tinte, mechas, decoloración o calor</i></span></button><button type="button" onclick="selectServiceGoal('hidratacion')"><img src="terapia-hidratantes-clienta-v1.webp" alt="" width="300" height="300" decoding="async"><span><b>Hidratarlo</b><i>está reseco u opaco</i></span></button><button type="button" onclick="selectServiceGoal('nutricion')"><img src="terapia-nutritivas-clienta-v1.webp" alt="" width="300" height="300" decoding="async"><span><b>Nutrirlo</b><i>le falta suavidad y movimiento</i></span></button><button type="button" onclick="selectServiceGoal('raiz')"><img src="tarjeta-retoque-raiz-v2.webp" alt="" width="300" height="300" decoding="async"><span><b>Emparejar mi raíz</b><i>ya tengo alisado y me creció</i></span></button></div><p class="dz-pie">Fotos de clientas reales.</p></div><div class="quiz-step" id="serviceStepHoy"><button type="button" class="qz-atras" onclick="qzAtras('serviceStepHoy','serviceStep1',33)">← Atrás</button><p class="qz-p">Paso 2 de 3</p><h2>¿Cómo está hoy?</h2><p>Escoge lo que más pesa en tu cabello:</p><div class="quiz-options-grid"><button type="button" class="quiz-opt-btn" onclick="selectServiceHoy('natural')"><span class="quiz-opt-title">Natural</span><span class="quiz-opt-sub">sin tinte ni procesos</span></button><button type="button" class="quiz-opt-btn" onclick="selectServiceHoy('tinte')"><span class="quiz-opt-title">Con tinte</span><span class="quiz-opt-sub">de un solo tono o para canas</span></button><button type="button" class="quiz-opt-btn" onclick="selectServiceHoy('decolorado')"><span class="quiz-opt-title">Con mechas o decoloración</span><span class="quiz-opt-sub">balayage, rubio o aclarado</span></button><button type="button" class="quiz-opt-btn" onclick="selectServiceHoy('alisado')"><span class="quiz-opt-title">Con alisado</span><span class="quiz-opt-sub">de aquí o de otro lugar</span></button><button type="button" class="quiz-opt-btn" onclick="selectServiceHoy('afro')"><span class="quiz-opt-title">Afro o muy rizado</span><span class="quiz-opt-sub">hebra muy crespa</span></button></div></div><div class="quiz-step" id="serviceStep2"><button type="button" class="qz-atras" onclick="serviceAnswers.key === 'raiz' ? restartServiceQuiz() : qzAtras('serviceStep2','serviceStepHoy',66)">← Atrás</button><p class="qz-p">Paso 3 de 3</p><h2>¿Qué sede te queda mejor?</h2><p>Lunes a sábado, de 8:00 a. m. a 7:00 p. m., con cita previa.</p><div class="quiz-options-grid"><button type="button" class="quiz-opt-btn" onclick="selectServiceLocation('Tunja')"><span class="quiz-opt-title">Tunja</span><span class="quiz-opt-sub">Av. Olímpica #190, Pasaje Boulevard, Local 140</span></button><button type="button" class="quiz-opt-btn" onclick="selectServiceLocation('Moniquirá')"><span class="quiz-opt-title">Moniquirá</span><span class="quiz-opt-sub">Carrera 6 #18-68, Centro</span></button></div></div><div class="quiz-step" id="serviceResultStep"><div class="dz-re"><img id="srFoto" src="tarjeta-saludable-negro-v2.webp" width="600" height="600" alt="" decoding="async"><div class="dz-re__t"><span class="quiz-result-badge">Tu servicio recomendado</span><h2 id="serviceResultTitle" tabindex="-1"></h2><p class="dz-pc" id="srPrecio"></p><p id="serviceResultDesc"></p><p class="dz-av" id="srNota" hidden></p></div></div>
+<ul class="qz-inc"><li>Diagnóstico capilar incluido con tu servicio</li><li>Sin formol</li><li id="srSede"></li><li>Apartas tu cupo con $30.000, que se descuentan de tu servicio</li></ul>
+<button type="button" onclick="submitServiceBooking()" id="serviceWaBtn" class="btn-quiz-wa">Agendar mi cita</button>
+<p class="qz-mas"><a id="serviceResultLink" href="alisados.html">Ver el servicio</a><button type="button" onclick="restartServiceQuiz()" class="qz-restart">Cambiar respuestas</button></p><p class="dz-pie" id="srAst">*Precio del mes, hasta el 31 de enero de 2027. Aplican <a href="promociones-condiciones.html">Términos y condiciones</a>.</p></div></div></section></div><section class="dz-s dz-ci"><h2 class="dz-h"><span class="dz-m">y después del test</span> <span class="dz-p">así es tu cita</span></h2><div class="dz-ci__g"><figure class="rv" data-v="diagnostico-paso-a-paso-v1"><img src="diagnostico-paso-a-paso-v1.webp" width="576" height="1024" loading="lazy" decoding="async" alt="Diagnóstico capilar paso a paso en el salón Julie Alisados"></figure><ol class="dz-pa"><li><b>Nos escribes</b><span>Con tu resultado del test ya sabemos por dónde empezar. Escogemos día, hora y sede.</span></li><li><b>Miramos tu cabello</b><span>Elasticidad, porosidad, historial químico y resistencia. Si hoy no está listo para el servicio, te lo decimos.</span></li><li><b>Hacemos tu servicio</b><span>Con técnicas propias y personalizadas, sin formol y con calma.</span></li><li><b>Compruebas tu resultado</b><span>Lavamos y secamos tu cabello antes de que te vayas, y te llevas tu plan de cuidado en casa.</span></li></ol></div></section><section class="dz-s dz-pr" id="opiniones"><h2 class="dz-h"><span class="dz-m">clientas reales,</span> <span class="dz-p">resultados reales</span></h2><div class="dz-pr__g"><figure class="rv" data-v="resultado-real-castano-oscuro-v1"><img src="resultado-real-castano-oscuro-v1.webp" width="576" height="1024" loading="lazy" decoding="async" alt="Clienta real de Julie Alisados con Alisado Saludable: cabello castaño oscuro largo, liso y con brillo"><figcaption>Clienta real · Alisado Saludable</figcaption></figure><div class="dz-pr__t"><span class="dz-es" aria-label="5 estrellas">★★★★★</span><blockquote>“Estaba cansada de tanto friss en mi cabello no pude tomar mejor elección que visitar a juli alisados y dejar que me consintieran lo recomiendo con un rotundo siii 🫶🏻💜💜”</blockquote><p class="dz-q">Laura M. · opinión en Google</p><p>¿Quieres ver casos como el tuyo? Mira a nuestras clientas en <a href="https://www.tiktok.com/@juliealisados" rel="noopener">TikTok</a>.</p><div class="dz-go"><a href="https://maps.app.goo.gl/WpeYPMuyPrf6tCqq6" rel="noopener"><b>4,9</b> ★ Tunja <span>56 opiniones en Google</span></a><a href="https://www.google.com/maps/search/?api=1&query=Julie+Alisados+Moniquira+Edificio+Monaco" rel="noopener"><b>5,0</b> ★ Moniquirá <span>173 opiniones en Google</span></a></div></div></div></section><section class="dz-s dz-du"><h2 class="dz-h"><span class="dz-m">antes de agendar</span> <span class="dz-p">resuelve tu duda</span></h2><div class="doc-q"><details><summary>¿El test reemplaza el diagnóstico?</summary><p>No. El test te orienta; el diagnóstico lo hacemos en tu cita, con tu cabello en las manos, y va incluido con el servicio.</p></details><details><summary>¿Cuánto pago según mi largo?</summary><p>Puedes verlo antes de agendar en los <a href="promociones-condiciones.html">precios del mes</a>. Tu valor definitivo lo sabes en el diagnóstico, antes de empezar.</p></details><details><summary>¿Y si tengo que cambiar mi cita?</summary><p>Avísanos con mínimo 48 horas y no pierdes tu abono. Lee las <a href="politica-servicio.html">condiciones</a>.</p></details><details><summary>¿Cómo puedo pagar?</summary><p>Efectivo, transferencia (Nequi, Daviplata, Bre-B), tarjetas débito y crédito, o a cuotas con Addi. Con Addi pagas la tarifa regular de salón e incluimos todos los obsequios de la promoción.</p></details></div><p class="dz-c"><a href="preguntas-frecuentes.html">Ver todas las preguntas</a></p></section><section class="doc-f dz-fin"><h2>¿Prefieres hablar con una asesora?</h2><p>Escoge tu sede y te ayudamos a decidir.</p><div class="doc-b"><a class="dz-b" href="https://wa.me/573043588180?text=%C2%A1Hola%2C%20Julie%20Alisados%21%20Quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20el%20alisado%20en%20la%20sede%20Tunja">Agendar en Tunja</a><a class="dz-b" href="https://wa.me/573043588180?text=%C2%A1Hola%2C%20Julie%20Alisados%21%20Quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20el%20alisado%20en%20la%20sede%20Moniquir%C3%A1">Agendar en Moniquirá</a></div><nav class="doc-o" aria-label="Más información"><a href="alisados.html">Alisados</a><a href="index.html#terapias">Terapias</a><a href="diagnostico-productos.html">Test de productos</a></nav></section></main>
 
 <script>
 
         function qzSube() { var c = document.querySelector('.hair-quiz-card'); if (c && c.getBoundingClientRect().top < 0) window.scrollTo({ top: c.getBoundingClientRect().top + window.pageYOffset - 100, behavior: 'smooth' }); }
         function qzAtras(de, a, pct) { document.getElementById(de).classList.remove('active'); document.getElementById(a).classList.add('active'); var f = document.querySelector('.quiz-progress-fill'); if (f) f.style.width = pct + '%'; qzSube(); }
-        var SERVICIOS = {
-            liso_espejo: { n: 'Alisado Saludable', u: 'alisado-saludable.html', d: 'El liso brillante y suave que siempre quisiste, con JA Silk Protein Complex. Hasta 100 % liso, según el estado de tu cabello, con una duración aproximada de 4 a 6 meses según tus cuidados.' },
-            control_frizz: { n: 'Terapias Disciplinantes', u: 'terapias-disciplinantes.html', d: 'Menos frizz, ondas más sueltas y un cabello suave y más fácil de peinar. Y si además lo quieres liso, tu opción es el Alisado Saludable.' },
-            reparacion: { n: 'Terapias Restauradoras', u: 'terapias-restauradoras.html', d: 'R.C.P. y Emulsión Zero le devuelven a tu cabello lípidos, proteína y aminoácidos, para mejorar su apariencia, su suavidad y su resistencia.' },
-            afro_crespo: { n: 'Alisado Saludable', u: 'alisado-saludable.html', d: 'Un liso brillante, suave y fácil de peinar, también para cabello afro o muy rizado. Tu valor se define en el diagnóstico, según la condición, el largo y la abundancia de tu cabello.' }
-        };
-        var serviceAnswers = { key: 'liso_espejo', goal: 'Liso Total y Brillo Espejo', location: 'Tunja' };
-
-        function selectServiceGoal(goalKey, goalTitle) {
-            serviceAnswers.goal = goalTitle;
-            serviceAnswers.key = goalKey;
-            var fill = document.getElementById('serviceProgressFill');
-            document.getElementById('serviceStep1').classList.remove('active');
-            document.getElementById('serviceStep2').classList.add('active');
-            if (fill) fill.style.width = '100%';
-            qzSube();
-        }
-
-        function selectServiceLocation(loc) {
-            serviceAnswers.location = loc;
-            document.getElementById('serviceStep2').classList.remove('active');
-            document.getElementById('serviceResultStep').classList.add('active');
-            
-            var titleEl = document.getElementById('serviceResultTitle');
-            var srv = SERVICIOS[serviceAnswers.key];
-            if (titleEl) titleEl.textContent = srv.n;
-            document.getElementById('serviceResultDesc').textContent = srv.d;
-            var lk = document.getElementById('serviceResultLink'); lk.href = srv.u; lk.textContent = 'Conocer ' + srv.n;
-            var locEl = document.getElementById('serviceResultLocation');
-            if (locEl) locEl.textContent = "Sede seleccionada: Sede " + loc;
-            qzSube();
-        }
-
-        function restartServiceQuiz() {
-            serviceAnswers = { key: 'liso_espejo', goal: 'Liso Total y Brillo Espejo', location: 'Tunja' };
-            document.getElementById('serviceResultStep').classList.remove('active');
-            document.getElementById('serviceStep2').classList.remove('active');
-            document.getElementById('serviceStep1').classList.add('active');
-            var fill = document.getElementById('serviceProgressFill');
-            if (fill) fill.style.width = '50%';
-        }
-
-        function submitServiceBooking() {
+        var SERVICIOS = {"liso_espejo": {"n": "Alisado Saludable", "u": "alisado-saludable.html", "f": "tarjeta-saludable-negro-v2", "p": "desde $200.000*", "h": "6 a 8 horas · dura de 4 a 6 meses", "d": "Liso, suave y con brillo, con JA Silk Protein Complex. Hasta 100 % liso, según tu diagnóstico."}, "control_frizz": {"n": "Terapias Disciplinantes", "u": "terapias-disciplinantes.html", "f": "terapia-disciplinantes-clienta-v1", "p": "desde $150.000*", "h": "3 a 4 horas", "d": "Menos frizz, ondas más sueltas y un cabello suave y más fácil de peinar."}, "reparacion": {"n": "Terapias Restauradoras", "u": "terapias-restauradoras.html", "f": "terapia-restauradoras-clienta-v1", "p": "Emulsión Zero desde $170.000*", "h": "3 a 4 horas", "d": "R.C.P. y Emulsión Zero le devuelven lípidos, proteína y aminoácidos, para mejorar su apariencia, su suavidad y su resistencia."}, "hidratacion": {"n": "Terapias de Hidratación", "u": "terapias-hidratantes.html", "f": "terapia-hidratantes-clienta-v1", "p": "Hidra-Complex 2x1: $120.000 las dos*", "h": "2 a 3 horas", "d": "Para que tu cabello reseco recupere suavidad y brillo."}, "nutricion": {"n": "Terapias de Nutrición", "u": "terapias-nutritivas.html", "f": "terapia-nutritivas-clienta-v1", "p": "tu precio, por WhatsApp", "h": "2 a 3 horas", "d": "Más suavidad y movimiento, para un cabello más manejable y resistente."}, "raiz": {"n": "Retoque de Raíz", "u": "retoque-de-raiz.html", "f": "tarjeta-retoque-raiz-v2", "p": "$170.000*", "h": "4 a 5 horas", "d": "Alineamos solo el crecimiento nuevo de tu raíz, para igualarlo al resto de tu cabello liso."}};
+ var METAS = {"liso_espejo": "Liso, suave y con brillo", "control_frizz": "Menos frizz y volumen", "reparacion": "Recuperarlo del maltrato", "hidratacion": "Hidratarlo", "nutricion": "Nutrirlo", "raiz": "Emparejar mi raíz"}, HOY = {"natural": "Natural", "tinte": "Con tinte", "decolorado": "Con mechas o decoloración", "alisado": "Con alisado", "afro": "Afro o muy rizado"};
+ /* Tiempos entre color y alisado: los mismos de Preguntas frecuentes. */
+ function notaServicio(m, h) {
+ if (m === 'raiz') return 'Es para clientas de Alisado Saludable, hasta el mes 4 desde su último alisado. ¿El tuyo fue otro o ya pasó ese tiempo? Entonces te va el <a href="alisado-saludable.html">Alisado Saludable</a>, desde $200.000*.';
+ if (h === 'afro') return 'En cabello afro tu precio se define en el diagnóstico, según la condición, el largo y la abundancia de tu cabello.';
+ if (m === 'liso_espejo' && h === 'decolorado') return 'Entre tu decoloración y tu alisado deben pasar 30 días. ¿Quedó muy sensible? Primero lo consentimos con una <a href="terapias-restauradoras.html">Terapia Restauradora</a> y lo alisamos cuando esté listo.';
+ if (m === 'liso_espejo' && h === 'tinte') return '¿Piensas tinturarte otra vez? Primero tu alisado y, a los 20 días, el tinte sin amoníaco.';
+ if (m === 'liso_espejo' && h === 'alisado') return '¿Tu último alisado fue el Saludable, con nosotras y hace menos de 4 meses? Te basta un <a href="retoque-de-raiz.html">Retoque de Raíz</a>, por $170.000*.';
+ if (m === 'control_frizz' && h === 'decolorado') return 'Con mechas o decoloración, pregunta por <a href="terapias-restauradoras.html">Emulsión Zero</a>: restaura el cabello maltratado y disciplina el frizz en la misma cita.';
+ if (m === 'control_frizz') return '¿Además lo quieres liso? Tu opción es el <a href="alisado-saludable.html">Alisado Saludable</a>.';
+ return '';
+ }
+ var serviceAnswers = { key: '', hoy: '', location: '' };
+ function qzPaso(a, pct) { document.querySelectorAll('.quiz-step').forEach(function (e) { e.classList.toggle('active', e.id === a); }); document.getElementById('serviceProgressFill').style.width = pct + '%'; qzSube(); }
+ function selectServiceGoal(k) { serviceAnswers.key = k; if (k === 'raiz') { selectServiceHoy('alisado'); return; } qzPaso('serviceStepHoy', 66); }
+ function selectServiceHoy(h) { serviceAnswers.hoy = h; qzPaso('serviceStep2', 90); }
+ function selectServiceLocation(loc) {
+ serviceAnswers.location = loc;
+ var a = serviceAnswers, s = SERVICIOS[a.key], afro = a.hoy === 'afro' && a.key !== 'raiz', g = function (i) { return document.getElementById(i); }, nota = notaServicio(a.key, a.hoy), p = afro ? 'tu precio, en el diagnóstico' : s.p;
+ g('srFoto').src = s.f + '.webp'; g('serviceResultTitle').textContent = s.n; g('serviceResultDesc').textContent = s.d;
+ g('srPrecio').innerHTML = '<b></b><span></span>'; g('srPrecio').firstChild.textContent = p; g('srPrecio').lastChild.textContent = s.h;
+ g('srNota').innerHTML = nota; g('srNota').hidden = !nota; g('srAst').hidden = (p + nota).indexOf('*') < 0;
+ g('srSede').textContent = 'En nuestra sede ' + loc;
+ var lk = g('serviceResultLink'); lk.href = s.u; lk.textContent = 'Conocer ' + s.n;
+ g('serviceWaBtn').classList.toggle('dz-fuc', a.key === 'liso_espejo');
+ qzPaso('serviceResultStep', 100); g('serviceResultTitle').focus({ preventScroll: true });
+ if (typeof gtag === 'function') gtag('event', 'test_salon_resultado', { servicio: s.n });
+ }
+ function restartServiceQuiz() { serviceAnswers = { key: '', hoy: '', location: '' }; qzPaso('serviceStep1', 33); }
+ function submitServiceBooking() {
             // 1. Aviso de test terminado, sin datos personales (la conversion de Google Ads la reporta solo wa.html)
             if (typeof fbq === 'function') {
-                fbq('track', 'Lead', { content_name: serviceAnswers.goal, sede: serviceAnswers.location });
+                fbq('track', 'Lead', { content_name: METAS[serviceAnswers.key], sede: serviceAnswers.location });
             }
             if (typeof gtag === 'function') {
                 gtag('event', 'test_salon_enviado', { event_category: 'SalonBooking', event_label: serviceAnswers.location });
             }
             if (typeof ttq === 'function') {
-                ttq.track('SubmitForm', { content_name: serviceAnswers.goal });
+                ttq.track('SubmitForm', { content_name: METAS[serviceAnswers.key] });
                 ttq.track('CompleteRegistration');
             }
 
             // 2. Mensaje para WhatsApp: solo lo que quiere lograr, sin foto ni datos personales
             var waMsg = "¡Hola, Julie Alisados! 👋🌸\n" +
                 "Quiero más información. Hice el test del salón en la web:\n\n" +
-                "• *Lo que deseo lograr:* " + serviceAnswers.goal + "\n" +
-                "• *Servicio recomendado:* " + SERVICIOS[serviceAnswers.key].n + "\n" +
+                "• *Lo que deseo lograr:* " + METAS[serviceAnswers.key] + "\n" +
+                "• *Mi cabello hoy:* " + HOY[serviceAnswers.hoy] + "\n" +
+ "• *Servicio recomendado:* " + SERVICIOS[serviceAnswers.key].n + "\n" +
                 "• *Sede que deseo visitar:* Sede " + serviceAnswers.location;
 
             var rawWa = "https://wa.me/573043588180?text=" + encodeURIComponent(waMsg);
@@ -769,6 +606,8 @@ document.querySelectorAll('.fade').forEach(function(el){io.observe(el)});
 <script>(function(){var s=document.querySelectorAll("#v3-anuncio span"),i=0;if(s.length>1)setInterval(function(){s[i].classList.remove("on");i=(i+1)%s.length;s[i].classList.add("on")},5000);var d=document.getElementById("v3-drawer"),b=document.getElementById("v3-burger"),c=document.getElementById("v3-cerrar");if(b&&d){b.onclick=function(){d.classList.add("open")};c.onclick=function(){d.classList.remove("open")};d.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){d.classList.remove("open")})})}})();</script>
 <script src="js/cabecera-compacta.js?v=20261227v" defer></script>
 <script src="/js/sitio-compacto.js?v=20261228b" defer></script>
+<script defer src="js/resultados-video.js?v=20261227w"></script>
+<script defer src="js/ver-en-red.js?v=20261230r"></script>
 </body></html>
 
 <script>(function(){var h=document.getElementById("minibar");function f(){if(h)h.classList.toggle("on",window.scrollY>280)}window.addEventListener("scroll",f,{passive:true});f()})();</script>

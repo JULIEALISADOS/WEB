@@ -1,0 +1,192 @@
+/* Preguntas frecuentes y los dos tests (30-dic-2026). Titulos negros: son paginas de ayuda (regla del fucsia). */
+html body.dz .dz-main{max-width:1180px;margin:0 auto;padding:22px 24px 0;box-sizing:border-box;font:400 16px/1.6 Lato,Arial,sans-serif;color:#111}
+html body.dz [hidden]{display:none!important}
+html body.dz .dz-h{margin:0 0 24px!important;padding:0!important;border:0!important;font:900 40px/1.05 "Playfair Display",Georgia,serif!important;letter-spacing:-.02em;text-align:center;text-wrap:balance;color:#111;max-width:none}
+html body.dz h1.dz-h{font-size:50px!important;margin-bottom:14px!important}
+html body.dz .dz-m{display:block;font:400 30px/1.05 "Oooh Baby",Yellowtail,cursive;letter-spacing:0;-webkit-text-stroke:.024em currentColor}
+html body.dz .dz-p{display:block}
+html body.dz .dz-main .dz-hero{padding:0;background:none;text-align:center}
+html body.dz .dz-mi{font-size:14px;margin:0 0 18px;color:#555}
+html body.dz .dz-main .dz-mi a,html body.dz .dz-main p a,html body.dz .dz-av a{color:#111;text-decoration:underline;text-underline-offset:3px}
+html body.dz .dz-main .dz-ba{font-size:18px;line-height:1.5;max-width:560px;margin:0 auto 20px;color:#333}
+html body.dz .dz-s{padding:72px 0 0;margin:0}
+html body.dz .dz-c,html body.dz .dz-pie{text-align:center}
+html body.dz .dz-main .dz-pie,html body.dz .dz-main .dz-ast{font-size:13px;color:#555;margin:14px 0 0}
+html body.dz .dz-main a.dz-b,html body.dz .dz-main button.dz-b{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;box-sizing:border-box;background:#111;border:1px solid #111;color:#fff;font:700 15px/1.2 Lato,Arial,sans-serif;letter-spacing:0;text-transform:none;text-decoration:none;cursor:pointer}
+html body.dz .dz-main a.dz-b--o,html body.dz .dz-main button.dz-b--o{background:#fff;color:#111}
+html body.dz .dz-main button.dz-b:disabled{opacity:.45;cursor:default}
+html body.dz :is(a,button,input,summary,select):focus-visible{outline:3px solid #FF3D9A;outline-offset:2px}
+/* nota de Google */
+html body.dz .dz-go{display:flex;flex-wrap:wrap;gap:12px 26px}
+html body.dz .dz-go a{color:#111;text-decoration:none;font-size:15px;line-height:1.35;padding:4px 0}
+html body.dz .dz-go b{font:900 24px/1 "Playfair Display",Georgia,serif}
+html body.dz .dz-go span{display:block;font-size:13px;color:#555;text-decoration:underline;text-underline-offset:3px}
+html body.dz .dz-go--c{justify-content:center}
+html body.dz .dz-es{color:#111;letter-spacing:3px;font-size:18px}
+html body.dz .dz-main blockquote{margin:10px 0;padding:0;border:0;background:none;font:400 italic 22px/1.42 "Playfair Display",Georgia,serif;color:#111}
+html body.dz .dz-main .dz-q{font-size:14px;color:#555;margin:0 0 18px}
+html body.dz .dz-op{max-width:720px;margin:0 auto;text-align:center}
+/* videos */
+html body.dz .rv{position:relative;margin:0;overflow:hidden;background:#FAF7F3;aspect-ratio:9/16}
+html body.dz .rv img,html body.dz .rv video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+html body.dz .rv video{opacity:0;transition:opacity .3s}
+html body.dz .rv button{position:absolute;right:10px;bottom:10px;z-index:3;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:rgba(17,17,17,.6);color:#fff;font:700 14px/44px Arial,sans-serif;cursor:pointer}
+html body.dz .dz-pr__g,html body.dz .dz-ci__g{display:grid;grid-template-columns:320px minmax(0,520px);gap:56px;justify-content:center;align-items:center}
+html body.dz .dz-pr .rv{aspect-ratio:3/4}
+/* preguntas */
+html body.dz .dz-bus{position:relative;max-width:560px;margin:0 auto}
+html body.dz .dz-bus label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+html body.dz .dz-bus input{width:100%;height:58px;box-sizing:border-box;padding:0 18px;border:1px solid #111;border-radius:0;background:#fff;font:400 18px/1 Lato,Arial,sans-serif;color:#111;-webkit-appearance:none;appearance:none}
+html body.dz .dz-bus input::placeholder{color:#666}
+html body.dz .dz-main #dzn{min-height:20px;margin:8px 0 0;font-size:14px}
+html body.dz .dz-top{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0 60px;padding:0}
+html body.dz .dz-top a{display:flex;flex-direction:column;gap:8px;padding:22px 20px;background:#FAF7F3;color:#111;text-decoration:none}
+html body.dz .dz-top b{font:900 23px/1.1 "Playfair Display",Georgia,serif}
+html body.dz .dz-top span{font-size:15px;line-height:1.45;color:#333}
+html body.dz .dz-top i{margin-top:auto;font:700 14px/1.4 Lato,Arial,sans-serif;text-decoration:underline;text-underline-offset:3px}
+html body.dz .dz-main .doc-a{background:none;padding:0}
+html body.dz .dz-te a{display:block;padding:12px 0;border-bottom:1px solid #E5E1DB;color:#111;text-decoration:none;font-size:15px}
+html body.dz .dz-te a:hover{text-decoration:underline}
+html body.dz .doc-q details>span[id]{scroll-margin-top:170px}
+html body.dz.dz-buscando .dz-top{display:none}
+html body.dz.dz-buscando .doc-q{display:flex;flex-direction:column;margin-top:0}
+html body.dz.dz-buscando .doc-q h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+html body.dz.dz-buscando .doc-l{margin-top:26px}
+html body.dz .doc-q ol{margin:0 0 12px;padding-left:22px}
+html body.dz .dz-du .doc-q{max-width:760px;margin:0 auto;border-top:1px solid #E5E1DB}
+html body.dz .dz-du details p{margin:0 0 14px}
+html body.dz .dz-du .dz-ol{display:grid;gap:12px;list-style-position:outside}
+html body.dz .dz-du ul.dz-ol{list-style:none;padding:0}
+html body.dz .dz-ol b{display:block}
+html body.dz .dz-ol p{margin:0!important}
+html body.dz .dz-main .dz-fin{margin:72px calc(50% - 50vw) 0;padding:56px 24px;background:#FAF7F3;text-align:center}
+html body.dz .dz-main .dz-fin h2{font:900 32px/1.12 "Playfair Display",Georgia,serif;margin:0 0 10px;color:#111}
+html body.dz .dz-main .dz-fin>p{max-width:560px;margin:0 auto 20px}
+/* tests */
+html body.dz .dz-ab{display:grid;grid-template-columns:minmax(0,430px) minmax(0,1fr);gap:56px;align-items:start}
+html body.dz-test .dz-ab .dz-hero{position:sticky;top:120px;text-align:left}
+html body.dz-test .dz-ab .dz-hero .dz-h{text-align:left}
+html body.dz-test .dz-ab .dz-ba{margin-left:0;text-align:left}
+html body.dz-test .dz-ab .dz-go--c{justify-content:flex-start}
+html body.dz .dz-vit{display:block;width:100%;height:auto}
+html body.dz-test .dz-main .qz-sec{padding:0}
+html body.dz-test .dz-main .hair-quiz-card{max-width:none;padding:30px;min-height:560px;box-sizing:border-box}
+html body.dz-test .dz-main .quiz-step h2{font:900 32px/1.1 "Playfair Display",Georgia,serif;letter-spacing:-.01em;margin:0 0 14px;outline:0}
+html body.dz-test .quiz-opt-btn{color:#111}
+html body.dz .dz-fo{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+html body.dz .dz-fo button{display:flex;flex-direction:column;padding:0;border:1px solid #D9D4CC;border-radius:0;background:#fff;color:#111;text-align:left;cursor:pointer;font-family:Lato,Arial,sans-serif}
+html body.dz .dz-fo button:hover{border-color:#111;box-shadow:inset 0 0 0 1px #111}
+html body.dz .dz-fo img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 30%}
+html body.dz .dz-fo span{padding:12px 12px 14px}
+html body.dz .dz-fo b{display:block;font:900 18px/1.15 "Playfair Display",Georgia,serif}
+html body.dz .dz-fo i{display:block;margin-top:5px;font:400 14px/1.35 Lato,Arial,sans-serif;color:#444}
+html body.dz .dz-re{display:grid;grid-template-columns:240px 1fr;gap:24px;margin-bottom:18px}
+html body.dz .dz-re>img{width:100%;height:100%;min-height:300px;object-fit:cover;object-position:50% 25%}
+html body.dz .dz-re__t p{margin:0 0 12px}
+html body.dz .dz-main .dz-pc{font-size:16px;line-height:1.4}
+html body.dz .dz-pc b{display:block;font:900 23px/1.2 "Playfair Display",Georgia,serif}
+html body.dz .dz-main .dz-av{background:#fff;border-left:3px solid #111;padding:12px 14px;font-size:15px;line-height:1.5;margin:0}
+html body.dz .dz-main .qz-inc{margin:0 0 18px}
+html body.dz .dz-main .btn-quiz-wa{background:#111!important;color:#fff!important;border:1px solid #111!important;font:700 16px/1.2 Lato,Arial,sans-serif!important;text-decoration:none}
+html body.dz .dz-main .btn-quiz-wa.dz-fuc{background:#FF3D9A!important;border-color:#FF3D9A!important;color:#111!important}
+html body.dz .dz-main .qz-restart{background:none;border:0;padding:0;text-decoration:underline;font:400 15px/1.4 Lato,Arial,sans-serif;cursor:pointer}
+html body.dz .dz-main .qz-mas{margin:10px 0 0}
+html body.dz .dz-pa{list-style:none;counter-reset:p;margin:0;padding:0}
+html body.dz .dz-pa li{counter-increment:p;position:relative;padding:0 0 26px 58px}
+html body.dz .dz-pa li::before{content:counter(p);position:absolute;left:0;top:-6px;font:900 40px/1 "Playfair Display",Georgia,serif}
+html body.dz .dz-pa b{display:block;font:900 22px/1.2 "Playfair Display",Georgia,serif;margin-bottom:4px}
+html body.dz .dz-ug__g{display:grid;grid-template-columns:repeat(3,minmax(0,260px));gap:20px;justify-content:center}
+html body.dz .dz-ug__g>div>a{display:block;padding:12px 0;color:#111;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+/* rutina */
+html body.dz .dz-mo{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}
+html body.dz .dz-mo:empty{display:none}
+html body.dz .dz-mo button{padding:14px;border:1px solid #D9D4CC;border-radius:0;background:#fff;color:#111;text-align:left;font:400 14px/1.35 Lato,Arial,sans-serif;cursor:pointer}
+html body.dz .dz-mo b{display:block;font:900 18px/1.2 "Playfair Display",Georgia,serif;margin-bottom:3px}
+html body.dz .dz-mo button[aria-pressed=true]{border-color:#111;box-shadow:inset 0 0 0 1px #111}
+html body.dz .dz-main #quizResultIncludes{padding:0 16px;background:#fff;margin-bottom:16px}
+html body.dz .dz-fi{display:grid;grid-template-columns:26px 1fr;gap:0 12px;padding:16px 0;border-bottom:1px solid #E5E1DB}
+html body.dz .dz-fi input{width:24px;height:24px;margin:4px 0 0;accent-color:#111}
+html body.dz .dz-fi label{display:flex;gap:14px;cursor:pointer}
+html body.dz .dz-main .dz-fi label img{width:72px!important;height:96px!important;object-fit:cover;flex:none}
+html body.dz .dz-fi label b{display:block;font:700 16px/1.3 Lato,Arial,sans-serif}
+html body.dz .dz-fi label i{display:block;font-style:normal;font-size:14px;margin:2px 0 6px}
+html body.dz .dz-fi label i strong{white-space:nowrap}
+html body.dz .dz-fi label em{display:block;font-style:normal;font-size:14px;line-height:1.45;color:#444}
+html body.dz .dz-fi>a{grid-column:2;padding-left:0!important;margin-left:86px;padding:6px 0;font-size:14px;color:#111;text-decoration:underline;text-underline-offset:3px;justify-self:start}
+html body.dz .dz-ot{border-bottom:1px solid #E5E1DB}
+html body.dz .dz-ot>summary{position:relative;padding:17px 36px 17px 0;font:700 16px/1.3 Lato,Arial,sans-serif;cursor:pointer;list-style:none}
+html body.dz .dz-ot>summary::-webkit-details-marker{display:none}
+html body.dz .dz-ot>summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);font:400 24px/1 Lato,Arial,sans-serif}
+html body.dz .dz-ot[open]>summary::after{content:"\2212"}
+html body.dz .dz-ot .dz-fi:last-child{border:0}
+html body.dz .dz-ot ol{margin:0 0 16px;padding-left:20px;font-size:15px;line-height:1.55}
+html body.dz .dz-to{padding:18px 0}
+html body.dz .dz-to>label{font-weight:700}
+html body.dz .dz-main .dz-to select{width:100%;min-height:48px;margin:6px 0 14px;padding:0 12px;border:1px solid #111!important;background:#fff;color:#111;font-size:16px}
+html body.dz .dz-main .dz-to p{display:flex;justify-content:space-between;gap:12px;margin:0 0 6px}
+html body.dz .dz-to p strong{text-align:right;white-space:nowrap}
+html body.dz .dz-main .dz-to__t{border-top:1px solid #111;padding-top:10px;margin-top:10px;font-size:20px}
+html body.dz .dz-to #quizTotalNote{font-size:14px}
+html body.dz .dz-to #quizWeightNote{font-size:13px;line-height:1.5;color:#555;margin-top:6px}
+html body.dz .dz-main #quizCart{width:100%;margin-top:10px}
+html body.dz .dz-ba{text-wrap:balance}
+html body.dz .dz-vit{margin-top:22px}
+html body.dz .rv figcaption{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:38px 14px 14px 68px;text-align:right;background:linear-gradient(transparent,rgba(17,17,17,.7));color:#fff;font:700 14px/1.3 Lato,Arial,sans-serif}
+html body.dz .dz-main .dz-c{margin:22px 0 0}
+html body.dz .dz-main .dz-pr__t>p:not(.dz-q){margin:0 0 18px}
+html body.dz .dz-re__t h2{margin-bottom:8px!important}
+html body.dz .dz-main .dz-re__t p,html body.dz .dz-main #quizResultDesc{margin:0 0 14px!important}
+html body.dz .dz-main .dz-re__t .dz-av{margin:0!important}
+html body.dz .dz-main .btn-quiz-wa{text-transform:none!important;letter-spacing:0!important;gap:6px}
+html body.dz .dz-main #quizWaBtn{position:sticky;bottom:14px;z-index:4}
+html body.dz .v3-pie a[href*="wa"]{padding-left:18px;padding-right:18px}
+@media(max-width:999px){
+html body.dz .dz-ab{grid-template-columns:1fr;gap:22px}
+html body.dz-test .dz-ab .dz-hero{position:static;text-align:center}
+html body.dz-test .dz-ab .dz-hero .dz-h,html body.dz-test .dz-ab .dz-ba{text-align:center}
+html body.dz-test .dz-ab .dz-ba{margin-left:auto}
+html body.dz-test .dz-ab .dz-go--c{justify-content:center}
+html body.dz .dz-vit{display:none}
+html body.dz .dz-top{grid-template-columns:1fr 1fr;margin-bottom:34px}
+html body.dz .dz-main .doc-a{position:sticky;top:56px;z-index:5;background:#fff;margin:0 -24px;overflow:hidden;max-height:none}
+html body.dz .dz-te{display:flex;gap:8px;overflow-x:auto;padding:10px 24px;scrollbar-width:none}
+html body.dz .dz-te::-webkit-scrollbar{display:none}
+html body.dz .dz-te a{flex:none;padding:11px 14px;border:1px solid #111;font-size:14px;line-height:1.2;white-space:nowrap}
+html body.dz .doc-l{gap:20px}
+html body.dz .doc-q details,html body.dz .dz-main .doc-c h2{scroll-margin-top:130px}
+}
+@media(max-width:767px){
+html body.dz .dz-main{padding:12px 20px 0}
+html body.dz .dz-mi{margin-bottom:12px}
+html body.dz h1.dz-h{font-size:36px!important}
+html body.dz .dz-h{font-size:31px!important;margin-bottom:16px!important}
+html body.dz .dz-m{font-size:25px}
+html body.dz .dz-main .dz-ba{font-size:16px;margin-bottom:14px}
+html body.dz .dz-s{padding-top:52px}
+html body.dz .dz-top{gap:10px;margin-top:10px}
+html body.dz .dz-top a{padding:16px 14px}
+html body.dz .dz-top b{font-size:19px}
+html body.dz .dz-top span{font-size:14px}
+html body.dz .dz-main .doc-a{margin:0 -20px}
+html body.dz .dz-te{padding:10px 20px}
+html body.dz-test .dz-main .hair-quiz-card{margin:0 -20px;padding:20px 20px 24px;min-height:0}
+html body.dz-test .dz-main .quiz-step h2{font-size:27px}
+html body.dz .dz-fo{grid-template-columns:1fr 1fr;gap:10px}
+html body.dz .dz-fo img{aspect-ratio:4/3}
+html body.dz .dz-fo b{font-size:17px}
+html body.dz .dz-re{grid-template-columns:1fr;gap:14px}
+html body.dz .dz-re>img{height:220px;min-height:0}
+html body.dz .dz-pr__g,html body.dz .dz-ci__g{grid-template-columns:1fr;gap:22px}
+html body.dz .dz-pr .rv,html body.dz .dz-ci .rv{width:min(100%,300px);margin:0 auto}
+html body.dz .dz-main blockquote{font-size:20px}
+html body.dz .dz-ug__g{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;justify-content:flex-start;gap:12px;margin:0 -20px;padding:0 20px;scrollbar-width:none}
+html body.dz .dz-ug__g>div{flex:0 0 64%;scroll-snap-align:center}
+html body.dz .dz-main .dz-fin{padding:44px 20px;margin-top:52px}
+html body.dz .dz-main .dz-fin h2{font-size:27px}
+html body.dz .dz-main .dz-fin .dz-b{width:100%}
+html body.dz .dz-main .dz-fi label img{width:60px!important;height:80px!important}
+html body.dz .dz-fi>a{margin-left:74px}
+html body.dz .dz-main #quizResultIncludes{padding:0 14px}
+}
+@media(max-width:767px){html body.dz:has(#quizResultStep.active) .wa-float{bottom:84px!important}}
+@media(max-width:360px){html body.dz h1.dz-h{font-size:31px!important}html body.dz .dz-fo b{font-size:15px}html body.dz .dz-mo b{font-size:16px}}
