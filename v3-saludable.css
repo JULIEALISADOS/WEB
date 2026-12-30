@@ -11,6 +11,7 @@ html body.sal .sl-de{margin:24px auto 12px!important}html body.sal .sl-de em{dis
 html body.sal .antes--v{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 html body.sal .antes--v figure{margin:0;width:auto;aspect-ratio:5/8;overflow:hidden;position:relative}
 html body.sal .antes--v figure img,html body.sal .antes--v figure video{width:100%!important;height:100%!important;object-fit:cover;aspect-ratio:auto}
+html body.sal .antes--v figure[data-v="video-alisado-saludable-v2"] button{top:12px!important;bottom:auto!important}
 html body.sal .sl-pr{text-align:center}
 html body.sal .sl-la{display:grid;grid-template-columns:repeat(3,1fr);max-width:860px;margin:0 auto;padding:0;list-style:none;border:1px solid #ddd}
 html body.sal .sl-la li{padding:22px 8px;font:400 16px/1.4 Lato,Arial,sans-serif}html body.sal .sl-la li+li{border-left:1px solid #ddd}
