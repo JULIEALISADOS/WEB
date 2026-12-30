@@ -628,7 +628,7 @@ document.querySelectorAll('.fade').forEach(function(el){io.observe(el)});
 <script defer src="../js/ver-en-red.js?v=20261230jt"></script>
 <script defer src="../js/compartir.js?v=20261227v"></script>
 <script>/* Julie Tips: abre el indice y el bloque del enlace; avisa a Analytics cuando se lee el 90 %. */
-(function(){function abre(h){var e=h.length>1&&document.getElementById(decodeURIComponent(h.slice(1))),d=e&&(e.closest('details')||(e.nextElementSibling&&e.nextElementSibling.matches('details.tp-ci')&&e.nextElementSibling));if(d)d.open=true}
+(function(){function abre(h){var e=h.length>1&&document.getElementById(decodeURIComponent(h.slice(1))),d=e&&e.closest('details'),n=e&&e.nextElementSibling;for(;!d&&n&&n.tagName!=='H2';n=n.nextElementSibling)if(n.matches('details.tp-ci'))d=n;if(d)d.open=true}
 addEventListener('hashchange',function(){abre(location.hash)});abre(location.hash);
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.tp-in a');if(!a)return;abre(a.getAttribute('href'));if(innerWidth<1000)a.closest('details').open=false});
 var b=document.querySelector('.tp-cu'),x=document.querySelector('.tp-in details');if(!b)return;if(innerWidth<1000)x.open=false;var ok=0;
