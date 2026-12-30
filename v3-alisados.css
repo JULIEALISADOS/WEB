@@ -25,7 +25,12 @@ html body.ali .al-hero__d{margin:.9vw 0 0;font:700 clamp(13px,1.05vw,18px)/1.5 L
 html body.ali .al-hero__d b{display:block;font-size:1.35em}html body.ali .al-hero__d span+span:before{content:"· "}
 html body.ali .al-hero__a{display:inline-block;margin-top:1.3vw;padding:16px 20px;background:#fff;color:#111;font:700 13px/1 Lato,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;text-shadow:none;white-space:nowrap}
 html body.ali .al-hero__a i{font-style:normal;color:#E6007E;margin-left:8px}
-/* tres alisados y comparacion */
+/* tres alisados y comparacion: fucsia solo en el Saludable; el Classic queda sobrio, como ancla */
+html body.ali .ja-cmp .ja-ap .c.s .n.n{color:#FF3D9A}
+html body.ali .ja-cmp .ja-ap .c.s .tag.tag{display:inline-block;background:#FF3D9A;color:#111;padding:6px 8px;text-wrap:balance}
+@media (max-width:767px){html body.ali .ja-cmp .ja-ap .c.s .tag.tag{padding:6px 2px;letter-spacing:.04em}}
+html body.ali .ja-cmp .ja-ap .c.s .d em{font-style:normal;color:#D6006F}
+html body.ali .ja-cmp .ja-ap .c.s .al-fx.al-fx{color:#D6006F}
 html body.ali .ja-cmp .al-pr{margin:8px 0 0;font:700 20px/1.2 Lato,Arial,sans-serif;color:#111}
 html body.ali .alvs{margin:0!important}
 html body.ali main.hub{padding-top:0!important}
