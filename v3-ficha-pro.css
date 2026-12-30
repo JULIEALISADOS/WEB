@@ -96,3 +96,5 @@ html body.fpro.letra .fp .al-s a.btn{font-size:16px!important;text-transform:non
 .fpro .fp-co li span{min-height:42px}
 .fpro .fp-co li em{margin-top:auto;padding-top:14px}
 }
+/* la barra del test es para clientas, no para estilistas */
+.fpro #bookingBottomBar{display:none!important}
