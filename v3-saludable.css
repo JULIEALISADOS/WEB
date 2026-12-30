@@ -65,6 +65,7 @@ html body.cla .sl-la{grid-template-columns:1fr}html body.cla .cl-up{padding:20px
 /* Retoque de Raiz (body.ret) */
 html body.ret .jh__tit.jh__tit{font-size:clamp(52px,5.2vw,92px)!important;margin-bottom:18px!important}
 html body.ret .jh__tit em span{display:block}html body.ret .jh__tit .jh__man{font-size:.56em!important}
+html body.ret .sl-la{margin-bottom:20px}
 html body.ret .sl-la b{font-size:24px;white-space:nowrap}
 html body.ret .re-f{text-align:center}
 html body.ret .re-f label{display:block;margin:0 0 10px;font:700 17px/1.4 Lato,Arial,sans-serif}
