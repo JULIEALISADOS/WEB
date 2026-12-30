@@ -78,3 +78,17 @@ html body.ret #reSale .btn{display:inline-flex;justify-content:center;width:auto
 /* Regla del fucsia (30-dic): en la portada, solo la frase clave */
 html body.cla .jh__tit.jh__tit em,html body.ret .jh__tit.jh__tit em{color:#111!important}
 html body.cla .jh__tit.jh__tit em span,html body.ret .jh__tit.jh__tit em span{color:#FF3D9A!important}
+/* Terapias (body.tera) */
+html body.tera .jh__tit.jh__tit{font-size:clamp(44px,4.5vw,82px)!important;margin-bottom:16px!important}
+html body.tera .jh__tit.jh__tit .jh__man{font-size:.6em!important;font-style:normal!important}
+html body.tera .jh__tit.jh__tit em{color:#111!important}html body.tera .jh__tit.jh__tit em span{display:block;color:#FF3D9A!important}
+html body.tera .te-a{margin:14px 0 0!important}html body.tera .te-a a{display:inline-block;padding:10px 0;font:700 15px/1.3 Lato,Arial,sans-serif;color:#111;text-decoration:underline;text-underline-offset:4px}
+html body.tera .cx-c{display:flex;flex-direction:column}html body.tera .cx-c .te-a{margin-top:auto!important;padding-top:10px}
+html body.tera .sl-d b small{display:block;font-size:16px;font-weight:700}
+html body.tera .btn.grande.grande{text-transform:uppercase!important;letter-spacing:.02em}
+html body.tera .otros.al-s.al-s{padding-bottom:72px!important}
+html body.tera .al-n a{display:inline;padding:6px 0}
+html body.tera-nutritivas .ter-g{align-items:center!important}
+html body.tera .te-t{margin-top:24px;font-size:17px}
+html body.tera .sl-la{margin-bottom:24px}html body.tera .sl-la b{font-size:22px}
+@media (max-width:767px){html body.tera .jh__tit.jh__tit{font-size:clamp(40px,13.4vw,60px)!important;margin-bottom:12px!important}html body.tera .sl-la b{font-size:18px;text-align:right}}
