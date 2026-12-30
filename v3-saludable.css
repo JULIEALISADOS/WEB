@@ -1,0 +1,37 @@
+/* Alisado Saludable: usa v3-alisados.css; aqui solo lo propio (30-dic-2026) */
+html body.sal h1.jh__eti{margin:0;text-align:left}html body.sal h1.jh__eti span{font-weight:400}
+html body.sal .jh__tit .jh__man{display:block;font:400 .5em/1.05 "Oooh Baby",Yellowtail,cursive!important;letter-spacing:0;-webkit-text-stroke:.024em currentColor}
+html body.sal .jh__tit em{display:block;font-weight:900;font-style:normal;letter-spacing:-.03em;white-space:nowrap}
+html body.sal .jh__tit.jh__tit{font-size:clamp(64px,6.6vw,116px)!important;line-height:.95!important;margin:8px 0 14px!important}
+html body.sal .jh__tit .jh__man{font-size:.44em!important}html body.sal .jh__tit em{font-size:1em!important}
+html body.sal .sl-d{margin:14px 0 16px;font:400 16px/1.5 Lato,Arial,sans-serif;color:#111}
+html body.sal .sl-d b{display:block;font-size:24px;line-height:1.2}html body.sal .sl-d span+span:before{content:"· "}
+html body.sal main.svc{padding-top:0!important}
+html body.sal .sl-de{margin:24px auto 12px!important}html body.sal .sl-de em{display:block;margin-bottom:8px;font:italic 400 24px/1.3 "Playfair Display",Georgia,serif}
+html body.sal .antes--v{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+html body.sal .antes--v figure{margin:0;width:auto;aspect-ratio:5/8;overflow:hidden;position:relative}
+html body.sal .antes--v figure img,html body.sal .antes--v figure video{width:100%!important;height:100%!important;object-fit:cover;aspect-ratio:auto}
+html body.sal .sl-pr{text-align:center}
+html body.sal .sl-la{display:grid;grid-template-columns:repeat(3,1fr);max-width:860px;margin:0 auto;padding:0;list-style:none;border:1px solid #ddd}
+html body.sal .sl-la li{padding:22px 8px;font:400 16px/1.4 Lato,Arial,sans-serif}html body.sal .sl-la li+li{border-left:1px solid #ddd}
+html body.sal .sl-la span{display:block}html body.sal .sl-la b{display:block;margin-top:4px;font-size:28px;line-height:1.2}
+html body.sal .sl-dia{margin:22px auto;font:400 20px/1.4 Lato,Arial,sans-serif}html body.sal .sl-dia b{color:#D6006F}
+html body.sal .sl-in{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 24px;max-width:860px;margin:0 auto 24px;padding:0;list-style:none;font:400 15px/1.5 Lato,Arial,sans-serif}
+html body.sal .sl-in li:before{content:"✓ ";font-weight:700}
+html body.sal .sl-pr .btn.grande{display:inline-flex;justify-content:center;width:auto;min-width:420px}
+html body.sal .sl-pr .abono-aviso,html body.sal .sl-pr .wa-aviso{text-align:center;margin:10px auto 0!important}
+html body.sal .otros{text-align:center}
+@media (max-width:1024px) and (min-width:768px){html body.sal .antes--v{gap:10px}}
+@media (max-width:767px){
+html body.sal .jh__tit.jh__tit{font-size:clamp(52px,17.5vw,76px)!important;margin:6px 0 10px!important}
+html body.sal .sl-d{margin:10px 0 14px}
+html body.sal .antes--v{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+html body.sal .antes--v figure{flex:0 0 72%;scroll-snap-align:start}
+html body.sal .sl-la{grid-template-columns:1fr;text-align:left}
+html body.sal .sl-la li{display:flex;justify-content:space-between;align-items:center;padding:13px 16px}html body.sal .sl-la li+li{border-left:0;border-top:1px solid #ddd}
+html body.sal .sl-la b{margin:0;font-size:22px}
+html body.sal .sl-dia{font-size:18px;margin:16px 0}
+html body.sal .sl-in{display:block;text-align:left;margin-bottom:20px}html body.sal .sl-in li{padding:3px 0}
+html body.sal .sl-pr .btn.grande{display:flex;width:100%;min-width:0;padding-left:8px;padding-right:8px;letter-spacing:.02em;font-size:13px}
+html body.sal #complex .cx-g{display:flex!important;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+html body.sal #complex .cx-c{flex:0 0 76%;scroll-snap-align:start}}
