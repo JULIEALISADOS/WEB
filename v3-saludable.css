@@ -22,8 +22,17 @@ html body.sal .sl-in li:before{content:"✓ ";font-weight:700}
 html body.sal .sl-pr .btn.grande{display:inline-flex;justify-content:center;width:auto;min-width:420px}
 html body.sal .sl-pr .abono-aviso,html body.sal .sl-pr .wa-aviso{text-align:center;margin:10px auto 0!important}
 html body.sal .otros{text-align:center}
+html body.sal .ja-cmp .tag.tag,html body.sal .ja-cmp .ja-k{font-size:12px!important}
+html body.sal .ja-cmp .cta .lnk{display:inline-block;padding:14px 8px}
+html body.sal #garantia .gar-t{margin:44px 0 12px;font:900 34px/1.1 "Playfair Display",Georgia,serif;letter-spacing:-.02em}
+html body.sal #garantia .amiga{margin-bottom:20px}
+html body.sal .sl-bo.sl-bo{display:flex;justify-content:center;width:auto;max-width:420px;margin:28px auto 0}
+html body.sal .sl-com{max-width:660px;margin:20px auto 0;font:400 16px/1.6 Lato,Arial,sans-serif;text-align:center}
+html body.sal .sl-com a,html body.sal .al-n a{display:inline-block;padding:6px 2px;color:#111;text-decoration:underline}
 @media (max-width:1024px) and (min-width:768px){html body.sal .antes--v{gap:10px}}
 @media (max-width:767px){
+html body.sal #garantia .gar-t{font-size:28px;margin-top:32px}
+html body.sal .sl-bo.sl-bo{max-width:none;padding-left:8px;padding-right:8px;letter-spacing:.02em;font-size:13px}
 html body.sal .jh__tit.jh__tit{font-size:clamp(52px,17.5vw,76px)!important;margin:6px 0 10px!important}
 html body.sal .sl-d{margin:10px 0 14px}
 html body.sal .antes--v{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
