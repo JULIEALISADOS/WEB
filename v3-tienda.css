@@ -22,14 +22,36 @@ html body.tienda.eligio .tg-todo{display:grid;grid-template-columns:repeat(4,min
 html body.tienda.eligio .tg-todo .tg,html body.tienda.eligio .tg-todo .tg .product-grid{display:contents!important}
 html body.tienda.eligio .tg-todo .lc-test{order:99;grid-column:span var(--l4,4)}
 html body.tienda .tb-hero{margin:0!important}
-html body.tienda .tb-hero .tg-h{height:clamp(280px,24vw,420px);margin:0 0 20px}
+html body.tienda .tb-hero .tg-h{height:clamp(290px,23vw,420px);margin:0 0 20px}
 html body.tienda .tb-hero .tg-x{left:max(40px,calc((100vw - 1152px)/2))}
 @media (max-width:1023px){html body.tienda .tb-op{grid-template-columns:repeat(3,minmax(0,1fr))}html body.tienda .tb-6{grid-template-columns:repeat(3,minmax(0,1fr))}
 html body.tienda.eligio .tg-todo{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}html body.tienda.eligio .tg-todo .lc-test{grid-column:span var(--l2,2)}}
 @media (max-width:767px){html body.tienda .tb{margin-bottom:16px;min-height:160px}html body.tienda .tb-m{flex-wrap:wrap;gap:2px 24px;margin-bottom:10px}html body.tienda .tb-m span{flex:0 0 100%;font-size:20px}html body.tienda .tb-m button{font-size:16px}
 html body.tienda .tb-op{gap:6px}html body.tienda .tb-op button{min-height:46px;padding:4px 3px;font-size:13.5px;border-bottom-width:5px}html body.tienda .tb-n{flex-wrap:wrap;gap:4px 12px;margin-top:10px;font-size:15px}html body.tienda .tb-n b{flex:0 0 100%}html body.tienda .tb-n .tb-rut{flex:1;justify-content:center}html body.tienda .tb-n button{flex:1}
 html body.tienda.eligio .tg-todo{gap:20px 10px}html body.tienda .tb-hero .tg-h{height:auto;margin-bottom:8px}html body.tienda .tb-hero .tg-x{left:16px}html body.tienda .tb-hero .tb-dos h2 b{white-space:normal}html body.tienda .tb-hero .tg-x h2 b{letter-spacing:-.025em;font-size:calc(92cqw / var(--km))}}
-@media (min-width:768px) and (max-width:1365px){html body.tienda .tb-hero .tg-x h2 b{font-size:min(calc(94cqw / var(--k)),92px)}}
+@media (min-width:768px) and (max-width:1599px){html body.tienda .tb-hero .tg-x h2 b{font-size:min(calc(94cqw / var(--k)),88px)}html body.tienda .tb-hero .tg-x p{margin-top:12px;max-width:440px}html body.tienda .tb-hero .tg-x small{margin-bottom:4px}}
+html body.tienda .tb-ir{position:absolute;inset:0;z-index:2}
+html body.tienda .tb-ir:focus-visible{outline:3px solid #111;outline-offset:-6px}
+html body.tienda .tb-ver{display:inline-flex;align-items:center;min-height:42px;margin-top:14px;padding:0 22px;background:#111;color:#fff;font:700 15px/1 Lato,Arial,sans-serif}
+html body.tienda .lc-hero h1{text-wrap:balance}
+html body.tienda .btn-cart-checkout{background:#FF3E9B!important;color:#111!important;border-color:#FF3E9B!important}
+@media (min-width:768px){html body.tienda.eligio .lc-catalog .tb{margin-top:0}}
+@media (max-width:767px){html body.tienda .tb-ver{display:none}
+html body.tienda.eligio .tb{min-height:0;margin-bottom:12px}
+html body.tienda.eligio .tb-m span{display:none}
+html body.tienda.eligio .tb-op{display:flex;overflow-x:auto;margin:0 -16px;padding:2px 16px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+html body.tienda.eligio .tb-op::-webkit-scrollbar{display:none}
+html body.tienda.eligio .tb-op button{flex:0 0 auto;padding:4px 14px;white-space:nowrap}
+html body.tienda.eligio .tb-n{gap:0 12px;margin-top:6px}
+html body.tienda.eligio .tb-n b{flex:1}html body.tienda.eligio .tb-n button{flex:none}
+html body.tienda.eligio .tb-n .tb-rut{order:3;flex:0 0 100%;border:1px solid #111;background:#fff;color:#111}
+html body.tienda .cart-floating-bar{flex-direction:row!important;flex-wrap:nowrap!important;align-items:center!important;text-align:left!important;padding:10px 12px!important;gap:10px!important}
+html body.tienda .cart-floating-bar .cart-bar-info{flex:1;min-width:0}
+html body.tienda .cart-floating-bar .cart-bar-qty{font-size:11px!important;line-height:1.2!important;letter-spacing:0!important}
+html body.tienda .cart-floating-bar .cart-bar-total{font-size:22px!important}
+html body.tienda .cart-floating-bar .btn-cart-edit,html body.tienda #cartBarWeightBadge{display:none}
+html body.tienda .cart-floating-bar .btn-cart-checkout{width:auto!important;margin:0!important;flex:none;padding:12px 14px!important;white-space:nowrap;font-size:14px!important}
+html body.tienda .cart-floating-bar .btn-cart-checkout svg{display:none}}
 html body.tienda .tb-hero .tg-x h2 i.tb-2l{white-space:normal;line-height:.95}
 html body.tienda.eligio .lc-catalog{padding-top:0!important}
 html body.tienda.eligio #bookingBottomBar{display:none!important}

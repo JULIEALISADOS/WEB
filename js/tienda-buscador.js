@@ -12,11 +12,11 @@ mu:['tratamiento-multiactivo','#6A1BD1','#FFF7EF','Mujer feliz de cabello rizado
 te:['termoprotector','#FFC800','#111','Mujer feliz que huele su cabello negro y brillante con el Termoprotector y Perfume Capilar JA',37]};
 var se='shampoo-extractos',ae='acondicionador-extractos',ce='combo-extractos',sa='shampoo-argan',aa='acondicionador-argan',ca='combo-argan',ma='mascarilla-oro',mu='tratamiento-multiactivo',am='ampolla-sos',te='termoprotector',ac='aceite-argan';
 var O={necesidad:[
-['maltratado','Maltratado','mu','Restaura, nutre,','hidrata','Doce activos en una sola aplicación. Tri‑Care Balance¹².',3.14,[mu,ca,sa,aa,ma,am,ac,te]],
+['maltratado','Maltratado','mu','¿Maltratado?','restáuralo','Doce activos en una sola aplicación. Tri‑Care Balance¹².',4.4,[mu,ca,sa,aa,ma,am,ac,te]],
 ['quiebre','Caída por quiebre','mu','¿Caída por quiebre?','fortalécelo','Menos quiebre al peinar, con proteínas y colágeno. Tri‑Care Balance¹².',4.49,[mu,aa,sa,ca,ma,ac,am,te]],
 ['puntas','Reseco y puntas abiertas','ac','Tus puntas, más','suaves','Nutridas con argán y macadamia. Nutra Glow².',2.83,[ac,ma,am,mu,aa,ca,te]],
 ['frizz','Frizz','te','Menos frizz y','aroma increíble','Brillo y protección del calor en un spray. Thermo Scent.',7.1,[te,ac,mu,ma,ae,aa,ce,ca]],
-['raiz-grasa','Raíz grasa','cx','¿Grasa y nudos?','ligero','Refresca la raíz y suaviza los largos. Botanic Complete¹³.',2.47,[se,ce]],
+['raiz-grasa','Raíz grasa','cx','¿Grasa y nudos?','ligero','Refresca la raíz y suaviza los largos. Botanic Complete¹³.',2.47,[ce,se]],
 ['opaco','Sin brillo','te','¿Le falta brillo?','ilumínalo','Brillo espejo sin grasa, menos frizz y perfume. Thermo Scent.',4.14,[te,am,ma,ac,mu,ae]],
 ['enredos','Nudos','ax','¿Nudos al peinar?','suéltalos','Con aloe, aguacate y coco: suave y con brillo. Botanic Silk⁵.',3.77,[ae,aa,ce,ca,sa,mu,ma,ac]],
 ['sin-cuerpo','Sin volumen','cx','¿Sin volumen? Dale','cuerpo','Raíz limpia, cabello con cuerpo y movimiento. Botanic Fresh⁸.',3.03,[se,sa,mu,ce,ca]],
@@ -59,11 +59,11 @@ function limpia(){alTest(null);sel=null;hero.hidden=true;document.body.classList
   anchas.forEach(function(c){c.classList.add('tg-ancha')});cuenta.hidden=true;dir('');pinta()}
 function elige(o,mide){sel=o;var f=F[o[2]],l=lista(modo,o),n=l.length;
   hero.style.cssText='--f:'+f[1]+';--t:'+f[2]+';--k:'+o[6]+';--m:'+f[4]+'%;--km:'+(o[6]>5?4.5:o[6]);
-  hero.innerHTML='<div class="tg-h"><picture><source media="(max-width:767px)" srcset="hero-feliz-'+f[0]+'-v1-tablet.webp"><img src="hero-feliz-'+f[0]+'-v1-laptop-w1600.webp" width="1600" height="672" alt="'+f[3]+'"></picture><div class="tg-x'+(o[6]>5?' tb-dos':'')+'"><small>'+(o[0]==='quiebre'?'Menos quiebre al peinar':o[1])+'</small><h2><i>'+o[3]+'</i> <b>'+o[4]+'</b></h2><p>'+o[5]+'</p></div></div>';
+  hero.innerHTML='<div class="tg-h"><picture><source media="(max-width:767px)" srcset="hero-feliz-'+f[0]+'-v1-tablet.webp"><img src="hero-feliz-'+f[0]+'-v1-laptop-w1600.webp" width="1600" height="672" alt="'+f[3]+'"></picture><div class="tg-x'+(o[6]>5?' tb-dos':'')+'"><small>'+({quiebre:'Menos quiebre al peinar',maltratado:'Restaura, nutre, hidrata'}[o[0]]||o[1])+'</small><h2><i>'+o[3]+'</i> <b>'+o[4]+'</b></h2><p>'+o[5]+'</p><span class="tb-ver">Ver producto</span></div><a class="tb-ir" href="'+f[0]+'.html" aria-label="Ver el producto de la foto"></a></div>';hero.querySelector('.tb-ir').addEventListener('click',function(){try{if(typeof gtag==='function')gtag('event','tienda_hero_clic',{send_to:'G-2BPKBTDBG5',transport_type:'beacon',opcion:o[0]})}catch(e){}});
   alTest(o);hero.hidden=false;document.body.classList.add('eligio');mano();anchas.forEach(function(c){c.classList.remove('tg-ancha')});
   cards.forEach(function(c){var i=l.indexOf(c.id);c.classList.toggle('tb-no',i<0);c.style.order=i<0?'':i});
   if(test){test.style.setProperty('--l4',4-n%4);test.style.setProperty('--l2',2-n%2)}
-  cuenta.hidden=false;cuenta.querySelector('b').textContent=n+(n===1?' producto':' productos')+' para: '+o[1];dir(o[0]);pinta();
+  cuenta.hidden=false;cuenta.querySelector('b').textContent=n+(n===1?' producto':' productos')+' para: '+o[1];dir(o[0]);pinta();var on=caja.querySelector('[aria-pressed="true"]');if(on&&caja.scrollWidth>caja.clientWidth)caja.scrollLeft=on.offsetLeft-caja.offsetLeft-(caja.clientWidth-on.offsetWidth)/2;
   if(mide){scrollTo({top:0,behavior:'auto'});try{if(typeof gtag==='function')gtag('event','tienda_buscador',{send_to:'G-2BPKBTDBG5',transport_type:'beacon',busca_por:modo,opcion:o[0]})}catch(e){}}}
 bar.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
   if(b.dataset.modo){modo=b.dataset.modo;sel?limpia():pinta();return}
