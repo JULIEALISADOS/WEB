@@ -648,7 +648,7 @@ html body .product-card-large .qty-btn{width:30px!important;min-width:30px!impor
 <link rel="stylesheet" href="v3-casos.css?v=20261228w">
 <link rel="stylesheet" href="v3-acuerdo.css?v=20261227v">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oooh+Baby&display=swap">
-<link rel="stylesheet" href="v3-tienda.css?v=20261230d">
+<link rel="stylesheet" href="v3-tienda.css?v=20261230i">
 </head>
 <body class="tienda">
 <div class="v3-cab">
@@ -730,14 +730,14 @@ html body .product-card-large .qty-btn{width:30px!important;min-width:30px!impor
 .op-mini b{color:#555555;letter-spacing:2px;display:block;font-size:.8rem}
 .op-mini small{display:block;color:#555555;margin-top:3px}
 @media(max-width:700px){.op-top-row{grid-template-columns:1fr}}</style>
-<nav class="tg-n" id="lcFilterBar" aria-label="Elige por lo que necesita tu cabello">
-<a href="#necesidad-raiz" style="--f:#B2E01E;--t:#111">Raíz grasa</a>
-<a href="#necesidad-seco" style="--f:#00B4C8;--t:#111">Seco o maltratado</a>
-<a href="#necesidad-intensivo" style="--f:#6A1BD1;--t:#FFF7EF">Opaco o sin vida</a>
-<a href="#necesidad-frizz" style="--f:#FFC800;--t:#111">Frizz y calor</a>
-</nav>
+<div class="tb" id="lcFilterBar" role="group" aria-label="Busca tu producto">
+<div class="tb-m"><span>¿Qué buscas para tu cabello?</span><button type="button" data-modo="necesidad" aria-pressed="true">Necesidad</button><button type="button" data-modo="cuidado" aria-pressed="false">Cuidado</button><button type="button" data-modo="resultado" aria-pressed="false">Resultado</button></div>
+<div class="tb-op"></div>
+<p class="tb-n" hidden><b></b><a class="tb-rut" href="diagnostico-productos.html">Armar mi rutina</a><button type="button">Ver toda la tienda</button></p>
+</div>
 
-      <section class="tg" id="necesidad-raiz" style="--f:#B2E01E;--t:#111;--k:2.47;--m:33%;--km:2.47" aria-label="Raíz grasa · Extractos Naturales">
+      <div class="tg-todo">
+<section class="tg" id="necesidad-raiz" style="--f:#B2E01E;--t:#111;--k:2.47;--m:33%;--km:2.47" aria-label="Raíz grasa · Extractos Naturales">
 <div class="tg-h"><picture><source media="(max-width:767px)" srcset="hero-feliz-combo-extractos-v1-tablet.webp" width="1640" height="870"><img src="hero-feliz-combo-extractos-v1-laptop-w1600.webp" width="1600" height="672" alt="Mujer que ríe y abraza el shampoo y el acondicionador Extractos Naturales JA de 1000 ml, sobre fondo lima" fetchpriority="high" decoding="async"></picture>
 <div class="tg-x"><small>Raíz grasa<span> · Extractos Naturales</span></small><h2><i>¿Grasa y nudos?</i> <b>ligero</b></h2><p>Refresca la raíz y suaviza los largos. Botanic Complete¹³.</p></div></div>
 <div class="product-grid">
@@ -1697,7 +1697,8 @@ html body .product-card-large .qty-btn{width:30px!important;min-width:30px!impor
                 </div>
 <div class="lc-test"><b>¿No sabes qué elegir?</b><p>Responde 4 preguntas y te armamos la lista de productos para tu cabello, con el total y el envío.</p><a href="diagnostico-productos.html">Hacer el test</a></div>
 </div>
-<p class="tg-mas">También ayudan con el frizz: <a href="#tratamiento-multiactivo">Multiactivo</a> · <a href="#mascarilla-oro">Mascarilla Oro</a> · <a href="#aceite-argan">Aceite de Argán</a></p></section><p class="lc-nota-ref" style="margin:14px 0 0;font-size:12px;line-height:1.4;color:#6b6b6b;text-align:center">*Imagen de referencia.</p>
+<p class="tg-mas">También ayudan con el frizz: <a href="#tratamiento-multiactivo">Multiactivo</a> · <a href="#mascarilla-oro">Mascarilla Oro</a> · <a href="#aceite-argan">Aceite de Argán</a></p></section>
+</div><p class="lc-nota-ref" style="margin:14px 0 0;font-size:12px;line-height:1.4;color:#6b6b6b;text-align:center">*Imagen de referencia.</p>
     </div>
   </section>
 
@@ -2091,14 +2092,8 @@ const modal = document.getElementById("imageModal");
         });
     
 
-// Botones de color: llevan al bloque de cada necesidad (clic medido en GA4)
+// El buscador vive en js/tienda-buscador.js
 (function(){
-  var bar = document.getElementById('lcFilterBar');
-  if (bar) bar.addEventListener('click', function(e) {
-    var b = e.target.closest('a');
-    if (b && typeof gtag === 'function') gtag('event', 'tienda_necesidad_clic', {send_to:'G-2BPKBTDBG5', transport_type:'beacon', necesidad:b.textContent});
-  });
-
   document.addEventListener('keydown', function(e){
     if (e.key === 'Escape') {
       var m = document.getElementById('imageModal');
@@ -2222,7 +2217,8 @@ document.querySelectorAll('.fade').forEach(function(el){io.observe(el)});
 <script src="js/cabecera-compacta.js?v=20261227v" defer></script>
 <script src="/js/sitio-compacto.js?v=20261228b" defer></script>
 <script src="js/galeria.js?v=20261227v" defer></script>
-<script defer src="js/resultados-video.js?v=20261227w"></script></body></html>
+<script defer src="js/resultados-video.js?v=20261227w"></script><script src="js/tienda-buscador.js?v=20261230i" defer></script>
+</body></html>
 
 <script>(function(){var h=document.getElementById("minibar");function f(){if(h)h.classList.toggle("on",window.scrollY>280)}window.addEventListener("scroll",f,{passive:true});f()})();</script>
 <script src="js/consent.js?v=20261227v" defer></script>

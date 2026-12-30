@@ -928,6 +928,21 @@ html body .product-card-large .qty-btn{width:30px!important;min-width:30px!impor
             waEl.onclick = null; // la conversion la reporta solo wa.html
         }
 
+        /* Llega de la Tienda con algo ya elegido (?meta, ?raiz o ?calor): esa pregunta se responde sola. */
+        (function () {
+            var u = new URLSearchParams(location.search), dado = {}, orden = ['state', 'scalp', 'goal', 'heat'];
+            if (/^(brillo|nutricion|diario)$/.test(u.get('meta') || '')) dado.goal = u.get('meta');
+            if (/^(seco|graso)$/.test(u.get('raiz') || '')) dado.scalp = u.get('raiz');
+            if (/^(si|no)$/.test(u.get('calor') || '')) dado.heat = u.get('calor');
+            if (!Object.keys(dado).length) return;
+            var paso = { state: 'quizStep1', scalp: 'quizStepScalp', goal: 'quizStep2', heat: 'quizStep3' }, faltan = orden.filter(function (k) { return !dado[k]; });
+            faltan.forEach(function (k, i) { document.querySelector('#' + paso[k] + ' .qz-p').textContent = 'Paso ' + (i + 1) + ' de ' + faltan.length; });
+            var de = (u.get('de') || '').slice(0, 40), l = document.querySelector('.qz-lead');
+            if (de && l) { var b = document.createElement('strong'); b.style.display = 'block'; b.textContent = 'Buscas: ' + de; l.innerHTML = l.innerHTML.replace('4 preguntas', faltan.length + ' preguntas'); l.appendChild(b); }
+            var elegir = window.selectQuizOption;
+            window.selectQuizOption = function (k, v) { elegir(k, v); var n = orden[orden.indexOf(k) + 1]; if (n && dado[n]) window.selectQuizOption(n, dado[n]); };
+        })();
+
         function restartQuiz() {
             quizAnswers = { state: '', scalp: '', goal: '', heat: '' };
             quizSelection = [];
