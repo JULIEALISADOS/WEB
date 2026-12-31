@@ -1,0 +1,49 @@
+/* Keratina y cabello decolorado (31-dic-2026). Va despues de v3-complex.css. */
+html body.kdp .kd-f{color:#FF3D9A}
+html body.kdp :is(#tu-caso,#compara,#casos-reales,#alisado-classic,#ja-hair-system,#opiniones,#dudas){scroll-margin-top:110px}
+html body.kdp .cx-p{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;padding:40px 44px}
+html body.kdp .cx-p>div{padding:0}
+html body.kdp .kd-r{font-size:18px;line-height:1.5;margin:0}
+html body.kdp .cx-p ul{margin-bottom:20px}
+html body.kdp .cx-p li{font-size:16px}
+html body.kdp .kd-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+html body.kdp .kd-c{display:flex;flex-direction:column;background:#FAF7F3;padding:26px 24px}
+html body.kdp .kd-c h3{font:900 26px/1.15 "Playfair Display",Georgia,serif;margin:0 0 6px;color:#111}
+html body.kdp .kd-c p{margin:0 0 16px;font-size:16px;line-height:1.5}
+html body.kdp .kd-c dl{margin:0 0 16px}
+html body.kdp .kd-c dl div{padding:11px 0;border-top:1px solid #DDD7CE}
+html body.kdp .kd-c dt{font:700 14px/1.3 Lato,Arial,sans-serif;color:#555}
+html body.kdp .kd-c dd{margin:2px 0 0;font-size:16px;line-height:1.4}
+html body.kdp .kd-l{margin-top:auto;padding:10px 0;color:#111;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+html body.kdp .dz-main .kd-n{margin:24px auto 0;max-width:640px;font-size:16px}
+html body.kdp .dz-s .kd-v{max-width:1080px;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+html body.kdp .tp-am{margin:18px 0 0}
+html body.kdp .kd-a{display:grid;grid-template-columns:3fr 2fr;gap:22px;max-width:980px;margin:0 auto}
+html body.kdp .kd-c--1 h3{font-size:36px}
+html body.kdp .kd-a .kd-k{font:700 14px/1.3 Lato,Arial,sans-serif;margin:0 0 8px}
+html body.kdp .kd-a .kd-pr{margin-top:auto}
+html body.kdp .kd-pr b{font:900 26px/1 "Playfair Display",Georgia,serif}
+html body.kdp .kd-a .dz-b{align-self:flex-start}
+html body.kdp .kd-d,html body.kdp .kd-q{max-width:760px;margin:20px auto 0}
+html body.kdp .kd-q{margin-top:0;border-top:1px solid #E5E1DB}
+html body.kdp :is(.kd-d,.kd-q .tp-e)>summary{padding:16px 34px 16px 0;font:700 17px/1.4 Lato,Arial,sans-serif}
+html body.kdp :is(.kd-d,.kd-q .tp-e)>div{padding:0 34px 14px 0}
+html body.kdp .kd-q .tp-e>div p{font-size:16px;line-height:1.6}
+html body.kdp .kd-p{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px}
+html body.kdp .kd-p li{padding:52px 0 0;font-size:15px;line-height:1.5}
+html body.kdp .kd-p li::before{top:0}
+html body.kdp .kd-pd{margin:0;align-items:center}
+html body.kdp .kd-pd h3{font:900 19px/1.2 "Playfair Display",Georgia,serif;margin:0 0 6px;color:#111}
+html body.kdp .kd-pd p{margin:0 0 8px;font-size:15px;line-height:1.45}
+html body.kdp .ja-prueba{max-width:none;padding:72px 0 0}
+html body.kdp .ja-prueba .estrellas{color:#111!important}
+html body.kdp .ja-prueba .nota{border:0;padding:4px 20px}
+html body.kdp .ja-prueba .opin blockquote{background:#FAF7F3;padding:24px;font:400 16px/1.55 Lato,Arial,sans-serif}
+html body.kdp main .kd-pd a.btn.tp-f{height:auto!important;max-height:none;line-height:0}
+html body.kdp .tp-ab .rv :is(img,video){object-position:50% 0}
+@media(max-width:999px){html body.kdp .kd-g{grid-template-columns:minmax(0,1fr);max-width:560px;margin:0 auto}html body.kdp .kd-p{grid-template-columns:minmax(0,1fr);max-width:560px;margin:0 auto;gap:0}html body.kdp .kd-p li{padding:0 0 24px 58px}html body.kdp .kd-p li::before{top:-6px}}
+@media(max-width:767px){html body.kdp .cx-p{grid-template-columns:minmax(0,1fr);gap:16px;padding:24px 20px}
+html body.kdp .kd-a{grid-template-columns:minmax(0,1fr)}
+html body.kdp .kd-c--1 h3{font-size:30px}
+html body.kdp .kd-a .dz-b{align-self:stretch}
+html body.kdp .ja-prueba .nota{padding:4px}}
