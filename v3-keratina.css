@@ -1,6 +1,6 @@
 /* Keratina y cabello decolorado (31-dic-2026). Va despues de v3-complex.css. */
 html body.kdp .kd-f{color:#FF3D9A}
-html body.kdp :is(#tu-caso,#compara,#casos-reales,#alisado-classic,#ja-hair-system,#opiniones,#dudas){scroll-margin-top:110px}
+html body.kdp :is(#keratina-o-alisado,#tu-caso,#compara,#casos-reales,#alisado-classic,#ja-hair-system,#opiniones,#dudas){scroll-margin-top:110px}
 html body.kdp .cx-p{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;padding:40px 44px}
 html body.kdp .cx-p>div{padding:0}
 html body.kdp .kd-r{font-size:18px;line-height:1.5;margin:0}
@@ -19,6 +19,8 @@ html body.kdp .dz-main .kd-n{margin:24px auto 0;max-width:640px;font-size:16px}
 html body.kdp .dz-s .kd-v{max-width:1080px;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
 html body.kdp .tp-am{margin:18px 0 0}
 html body.kdp .kd-a{display:grid;grid-template-columns:3fr 2fr;gap:22px;max-width:980px;margin:0 auto}
+html body.kdp .kd-a--2{grid-template-columns:1fr 1fr}
+html body.kdp .kd-a--2 .dz-b{margin-top:auto}
 html body.kdp .kd-c--1 h3{font-size:36px}
 html body.kdp .kd-a .kd-k{font:700 14px/1.3 Lato,Arial,sans-serif;margin:0 0 8px}
 html body.kdp .kd-a .kd-pr{margin-top:auto}
