@@ -133,3 +133,5 @@ html body.tp .tp-t--g em{font-size:16px}
 html body.tp-hub h1.dz-h .dz-p{font-size:46px}
 }
 @media(min-width:768px) and (max-width:999px){html body.tp .tp-ab{grid-template-columns:minmax(0,1fr) 250px;gap:30px}html body.tp .tp-ab .rv{width:250px}html body.tp-uno h1.dz-h{font-size:38px!important}html body.tp .tp-hu{gap:14px}html body.tp .tp-t--g b{font-size:32px}}
+
+html body.tp .tp-r p.tp-no{margin:16px 0 0;padding-top:14px;border-top:1px solid #E5E1DB;font-size:15px;line-height:1.5}
