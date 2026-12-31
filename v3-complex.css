@@ -1,0 +1,53 @@
+/* Nuestros complex (31-dic-2026). Va despues de v3-dudas.css y v3-tips.css. */
+html body.cxp .dz-main .dz-hero{text-align:left}
+html body.cxp h1.dz-h{text-align:left;font-size:46px!important;margin-bottom:22px!important}
+html body.cxp h1 .dz-m{margin-top:10px}
+html body.cxp .tp-ab .rv{aspect-ratio:3/4}
+html body.cxp :is(#que-pide,#complex,#rutinas,#complex-profesionales,.cx-e,.cx-sa){scroll-margin-top:110px}
+/* necesidad */
+html body.cxp .cx-t{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:0 0 30px}
+html body.cxp .cx-t button{min-height:46px;padding:0 20px;border:1px solid #111;border-radius:0;background:#fff;color:#111;font:700 15px/1.2 Lato,Arial,sans-serif;white-space:nowrap;cursor:pointer}
+html body.cxp .cx-t button[aria-selected=true]{background:#111;color:#fff}
+html body.cxp .cx-p{display:grid;grid-template-columns:340px minmax(0,1fr);gap:48px;align-items:center;max-width:940px;margin:0 auto;background:#FAF7F3;padding-right:44px}
+html body.cxp main a.btn.cx-fo{display:block;padding:0!important;border:0!important;background:none!important;min-height:0;height:auto!important;max-height:none;align-self:stretch;line-height:0}
+html body.cxp .cx-fo img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+html body.cxp .cx-p h3{font:900 32px/1.1 "Playfair Display",Georgia,serif;margin:0 0 8px;color:#111;text-wrap:balance}
+html body.cxp .cx-n{margin:0 0 14px;font-size:15px;line-height:1.45}
+html body.cxp .cx-p ul,html body.cxp .cx-e ul{margin:0 0 14px;padding-left:20px}
+html body.cxp .cx-p li,html body.cxp .cx-e li{margin:0 0 6px;font-size:15px;line-height:1.5}
+html body.cxp .cx-co{margin:0 0 20px;font-size:15px;line-height:1.5}
+/* los 11 */
+html body.cxp .cx-h{font:900 24px/1.2 "Playfair Display",Georgia,serif;margin:36px 0 10px;color:#111;text-align:left}
+html body.cxp .cx-g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 44px;align-items:start;border-top:1px solid #E5E1DB}
+html body.cxp .cx-e small{display:block;font:400 14px/1.35 Lato,Arial,sans-serif;color:#333;margin-bottom:3px}
+html body.cxp .cx-e h4{font:700 15px/1.3 Lato,Arial,sans-serif;margin:12px 0 5px;color:#111}
+/* rutinas y salon */
+html body.cxp .cx-rs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+html body.cxp .cx-ru{display:flex;flex-direction:column;background:#FAF7F3;padding:22px}
+html body.cxp .cx-fi{display:flex;gap:8px;margin-bottom:18px}
+html body.cxp .cx-fi img{flex:1 1 0;min-width:0;max-width:33.3%;height:auto;aspect-ratio:3/4;object-fit:cover}
+html body.cxp :is(.cx-ru,.cx-sa) h3{font:900 23px/1.18 "Playfair Display",Georgia,serif;margin:0 0 10px;color:#111;text-wrap:balance}
+html body.cxp .cx-ru ol{margin:0 0 16px;padding-left:20px}
+html body.cxp .cx-ru li{margin:0 0 8px;font-size:15px;line-height:1.5}
+html body.cxp .cx-to{margin:auto 0 14px;font-size:15px}
+html body.cxp .cx-to b{font:900 24px/1.2 "Playfair Display",Georgia,serif}
+html body.cxp .cx-ss{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+html body.cxp .cx-sa{display:flex;flex-direction:column;border-top:1px solid #111;padding-top:18px}
+html body.cxp .cx-sa .cx-n{margin-bottom:8px}
+html body.cxp .cx-sa p{margin:0 0 14px;font-size:15px;line-height:1.5}
+html body.cxp .cx-sa>a{margin-top:auto;padding:10px 0;color:#111;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+html body.cxp .cx-es{margin:28px 0 0;font-size:15px}
+@media(max-width:999px){html body.cxp .cx-ss{grid-template-columns:repeat(2,minmax(0,1fr))}html body.cxp .cx-rs{grid-template-columns:minmax(0,1fr);max-width:560px;margin:0 auto}html body.cxp .cx-p{grid-template-columns:260px minmax(0,1fr);gap:28px;padding-right:24px}html body.cxp .cx-fi img{max-width:110px}}
+@media(max-width:767px){
+html body.cxp h1.dz-h{font-size:34px!important;margin-bottom:16px!important}
+html body.cxp .cx-t{gap:8px;margin-bottom:20px}
+html body.cxp .cx-t button{padding:0 14px}
+html body.cxp .cx-p{grid-template-columns:1fr;gap:0;padding:0}
+html body.cxp .cx-fo img{aspect-ratio:5/4;object-position:50% 45%}
+html body.cxp .cx-p>div{padding:20px}
+html body.cxp .cx-p h3{font-size:27px}
+html body.cxp .cx-p .dz-b,html body.cxp .cx-ru .dz-b{width:100%}
+html body.cxp .cx-g2,html body.cxp .cx-ss{grid-template-columns:1fr}
+html body.cxp .cx-ss{gap:10px}
+}
+html body.cxp .dz-main .dz-pie{padding:0 0 30px}
