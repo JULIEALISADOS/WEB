@@ -98,3 +98,20 @@ html body.fpro.letra .fp .al-s a.btn{font-size:16px!important;text-transform:non
 }
 /* la barra del test es para clientas, no para estilistas */
 .fpro #bookingBottomBar{display:none!important}
+
+/* Laminas de ficha profesional (1-ene-2027): celular se desliza a 1:1; PC muestra las 6 */
+html body.fpro.letra section.fp-lam{padding:0!important;margin:0}
+.fpro .pg-t{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;cursor:grab}
+.fpro .pg-t::-webkit-scrollbar{display:none}
+.fpro .pg-s{flex:0 0 100%;scroll-snap-align:start;min-width:0}
+.fpro .pg-s img{display:block;width:100%;height:auto;cursor:zoom-in}
+.fpro .pg-ms{display:flex;justify-content:center;gap:6px;padding:8px 8px 0}
+.fpro .pg-m{flex:0 1 48px;padding:0;border:1px solid #cfcac4;border-radius:0;background:#fff;cursor:pointer}
+.fpro .pg-m[aria-current="true"]{border:2px solid #111}
+.fpro .pg-m img{display:block;width:100%;height:auto}
+@media (min-width:900px){
+.fpro .fp-lam .pg-t{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1120px;margin:44px auto 0;padding:0 20px;box-sizing:border-box;overflow:visible;cursor:default;background:none!important}
+.fpro .fp-lam .pg-s:first-child{box-shadow:inset 0 0 0 1px #e4dfd7}
+.fpro .fp-lam .pg-s:first-child img{mix-blend-mode:multiply}
+.fpro .fp-lam .pg-ms{display:none}}
+@media (min-width:600px) and (max-width:899px){.fpro .fp-lam .pg{max-width:600px;margin:0 auto}}

@@ -1,6 +1,6 @@
 /* Ampliar las fotos de la ficha: un toque abre la foto completa, otro la acerca. Esc o la X cierran. */
 (function(){
-  var fotos=document.querySelectorAll('.pp-top .pg-s img');
+  var fotos=document.querySelectorAll('.pp-top .pg-s img,.fp-lam .pg-s img');
   if(!fotos.length||!window.HTMLDialogElement)return;
   var d=document.createElement('dialog');d.className='fz';d.setAttribute('aria-label','Foto ampliada del producto');
   var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Cerrar foto');b.textContent='\u00d7';

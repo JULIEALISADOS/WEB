@@ -513,3 +513,12 @@ html body .pq h3{font-size:18px!important;margin-top:0}
 .pq__b{grid-column:1/-1;margin-top:12px}}
 .pq--ter{max-width:1220px;padding:0 20px;box-sizing:border-box}
 html body .ter-g .cx-c .ter-p{font:700 18px/1.3 Lato,Arial,sans-serif;color:#111;margin:0 0 12px}
+/* Laminas de ficha (1-ene-2027): cada imagen hecha a la medida; celular 1:1 de borde a borde, PC 3:4 */
+html body .pg-lam .pg-s picture{display:block;width:100%;height:100%}
+html body .pg-lam .pg-t{background:#fff!important}
+html body .pp-top .pp-card .pg-lam .pg-m{aspect-ratio:1/1}
+@media (max-width:899px){
+html body .pp-top .pp-card .pg-lam{width:100vw;max-width:none;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw)}
+html body .pp-top .pp-card .pg-lam .pg-t{width:100%;max-width:600px;height:auto;max-height:none;min-height:0;aspect-ratio:1/1;margin:0 auto}
+html body .pp-top .pp-card .pg-lam .pg-ms{position:static;flex-direction:row;justify-content:center;gap:6px;margin:8px 0 0;padding:0 8px}
+html body .pp-top .pp-card .pg-lam .pg-m{width:44px;flex:0 1 44px}}
