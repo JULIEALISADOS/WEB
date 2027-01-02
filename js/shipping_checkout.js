@@ -596,7 +596,7 @@ function confirmBrebOrder() {
 
     let totalPrice = 0;
     let totalItems = 0;
-    let message = "Hola Julie 💖! Acabo de hacer mi pago por *Bre-B* para mi pedido de Cuidado Capilar:\n\n";
+    let message = "¡Hola, Julie! 💖 Acabo de hacer mi pago por *Bre-B* para mi pedido de Cuidado Capilar:\n\n";
     message += "🛍️ *PRODUCTOS PAGADOS:*\n";
 
     for (const item in cart) {
@@ -647,7 +647,7 @@ function proceedMercadoPagoCheckout() {
     }
 
     // Para múltiples productos o unidades: coordinar link unificado de Mercado Pago vía WhatsApp
-    let message = "Hola Julie 💖! Deseo hacer mi pedido de Cuidado Capilar y que me ayuden con el pago:\n\n";
+    let message = "¡Hola, Julie! 💖 Deseo hacer mi pedido de Cuidado Capilar y que me ayuden con el pago:\n\n";
     message += "🛍️ *PRODUCTOS:*\n";
 
     for (const item in cart) {

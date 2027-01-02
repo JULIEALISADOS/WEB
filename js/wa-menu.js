@@ -20,7 +20,7 @@
     m.innerHTML = '<div class="wam__h"><b>¿en qué te ayudamos?</b><button type="button" aria-label="Cerrar">×</button></div>' +
       '<a href="' + wa('cita', 'Hola, quiero agendar mi cita') + '"><b>Agendar una cita</b><span>Alisados y terapias en Tunja y Moniquirá</span></a>' +
       '<a href="' + wa('producto', 'Hola, quiero comprar productos para mi cabello') + '"><b>Comprar productos</b><span>Te ayudamos a elegir y te los enviamos</span></a>' +
-      '<a href="' + wa('mayorista', 'Hola, soy profesional del cabello y me interesa conocer la Linea Profesional de Julie Alisados para implementarla en mi salon. Como puedo obtener mas informacion?') + '"><b>Soy estilista o tengo salón</b><span>Línea Profesional para tu trabajo</span></a>' +
+      '<a href="' + wa('mayorista', 'Hola, soy profesional del cabello y me interesa conocer la Línea Profesional de Julie Alisados para implementarla en mi salón. ¿Cómo puedo obtener más información?') + '"><b>Soy estilista o tengo salón</b><span>Línea Profesional para tu trabajo</span></a>' +
       '<a class="wam__t" href="/diagnostico-servicios.html"><b>No sé qué necesita mi cabello</b><span>Haz el test y una asesora te orienta</span></a>' +
       '<p>Únete a la comunidad: <a href="https://www.instagram.com/juliealisados/" ' + red + '>Instagram</a> · <a href="https://www.tiktok.com/@juliealisados?lang=es-419" ' + red + '>TikTok</a> · <a href="https://www.facebook.com/Juliealisados?locale=es_LA" ' + red + '>Facebook</a></p>';
     var css = document.createElement('style');

@@ -194,3 +194,15 @@ html body.dz-test #bookingBottomBar{display:none!important}
 
 /* las franjas a todo el ancho no crean barra horizontal en PC (clip no rompe lo fijo) */
 html body.dz{overflow-x:clip}
+/* Test en video (2-ene-2027) */
+html body.dz .dz-fo{position:relative}
+html body.dz .dz-fo .dz-fv{position:relative;display:block;flex:none;width:100%;aspect-ratio:1;padding:0;overflow:hidden}
+html body.dz .dz-fo .dz-fv :is(img,video){position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:50% 30%}
+html body.dz .dz-fv video,html body.dz .dz-rv video,html body.dz .dz-vv video{opacity:0;transition:opacity .3s}
+html body.dz .dz-fo>button[aria-label*=video]{position:absolute;right:8px;top:8px;z-index:3;display:block;width:44px;height:44px;border:0;background:rgba(17,17,17,.6);color:#fff;font:700 13px/44px Arial,sans-serif;text-align:center}
+html body.dz .dz-re .dz-rv{width:100%;height:100%;min-height:300px;aspect-ratio:auto;flex:none}
+html body.dz .dz-re .dz-rv :is(img,video){position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+html body.dz .dz-hero .dz-vv{flex:none;width:100%;aspect-ratio:1156/790;margin-top:22px}
+html body.dz.dz .dz-hero .dz-vv[data-v^=productos]{aspect-ratio:16/9}
+html body.dz .dz-hero .dz-vv :is(img,video){position:absolute;inset:0;width:100%;height:100%;margin:0;object-fit:cover}
+@media(max-width:767px){html body.dz .dz-fo .dz-fv{aspect-ratio:4/3}html body.dz .dz-hero .dz-vv{display:none}html body.dz .dz-re .dz-rv{height:300px}}

@@ -135,3 +135,11 @@ html body.tp-hub h1.dz-h .dz-p{font-size:46px}
 @media(min-width:768px) and (max-width:999px){html body.tp .tp-ab{grid-template-columns:minmax(0,1fr) 250px;gap:30px}html body.tp .tp-ab .rv{width:250px}html body.tp-uno h1.dz-h{font-size:38px!important}html body.tp .tp-hu{gap:14px}html body.tp .tp-t--g b{font-size:32px}}
 
 html body.tp .tp-r p.tp-no{margin:16px 0 0;padding-top:14px;border-top:1px solid #E5E1DB;font-size:15px;line-height:1.5}
+/* Tarjetas de los consejos en video (2-ene-2027) */
+html body.tp .tp-t .tp-fv{position:relative;flex:none;width:100%;aspect-ratio:4/3;overflow:hidden}
+html body.tp .tp-t .tp-fv :is(img,video){position:absolute;inset:0;width:100%!important;height:100%!important;aspect-ratio:auto;object-fit:cover;object-position:50% 38%}
+html body.tp .tp-t .tp-fv[data-v*=secador] :is(img,video){object-position:50% 78%}
+html body.tp .tp-t .tp-fv .vr span{display:block;flex:none;gap:0}
+html body.tp .tp-t--g .tp-fv{width:46%;height:440px;aspect-ratio:auto}
+@media(max-width:767px){html body.tp .tp-t--g .tp-fv{width:100%;height:auto;aspect-ratio:4/3}
+html body.tp .tp-re .tp-t .tp-fv{width:112px;height:auto;min-height:100%;aspect-ratio:auto}}

@@ -7,7 +7,7 @@ if(!bar||!vit||!todo)return;
 var F={cx:['combo-extractos','#B2E01E','#111','Mujer que ríe y abraza el shampoo y el acondicionador Extractos Naturales JA',33],
 ax:['acondicionador-extractos','#B2E01E','#111','Mujer feliz de cabello negro y largo con el Acondicionador Extractos Naturales JA',34],
 ac:['aceite-argan','#00B4C8','#111','Mujer de cabello rizado oscuro que ríe con el Aceite de Argán y Macadamia JA',37],
-am:['ampolla-sos','#6A1BD1','#FFF7EF','Mujer feliz de cabello castaño y brillante con la Ampolla Hair Life Shot JA',36],
+am:['ampolla-sos','#6A1BD1','#FFF7EF','Mujer feliz de cabello castaño y brillante con la Ampolla S.O.S. JA',36],
 mu:['tratamiento-multiactivo','#6A1BD1','#FFF7EF','Mujer feliz de cabello rizado oscuro con el Tratamiento Multiactivo 12-en-1 JA',33],
 te:['termoprotector','#FFC800','#111','Mujer feliz que huele su cabello negro y brillante con el Termoprotector y Perfume Capilar JA',37]};
 var se='shampoo-extractos',ae='acondicionador-extractos',ce='combo-extractos',sa='shampoo-argan',aa='acondicionador-argan',ca='combo-argan',ma='mascarilla-oro',mu='tratamiento-multiactivo',am='ampolla-sos',te='termoprotector',ac='aceite-argan';

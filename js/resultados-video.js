@@ -21,6 +21,8 @@
     else if(f._v)f._v.pause();
   })},{threshold:.35});
   F.forEach(function(f){o.observe(f)});
+  /* Resultado del test: cambia el video de la caja segun la respuesta. */
+  window.jaVideo=function(f,n){if(f._v){f._v.remove();f._v=null}[].forEach.call(f.querySelectorAll('button,a.vr'),function(x){x.remove()});f._pausa=false;f.dataset.v=n;if(window.jaRed)jaRed(f);o.unobserve(f);o.observe(f)};
   /* Grupo por turnos: se mueve un solo video a la vez y al terminar sigue el siguiente. */
   G.forEach(function(g){
     var L=[].slice.call(g.querySelectorAll('.rv[data-v]')),i=0,ve=false,pausa=false,b=document.createElement('button');
@@ -33,7 +35,7 @@
       if(!v){
         v=f._v=document.createElement('video');v.muted=true;v.playsInline=true;v.preload='auto';
         v.setAttribute('muted','');v.setAttribute('playsinline','');v.setAttribute('aria-hidden','true');v.src=f.dataset.v+cel+'.mp4';
-        v.addEventListener('playing',function(){v.style.opacity=1;f.appendChild(b)});
+        v.addEventListener('playing',function(){v.style.opacity=1;(f.closest('button')?g:f).appendChild(b)});
         v.addEventListener('ended',function(){v.style.opacity=0;i=(i+1)%L.length;toca()});
         v.addEventListener('error',function(){v.remove();L.splice(L.indexOf(f),1);if(L.length){i=i%L.length;toca()}});
         f.appendChild(v);

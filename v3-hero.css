@@ -3,7 +3,7 @@ html body .jh{position:relative;display:block;overflow:hidden;background:#fff;co
 html body .jh .jh__foto,html body .jh .jh__foto picture{display:block;width:100%}
 html body .jh .jh__foto img{display:block;width:100%;height:auto;min-height:0;max-height:none;aspect-ratio:2732/1148;object-fit:cover}
 html body .jh .jh__txt{position:absolute;left:6.6%;top:50%;transform:translateY(-50%);display:block;text-align:left}
-html body .jh .jh__eti{display:flex;align-items:center;gap:1vw;margin:0;color:#111;font:700 clamp(11px,.84vw,16px)/1.4 Lato,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+html body .jh .jh__eti{display:flex;align-items:center;gap:1vw;margin:0;color:#111;font:700 clamp(12px,.84vw,16px)/1.4 Lato,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
 html body .jh .jh__eti:before{content:'';flex:none;width:2.6vw;height:2px;background:#FF3D9A}
 html body .jh .jh__tit{display:block;margin:1.4vw 0;color:#111;font:500 5vw/1.05 'Playfair Display',serif;letter-spacing:-.04em}
 html body .jh .jh__tit em{display:block;color:#FF3D9A;font-style:normal;font-weight:700}
@@ -28,7 +28,7 @@ html body .jh .jh__tit{font-size:5.1vw}}
 html body .jh .jh__foto,html body .jh--dos .jh__foto{flex:none;width:100%}
 html body .jh .jh__foto img,html body .jh--dos .jh__foto img{aspect-ratio:auto;height:68vw;object-position:50% 40%}
 html body .jh .jh__txt,html body .jh--dos .jh__txt{position:static;transform:none;padding:14px 16px 10px;text-align:center}
-html body .jh .jh__eti{justify-content:center;gap:12px;font-size:11px}
+html body .jh .jh__eti{justify-content:center;gap:12px;font-size:12px}
 html body .jh .jh__eti:before{width:24px}
 html body .jh .jh__tit,html body .jh--dos .jh__tit{margin:8px 0;font-size:clamp(31px,9.8vw,56px)}
 html body .jh .jh__baj{font-size:clamp(14px,3.9vw,20px);line-height:1.4}

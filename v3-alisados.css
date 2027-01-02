@@ -16,7 +16,7 @@ html body.ali .al-hero__f{position:absolute;inset:0}
 html body.ali .al-hero__f img,html body.ali .al-hero__f video{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 40%}
 html body.ali .al-hero__f button{position:absolute;right:12px;top:12px;width:44px;height:44px;padding:0;border:0;background:rgba(17,17,17,.6);color:#fff;font:700 14px/44px Arial,sans-serif;cursor:pointer;z-index:2}
 html body.ali .al-hero__t{position:relative;z-index:1;padding:24px 0 24px 4.8vw;max-width:33vw;text-align:left;text-shadow:0 0 22px rgba(0,0,0,.6),0 1px 4px rgba(0,0,0,.65)}
-html body.ali .al-hero h1{margin:0 0 1vw;font:700 clamp(11px,.9vw,15px)/1.3 Lato,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#fff;text-align:left}
+html body.ali .al-hero h1{margin:0 0 1vw;font:700 clamp(12px,.9vw,15px)/1.3 Lato,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#fff;text-align:left}
 html body.ali .al-hero__h{margin:0;white-space:nowrap}
 html body.ali .al-hero__h .al-m{font-size:4.1vw;line-height:1}
 html body.ali .al-hero__p{display:block;font:900 8.6vw/.95 "Playfair Display",Georgia,serif;letter-spacing:-.03em;color:#FF3D9A}
@@ -65,7 +65,7 @@ html body.ali .al-ab{padding:0 4px}
 html body.ali .alvs{grid-template-columns:1fr 1fr!important;gap:8px!important}
 html body.ali .alv{aspect-ratio:172/250!important}html body.ali .alv--s{grid-column:1/3;aspect-ratio:1/1!important}
 html body.ali .alv:not(.alv--s) .alv__t{padding:12px}
-html body.ali .alv:not(.alv--s) .alv__e{font-size:11px;letter-spacing:.06em;margin-bottom:6px}
+html body.ali .alv:not(.alv--s) .alv__e{font-size:12px;letter-spacing:.06em;margin-bottom:6px}
 html body.ali .alv:not(.alv--s) .alv__m{font-size:24px}html body.ali .alv:not(.alv--s) .alv__p{font-size:42px;margin-bottom:8px}
 html body.ali .alv:not(.alv--s) .alv__v{font-size:16px}html body.ali .alv:not(.alv--s) .alv__d{font-size:12px}
 html body.ali .alv:not(.alv--s) .alv__b{display:none}

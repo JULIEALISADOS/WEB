@@ -13,4 +13,4 @@
 
 
 /* compacto en movil y tablet */
-@media(max-width:900px){#julie-consent-banner .julie-consent-text{font-size:12px!important;line-height:1.4!important}#julie-consent-banner .julie-consent-btn{padding:10px 16px!important;font-size:.66rem!important}#julie-consent-banner.julie-consent-banner{padding:12px 14px!important;gap:10px!important}}
+@media(max-width:900px){#julie-consent-banner .julie-consent-text{font-size:12px!important;line-height:1.4!important}#julie-consent-banner .julie-consent-btn{padding:10px 16px!important;font-size:12px!important}#julie-consent-banner.julie-consent-banner{padding:12px 14px!important;gap:10px!important}}

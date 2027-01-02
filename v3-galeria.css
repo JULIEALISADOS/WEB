@@ -5,7 +5,7 @@
 .product-card-large:not(.pp-card) a.lc-cx{display:inline-block;align-self:flex-start;margin:2px 0 10px;padding:6px 0;font-weight:700;font-size:15px;line-height:1.35;color:#111!important;text-decoration:underline!important;text-decoration-color:#FF3D9A!important;text-decoration-thickness:3px!important;text-underline-offset:5px}
 .product-card-large:not(.pp-card) a.lc-cx:hover{color:#FF3D9A!important}
 .product-card-large:not(.pp-card) p.lc-dol{margin:0 0 8px;font-size:12.5px;line-height:1.45;font-weight:700;color:#C2185B}
-@media (max-width:599px){.product-card-large:not(.pp-card) a.lc-cx{font-size:13px}.product-card-large:not(.pp-card) .lc-add{font-size:11.5px!important;letter-spacing:0!important;white-space:nowrap;padding-left:4px!important;padding-right:4px!important}}
+@media (max-width:599px){.product-card-large:not(.pp-card) a.lc-cx{font-size:13px}.product-card-large:not(.pp-card) .lc-add{font-size:12px!important;letter-spacing:0!important;white-space:nowrap;padding-left:4px!important;padding-right:4px!important}}
 .product-card-large .product-image-container.foto-3x4{aspect-ratio:3/4!important;height:auto!important;min-height:0!important;max-height:none!important;padding:0!important}
 .product-card-large .product-image-container.foto-3x4 img{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:cover!important;margin:0!important}
 .pg-una .pg-t{cursor:default}
@@ -35,7 +35,7 @@ body:has(.cart-floating-bar.active:not(.minimized)) .wa-float{display:none!impor
 .lc-hero.luz{background:#fff!important;padding:28px 0 6px!important;min-height:0!important}
 .lc-hero.luz .bk{display:none!important}
 .lc-hero.luz h1{font-size:40px!important;line-height:1.1!important;margin:10px 0 8px!important}
-.lc-hero.luz .spark{margin:0!important;font-size:11.5px!important;letter-spacing:.14em;color:#555}
+.lc-hero.luz .spark{margin:0!important;font-size:12px!important;letter-spacing:.14em;color:#555}
 .lc-migas{font:400 13px Lato,sans-serif;color:#555;margin:0}
 .lc-migas a{color:#111!important;text-decoration:underline!important;text-underline-offset:3px}
 .lc-sobre{order:3;max-width:760px;margin:48px auto 0;text-align:center}
@@ -45,7 +45,7 @@ body:has(.cart-floating-bar.active:not(.minimized)) .wa-float{display:none!impor
 @media (max-width:767px){
 .lc-hero.luz{padding:16px 0 2px!important}
 .lc-hero.luz h1{font-size:28px!important;margin:8px 0 6px!important}
-.lc-hero.luz .spark{font-size:10.5px!important}
+.lc-hero.luz .spark{font-size:12px!important}
 .lc-sobre{margin-top:36px;text-align:left}
 .lc-sobre h2{font-size:22px}
 .lc-sobre-ctas .btn{display:block;text-align:center}
@@ -111,5 +111,5 @@ html body .lc-vit-b a.lc-b1{display:none}
 html body .lc-test a{width:100%;padding:14px 6px;box-sizing:border-box}
 }
 html body .product-card-large .lc-top1{position:absolute;left:0;top:0;z-index:2;padding:6px 10px;max-width:100%;background:#FF3D9A;color:#111;border:0;font:900 12px/1.2 Lato,sans-serif;letter-spacing:.04em;text-transform:uppercase}
-@media (max-width:767px){html body .product-card-large .lc-top1{padding:4px 7px;font-size:10.5px;letter-spacing:0;white-space:nowrap}}
+@media (max-width:767px){html body .product-card-large .lc-top1{padding:4px 7px;font-size:12px;letter-spacing:0;white-space:nowrap}}
 @media (max-width:374px){html body .product-card-large .lc-top1{white-space:normal}}

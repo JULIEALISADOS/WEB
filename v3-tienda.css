@@ -47,7 +47,7 @@ html body.tienda.eligio .tb-n b{flex:1}html body.tienda.eligio .tb-n button{flex
 html body.tienda.eligio .tb-n .tb-rut{order:3;flex:0 0 100%;border:1px solid #111;background:#fff;color:#111}
 html body.tienda .cart-floating-bar{flex-direction:row!important;flex-wrap:nowrap!important;align-items:center!important;text-align:left!important;padding:10px 12px!important;gap:10px!important}
 html body.tienda .cart-floating-bar .cart-bar-info{flex:1;min-width:0}
-html body.tienda .cart-floating-bar .cart-bar-qty{font-size:11px!important;line-height:1.2!important;letter-spacing:0!important}
+html body.tienda .cart-floating-bar .cart-bar-qty{font-size:12px!important;line-height:1.2!important;letter-spacing:0!important}
 html body.tienda .cart-floating-bar .cart-bar-total{font-size:22px!important}
 html body.tienda .cart-floating-bar .btn-cart-edit,html body.tienda #cartBarWeightBadge{display:none}
 html body.tienda .cart-floating-bar .btn-cart-checkout{width:auto!important;margin:0!important;flex:none;padding:12px 14px!important;white-space:nowrap;font-size:14px!important}

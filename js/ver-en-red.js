@@ -22,7 +22,8 @@
    +'.vr:focus-visible{outline:3px solid #ff3d9a;outline-offset:-3px}'
    +'html body .vr-ok.vr-ok.vr-ok>button{left:auto!important;right:8px!important;top:8px!important;bottom:auto!important;z-index:3}';
   document.head.appendChild(s);
-  [].forEach.call(document.querySelectorAll('[data-v],[data-hero],#heroRes'),function(f){
+  function poner(f){
+    if('sinRed' in f.dataset)return;
     var n=(f.dataset.v||f.dataset.hero||'hero-cine-lavado-v5').replace(/^\.\.\//,''),r=red(n);
     if(!r||(f.parentNode.querySelector&&f.parentNode.querySelector('.cv-tt')))return;
     var chico=f.tagName!=='FIGURE'||f.classList.contains('te-vi')&&/^hero-/.test(n)||f.classList.contains('cl-v'),
@@ -36,5 +37,7 @@
     });
     if(!chico)f.classList.add('vr-ok');
     f.appendChild(a);
-  });
+  }
+  [].forEach.call(document.querySelectorAll('[data-v],[data-hero],#heroRes'),poner);
+  window.jaRed=poner;
 })();
