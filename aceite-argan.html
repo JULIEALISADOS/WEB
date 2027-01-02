@@ -1109,7 +1109,7 @@ body.pp-compra-visible .wa-float a{width:48px!important;height:48px!important}}
     </div>
 
 <script src="js/envia-tarifas.js?v=20261227v"></script>
-<script src="js/shipping_checkout.js?v=20270102a"></script>
+<script src="js/shipping_checkout.js?v=20270102b"></script>
 <script>
 const modal = document.getElementById("imageModal");
         const modalImg = document.getElementById("imgFull");
@@ -1377,7 +1377,7 @@ const modal = document.getElementById("imageModal");
     
 <div id="vmodal" class="vmodal" aria-hidden="true" onclick="if(event.target===this)cerrarVideo()"><button type="button" class="vclose" onclick="cerrarVideo()" aria-label="Cerrar video"><span class="vx">&#10005;</span> Cerrar</button><div class="vbox"><div class="vbrand"><img loading="lazy" width="586" height="528" src="logo%201.webp" alt="Julie Alisados"><div><b>JULIE ALISADOS</b><em class="neonby">By Julie Valencia</em></div></div><div class="vframe"><video id="vplayer" controls playsinline></video></div><a id="vcta" class="btn vcta" href="#">lo quiero →</a></div></div>
 <script>
-window.SEDE_PAGE="";
+window.SEDE_PAGE="producto";
 window.openSedeModal=function(){var m=document.getElementById('sedeSelectModal');if(m){m.classList.add('open');m.setAttribute('aria-hidden','false')}};
 window.closeSedeModal=function(){var m=document.getElementById('sedeSelectModal');if(m){m.classList.remove('open');m.setAttribute('aria-hidden','true')}};
 window.trackSedeClick=function(){};
@@ -1386,7 +1386,7 @@ window.closeBottomBar=function(){var b=document.getElementById('bookingBottomBar
 setTimeout(window.openBottomBar,3500);
 window.abrirVideo=function(b){var m=document.getElementById('vmodal'),v=document.getElementById('vplayer');v.src=b.dataset.video;m.classList.add('open');v.play&&v.play().catch(function(){});document.getElementById('vcta').href='wa.html?utm_source=web&utm_medium=boton&utm_campaign=web-promo&tipo=cita&text='+encodeURIComponent(b.dataset.msg)};
 window.cerrarVideo=function(){var m=document.getElementById('vmodal'),v=document.getElementById('vplayer');v.pause&&v.pause();m.classList.remove('open')};
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.html"],a[href*="wa.me"]');if(!a||window.SEDE_PAGE||a.closest('.sede-modal,.promo,.vmodal,.sedelocal'))return;var m=document.getElementById('sedeSelectModal');if(m){e.preventDefault();e.stopPropagation();openSedeModal()}},true);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.html"],a[href*="wa.me"]');if(!a||window.SEDE_PAGE||a.closest('.sede-modal,.promo,.vmodal,.sedelocal'))return;var m=document.getElementById('sedeSelectModal');if(!m)return;var t='';try{t=new URL(a.href,location.href).searchParams.get('text')||''}catch(x){}if(/sede (tunja|moniquir)/i.test(t))return;e.preventDefault();e.stopPropagation();t=t.replace(/[.\s]+$/,'')||'Hola, quiero más información';m.querySelectorAll('a.sede-option-btn').forEach(function(l,i){var u=new URL(l.href,location.href);u.searchParams.set('text',t+(/[?!]$/.test(t)?' ':'. ')+'Sede '+(i?'Moniquirá':'Tunja')+'.');u.search=u.search.replace(/\+/g,'%20');l.href=u.href});openSedeModal()},true);
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeSedeModal();cerrarVideo()}});
 </script>
 <script>
@@ -1416,5 +1416,5 @@ window.addEventListener('load',function(){document.querySelectorAll('.pp-opc').f
 
 <script>(function(){var h=document.getElementById("minibar");function f(){if(h)h.classList.toggle("on",window.scrollY>280)}window.addEventListener("scroll",f,{passive:true});f()})();</script>
 <script src="js/consent.js?v=20270102a" defer></script>
-<script src="js/wa-enlaces.js?v=20261227v" defer></script>
+<script src="js/wa-enlaces.js?v=20270102b" defer></script>
 <script src="js/anclas-estables.js?v=20261227v" defer></script>

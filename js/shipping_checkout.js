@@ -110,12 +110,18 @@ window.addEventListener('storage', function (e) {
     });
 });
 
-// 0. Medicion de los pasos del carrito en Google Analytics (25-dic-2026). Solo GA4: no toca la conversion de Google Ads, Meta ni TikTok.
+// 0. Medicion de los pasos del carrito en Google Analytics (25-dic-2026). GA4 y, desde el 2-ene-2027, Meta (ver, agregar y abrir el pago). No toca la conversion de Google Ads ni TikTok.
 //    view_item -> add_to_cart -> begin_checkout -> pedido_enviado (se envia a WhatsApp; NO es una venta pagada).
+const JA_META = { view_item: 'ViewContent', add_to_cart: 'AddToCart', begin_checkout: 'InitiateCheckout' };
 function jaMedir(evento, items, extra) {
-    if (typeof gtag !== 'function' || !items.length) return;
+    if (!items.length) return;
     let total = 0;
     items.forEach(function (i) { total += i.price * i.quantity; });
+    // Meta respeta el permiso de cookies: sin aceptar, el pixel esta en 'revoke' y no envia.
+    if (JA_META[evento] && typeof fbq === 'function') {
+        try { fbq('track', JA_META[evento], { content_name: items.map(function (i) { return i.item_name; }).join(', '), num_items: items.reduce(function (s, i) { return s + i.quantity; }, 0), value: total, currency: 'COP' }); } catch (e) {}
+    }
+    if (typeof gtag !== 'function') return;
     gtag('event', evento, Object.assign({ send_to: 'G-2BPKBTDBG5', currency: 'COP', value: total, items: items }, extra || {}));
 }
 function jaItem(nombre, precio, cantidad) {

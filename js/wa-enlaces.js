@@ -65,7 +65,7 @@
     var medio = leer('ja_utm_medium') || 'boton';
     var campana = leer('ja_utm_campaign') || ('web-' + pagina);
     var sede = sedeDe(texto) || leer('ja_sede');
-    var tipo = pagina === 'linea-profesional' ? 'mayorista' : 'cita';
+    var tipo = pagina === 'linea-profesional' ? 'mayorista' : (window.SEDE_PAGE === 'producto' ? 'producto' : 'cita');
 
     var d = new URL('wa.html', window.location.origin + '/');
     d.searchParams.set('utm_source', origen);
