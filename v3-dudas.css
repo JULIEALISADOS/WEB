@@ -205,4 +205,5 @@ html body.dz .dz-re .dz-rv :is(img,video){position:absolute;inset:0;width:100%;h
 html body.dz .dz-hero .dz-vv{flex:none;width:100%;aspect-ratio:1156/790;margin-top:22px}
 html body.dz.dz .dz-hero .dz-vv[data-v^=productos]{aspect-ratio:16/9}
 html body.dz .dz-hero .dz-vv :is(img,video){position:absolute;inset:0;width:100%;height:100%;margin:0;object-fit:cover}
-@media(max-width:767px){html body.dz .dz-fo .dz-fv{aspect-ratio:4/3}html body.dz .dz-hero .dz-vv{display:none}html body.dz .dz-re .dz-rv{height:300px}}
+@media(max-width:999px){html body.dz .dz-hero .dz-vv{display:none}}
+@media(max-width:767px){html body.dz .dz-fo .dz-fv{aspect-ratio:4/3}html body.dz .dz-re .dz-rv{height:300px}}

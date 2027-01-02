@@ -62,7 +62,7 @@
                 border-radius: 26px;
                 padding: 10px 22px;
                 font-family: inherit;
-                font-size: 0.88rem;
+                font-size: max(12px, 0.88rem);
                 cursor: pointer;
                 transition: all 0.25s ease;
                 white-space: nowrap;

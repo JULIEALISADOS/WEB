@@ -261,3 +261,5 @@ html body .alv{aspect-ratio:1/1.08}
 html body .alv__t{padding:20px 16px}
 html body .alv__m{font-size:40px}html body .alv__p{font-size:76px;margin-bottom:12px}
 html body .alvs .alv__s{height:64%;top:6%;right:8%}}
+/* boton del pie en celular: aire a los lados (2-ene-2027) */
+html body footer.pie>a.btn{padding-left:18px;padding-right:18px}
